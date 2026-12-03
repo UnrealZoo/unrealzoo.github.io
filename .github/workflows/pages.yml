@@ -1,0 +1,102 @@
+name: Publish website and synchronized docs
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      changed: ${{ steps.revision.outputs.changed }}
+    steps:
+      - name: Check out deployment code without old generated docs
+        uses: actions/checkout@v4
+        with:
+          path: website
+          persist-credentials: false
+          sparse-checkout: |
+            scripts
+            tests
+      - name: Test publication assembly
+        run: python -m unittest discover -s website/tests -v
+      - name: Check published source revisions
+        id: revision
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          revision=$(gh api repos/UnrealZoo/unrealzoo-docs/git/ref/heads/main --jq .object.sha)
+          flags=()
+          if [[ "$FORCE" == "true" ]]; then flags+=(--force); fi
+          python website/scripts/prepare_site.py check \
+            --docs-commit "$revision" --website-commit "$GITHUB_SHA" "${flags[@]}"
+      - name: Check out the exact documentation revision
+        if: steps.revision.outputs.changed == 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: UnrealZoo/unrealzoo-docs
+          ref: ${{ steps.revision.outputs.docs_commit }}
+          path: docs-source
+          persist-credentials: false
+      - name: Set up Python
+        if: steps.revision.outputs.changed == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install documentation dependencies and ffmpeg
+        if: steps.revision.outputs.changed == 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          python -m pip install -r docs-source/requirements.txt
+      - name: Media integrity, strict build and local reference gates
+        if: steps.revision.outputs.changed == 'true'
+        working-directory: docs-source
+        run: |
+          bash scripts/build_docs.sh
+          mkdocs build --strict
+          python tools/check_site.py
+      - name: Assemble the unchanged homepage with current docs
+        if: steps.revision.outputs.changed == 'true'
+        run: |
+          git -C website sparse-checkout add static
+          python website/scripts/prepare_site.py build \
+            --website website --docs docs-source/site --output _site \
+            --docs-commit "${{ steps.revision.outputs.docs_commit }}" \
+            --website-commit "$GITHUB_SHA" --verify-remote
+      - name: Upload complete Pages artifact
+        if: steps.revision.outputs.changed == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+          retention-days: 3
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy the verified website
+        id: deployment
+        uses: actions/deploy-pages@v4
