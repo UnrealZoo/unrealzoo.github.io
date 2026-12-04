@@ -29,7 +29,10 @@ jobs:
           sparse-checkout: |
             scripts
             tests
-      - name: Test publication assembly
+            static/css
+            static/js
+            static/previews
+      - name: Test publication assembly and homepage
         run: python -m unittest discover -s website/tests -v
       - name: Check published source revisions
         id: revision

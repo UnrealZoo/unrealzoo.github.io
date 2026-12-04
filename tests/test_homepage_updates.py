@@ -36,6 +36,15 @@ class HomepageUpdatesTests(unittest.TestCase):
         self.assertIn('UnrealZoo+', text)
         self.assertIn('UE5.7', text)
 
+    def test_two_news_entries_are_after_resources_before_teaser(self):
+        self.assertIn('id="project-news"', self.source)
+        self.assertEqual(self.source.count('class="uz-news-entry"'), 2)
+        self.assertIn('Latest: UnrealZoo v3.1', self.source)
+        self.assertLess(self.source.index('publication-links'), self.source.index('id="project-news"'))
+        self.assertLess(self.source.index('id="project-news"'), self.source.index('id="teaser"'))
+        self.assertLess(self.source.index('Latest: UnrealZoo v3.1'),
+                        self.source.index('<time datetime="2026-04">'))
+
     def test_current_workflows_and_bilingual_docs_are_discoverable(self):
         for href in ['/doc/getting-started/', '/doc/mujoco/', '/doc/runtime-mcp/',
                      '/doc/perception-and-customization/', '/doc/import-custom-assets/', '/doc/zh/']:
