@@ -1,0 +1,114 @@
+/* Current platform additions; keep the original paper and media intact. */
+.uz-platform-banner {
+  padding: 1.15rem 1.4rem;
+  margin-bottom: 1.8rem;
+  border: 1px solid #c9dce5;
+  border-radius: 14px;
+  background: linear-gradient(120deg, #edf7fa, #f4f6ff);
+  color: #213d52;
+}
+.uz-eyebrow {
+  color: #35637a;
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  margin-bottom: .45rem;
+}
+.uz-banner-actions, .uz-start-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .65rem;
+  margin-top: .85rem;
+}
+.uz-current-platform {
+  background: #f5f8fb;
+  scroll-margin-top: 1rem;
+}
+.uz-section-intro {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 2rem;
+}
+.uz-section-intro .title { margin-bottom: 1.5rem; }
+.uz-section-intro .subtitle { margin-bottom: .8rem; }
+.uz-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+.uz-feature-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #dce5ec;
+  border-radius: 12px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 3px 12px #18344908;
+}
+.uz-update-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #101820;
+}
+.uz-update-media .uz-feature-video {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.uz-feature-copy {
+  padding: 1.1rem;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+.uz-feature-copy h3 {
+  font-size: 1.12rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: .65rem;
+  color: #223b50;
+}
+.uz-feature-copy p { font-size: .92rem; line-height: 1.6; margin-bottom: 1rem; }
+.uz-feature-link { margin-top: auto; font-size: .9rem; font-weight: 600; }
+.uz-capability-note, .uz-download-note, .uz-paper-context {
+  font-size: .88rem;
+  color: #536879;
+  line-height: 1.65;
+}
+.uz-capability-note { margin-top: 1.2rem; }
+.uz-start-actions { margin-top: 1.6rem; }
+.uz-download-note { margin: .8rem auto 0; text-align: center; max-width: 780px; }
+.uz-release-note {
+  margin-top: 1.8rem;
+  padding: 1.1rem 1.25rem;
+  border-left: 3px solid #4f7a98;
+  background: white;
+  border-radius: 0 8px 8px 0;
+  font-size: .9rem;
+  line-height: 1.65;
+}
+.uz-release-note h3 { font-weight: 700; margin-bottom: .35rem; }
+.uz-release-note p { margin-bottom: .45rem; }
+.uz-paper-context { margin: -.4rem 0 1.2rem; }
+.navbar-burger { border: 0; background: transparent; }
+a:focus-visible, button:focus-visible, video:focus-visible {
+  outline: 3px solid #157aa6;
+  outline-offset: 3px;
+}
+@media (max-width: 1023px) {
+  .uz-feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .uz-feature-grid { grid-template-columns: minmax(0, 1fr); }
+  .uz-platform-banner { padding: 1rem; }
+  .uz-banner-actions .button { white-space: normal; height: auto; min-height: 2.3rem; }
+  .uz-section-intro .title { font-size: 2rem; }
+  .uz-current-platform { padding: 2.5rem 1rem; }
+}
