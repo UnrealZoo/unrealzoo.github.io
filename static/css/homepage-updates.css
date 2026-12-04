@@ -1,12 +1,20 @@
 /* Current platform additions; keep the original paper and media intact. */
-.uz-platform-banner {
-  padding: 1.15rem 1.4rem;
-  margin-bottom: 1.8rem;
-  border: 1px solid #c9dce5;
-  border-radius: 14px;
-  background: linear-gradient(120deg, #edf7fa, #f4f6ff);
-  color: #213d52;
+/* Keep the two release announcements together, below resources and above the teaser. */
+.uz-news-section { padding-top: 0; padding-bottom: 2.5rem; }
+.uz-news-panel {
+  padding: 1.1rem 1.4rem;
+  border: 1px solid #d5e1e9;
+  border-radius: 12px;
+  background: #f5f8fb;
 }
+.uz-news-panel .title { margin-bottom: .25rem; color: #294a61; }
+.uz-news-list { margin: 0; list-style: none; }
+.uz-news-entry { padding: .8rem 0; line-height: 1.65; font-size: .94rem; }
+.uz-news-entry + .uz-news-entry { border-top: 1px solid #d5e1e9; }
+.uz-news-entry p { margin-bottom: .25rem; }
+.uz-news-entry a { font-size: .88rem; font-weight: 600; }
+.uz-news-entry time { font-weight: 700; }
+
 .uz-eyebrow {
   color: #35637a;
   font-size: .78rem;
@@ -15,7 +23,7 @@
   text-transform: uppercase;
   margin-bottom: .45rem;
 }
-.uz-banner-actions, .uz-start-actions {
+.uz-start-actions {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
@@ -85,17 +93,6 @@
 .uz-capability-note { margin-top: 1.2rem; }
 .uz-start-actions { margin-top: 1.6rem; }
 .uz-download-note { margin: .8rem auto 0; text-align: center; max-width: 780px; }
-.uz-release-note {
-  margin-top: 1.8rem;
-  padding: 1.1rem 1.25rem;
-  border-left: 3px solid #4f7a98;
-  background: white;
-  border-radius: 0 8px 8px 0;
-  font-size: .9rem;
-  line-height: 1.65;
-}
-.uz-release-note h3 { font-weight: 700; margin-bottom: .35rem; }
-.uz-release-note p { margin-bottom: .45rem; }
 .uz-paper-context { margin: -.4rem 0 1.2rem; }
 .navbar-burger { border: 0; background: transparent; }
 a:focus-visible, button:focus-visible, video:focus-visible {
@@ -107,8 +104,6 @@ a:focus-visible, button:focus-visible, video:focus-visible {
 }
 @media (max-width: 640px) {
   .uz-feature-grid { grid-template-columns: minmax(0, 1fr); }
-  .uz-platform-banner { padding: 1rem; }
-  .uz-banner-actions .button { white-space: normal; height: auto; min-height: 2.3rem; }
   .uz-section-intro .title { font-size: 2rem; }
   .uz-current-platform { padding: 2.5rem 1rem; }
 }
