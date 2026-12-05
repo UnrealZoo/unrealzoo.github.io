@@ -1,0 +1,226 @@
+{
+  "scope": "Integrated overview and unified homepage features; paper metadata retained",
+  "task_gif_bytes": 5837045,
+  "all_gifs_full_duration_within_ms": 3,
+  "source_display_aspect_including_SAR_preserved": true,
+  "actual_browser_animation_verified": true,
+  "sparse_checkout_tests_passed": 17,
+  "viewports": [
+    {
+      "viewport": 1440,
+      "overflow": false,
+      "columns": 3,
+      "cards": [
+        {
+          "x": 233.5,
+          "y": 108.546875,
+          "width": 305.203125,
+          "height": 171.671875,
+          "loaded": true,
+          "naturalWidth": 384,
+          "naturalHeight": 216
+        },
+        {
+          "x": 559.890625,
+          "y": 108.546875,
+          "width": 305.203125,
+          "height": 171.671875,
+          "loaded": true,
+          "naturalWidth": 384,
+          "naturalHeight": 216
+        },
+        {
+          "x": 886.28125,
+          "y": 108.546875,
+          "width": 305.21875,
+          "height": 171.671875,
+          "loaded": true,
+          "naturalWidth": 384,
+          "naturalHeight": 216
+        }
+      ],
+      "playingOffscreen": 0,
+      "optInAutoplay": false
+    },
+    {
+      "viewport": 1024,
+      "overflow": false,
+      "columns": 3,
+      "cards": [
+        {
+          "x": 25.5,
+          "y": 108.546875,
+          "width": 305.203125,
+          "height": 171.671875,
+          "loaded": true,
+          "naturalWidth": 384,
+          "naturalHeight": 216
+        },
+        {
+          "x": 351.890625,
+          "y": 108.546875,
+          "width": 305.203125,
+          "height": 171.671875,
+          "loaded": true,
+          "naturalWidth": 384,
+          "naturalHeight": 216
+        },
+        {
+          "x": 678.28125,
+          "y": 108.546875,
+          "width": 305.21875,
+          "height": 171.671875,
+          "loaded": true,
+          "naturalWidth": 384,
+          "naturalHeight": 216
+        }
+      ],
+      "playingOffscreen": 0,
+      "optInAutoplay": false
+    },
+    {
+      "viewport": 768,
+      "overflow": false,
+      "columns": 3,
+      "cards": [
+        {
+          "x": 25,
+          "y": 109.046875,
+          "width": 220.203125,
+          "height": 123.859375,
+          "loaded": true,
+          "naturalWidth": 384,
+          "naturalHeight": 216
+        },
+        {
+          "x": 266.390625,
+          "y": 109.046875,
+          "width": 220.203125,
+          "height": 123.859375,
+          "loaded": true,
+          "naturalWidth": 384,
+          "naturalHeight": 216
+        },
+        {
+          "x": 507.78125,
+          "y": 109.046875,
+          "width": 220.203125,
+          "height": 123.859375,
+          "loaded": true,
+          "naturalWidth": 384,
+          "naturalHeight": 216
+        }
+      ],
+      "playingOffscreen": 0,
+      "optInAutoplay": false
+    },
+    {
+      "viewport": 640,
+      "overflow": false,
+      "columns": 1,
+      "cards": [
+        {
+          "x": 25,
+          "y": 109.015625,
+          "width": 575,
+          "height": 323.4375,
+          "loaded": true,
+          "naturalWidth": 384,
+          "naturalHeight": 216
+        },
+        {
+          "x": 25,
+          "y": 500.03125,
+          "width": 575,
+          "height": 323.4375,
+          "loaded": true,
+          "naturalWidth": 384,
+          "naturalHeight": 216
+        },
+        {
+          "x": 25,
+          "y": 891.046875,
+          "width": 575,
+          "height": 323.4375,
+          "loaded": true,
+          "naturalWidth": 384,
+          "naturalHeight": 216
+        }
+      ],
+      "playingOffscreen": 0,
+      "optInAutoplay": false
+    },
+    {
+      "viewport": 390,
+      "overflow": false,
+      "columns": 1,
+      "cards": [
+        {
+          "x": 25,
+          "y": 144.6875,
+          "width": 340,
+          "height": 191.25,
+          "loaded": true,
+          "naturalWidth": 384,
+          "naturalHeight": 216
+        },
+        {
+          "x": 25,
+          "y": 403.515625,
+          "width": 340,
+          "height": 191.25,
+          "loaded": true,
+          "naturalWidth": 384,
+          "naturalHeight": 216
+        },
+        {
+          "x": 25,
+          "y": 662.34375,
+          "width": 340,
+          "height": 191.25,
+          "loaded": true,
+          "naturalWidth": 384,
+          "naturalHeight": 216
+        }
+      ],
+      "playingOffscreen": 0,
+      "optInAutoplay": false
+    },
+    {
+      "viewport": 320,
+      "overflow": false,
+      "columns": 1,
+      "cards": [
+        {
+          "x": 25,
+          "y": 144.71875,
+          "width": 270,
+          "height": 151.875,
+          "loaded": true,
+          "naturalWidth": 384,
+          "naturalHeight": 216
+        },
+        {
+          "x": 25,
+          "y": 364.171875,
+          "width": 270,
+          "height": 151.875,
+          "loaded": true,
+          "naturalWidth": 384,
+          "naturalHeight": 216
+        },
+        {
+          "x": 25,
+          "y": 583.625,
+          "width": 270,
+          "height": 151.875,
+          "loaded": true,
+          "naturalWidth": 384,
+          "naturalHeight": 216
+        }
+      ],
+      "playingOffscreen": 0,
+      "optInAutoplay": false
+    }
+  ]
+}

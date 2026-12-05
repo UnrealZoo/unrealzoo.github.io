@@ -42,6 +42,32 @@ $(document).ready(function() {
 		// Initialize all div with carousel class
     var carousels = bulmaCarousel.attach('.carousel', options);
 
+    // Keep offscreen carousels from downloading/decoding alongside the task GIFs.
+    var ambientVideos = document.querySelectorAll('video[data-autoplay], video[autoplay]');
+    if ('IntersectionObserver' in window) {
+      var mediaObserver = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          var video = entry.target;
+          if (entry.isIntersecting && !document.hidden) {
+            video.play().catch(function() { /* Native controls remain available. */ });
+          } else {
+            video.pause();
+          }
+        });
+      }, { threshold: 0.12 });
+      ambientVideos.forEach(function(video) { mediaObserver.observe(video); });
+      document.addEventListener('visibilitychange', function() {
+        if (document.hidden) {
+          ambientVideos.forEach(function(video) { video.pause(); });
+        } else {
+          ambientVideos.forEach(function(video) {
+            mediaObserver.unobserve(video);
+            mediaObserver.observe(video);
+          });
+        }
+      });
+    }
+
     // Loop on each carousel initialized
     for(var i = 0; i < carousels.length; i++) {
     	// Add listener to  event
