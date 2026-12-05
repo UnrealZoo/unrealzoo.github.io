@@ -1,0 +1,430 @@
+{
+  "card_count": 12,
+  "preserved_video_source_occurrences": 33,
+  "legacy_gallery_slides": 26,
+  "all_original_gifs_unchanged": true,
+  "viewport_cases": [
+    {
+      "width": 1440,
+      "columns": [
+        3,
+        3
+      ],
+      "frame_width": 305.203125,
+      "frame_height": 171.671875,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "columns": [
+        3,
+        3
+      ],
+      "frame_width": 305.203125,
+      "frame_height": 171.671875,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "columns": [
+        2,
+        2
+      ],
+      "frame_width": 340.90625,
+      "frame_height": 191.75,
+      "overflow": false
+    },
+    {
+      "width": 640,
+      "columns": [
+        1,
+        1
+      ],
+      "frame_width": 575,
+      "frame_height": 323.4375,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "columns": [
+        1,
+        1
+      ],
+      "frame_width": 340,
+      "frame_height": 191.25,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "columns": [
+        1,
+        1
+      ],
+      "frame_width": 270,
+      "frame_height": 151.875,
+      "overflow": false
+    }
+  ],
+  "maximum_frame_size_change_on_load_px": 0,
+  "uniform_full_card_styles": [
+    {
+      "viewport": 1440,
+      "cards": [
+        {
+          "width": 307.203125,
+          "height": 421.1875,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 307.203125,
+          "height": 421.1875,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 307.21875,
+          "height": 421.1875,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 307.203125,
+          "height": 421.1875,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 307.203125,
+          "height": 421.1875,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 307.21875,
+          "height": 421.1875,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 307.203125,
+          "height": 421.1875,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 307.203125,
+          "height": 421.1875,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 307.21875,
+          "height": 421.1875,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 307.203125,
+          "height": 421.203125,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 307.203125,
+          "height": 421.203125,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 307.21875,
+          "height": 421.203125,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        }
+      ]
+    },
+    {
+      "viewport": 768,
+      "cards": [
+        {
+          "width": 342.90625,
+          "height": 441.265625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 342.90625,
+          "height": 441.265625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 342.90625,
+          "height": 441.265625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 342.90625,
+          "height": 441.265625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 342.90625,
+          "height": 441.265625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 342.90625,
+          "height": 441.265625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 342.90625,
+          "height": 441.265625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 342.90625,
+          "height": 441.265625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 342.90625,
+          "height": 441.265625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 342.90625,
+          "height": 441.265625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 342.90625,
+          "height": 441.265625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 342.90625,
+          "height": 441.28125,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        }
+      ]
+    },
+    {
+      "viewport": 390,
+      "cards": [
+        {
+          "width": 342,
+          "height": 440.765625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 342,
+          "height": 440.765625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 342,
+          "height": 440.765625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 342,
+          "height": 440.765625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 342,
+          "height": 440.765625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 342,
+          "height": 440.765625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 342,
+          "height": 440.765625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 342,
+          "height": 440.765625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 342,
+          "height": 440.765625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 342,
+          "height": 440.765625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 342,
+          "height": 440.765625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 342,
+          "height": 440.78125,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        }
+      ]
+    },
+    {
+      "viewport": 320,
+      "cards": [
+        {
+          "width": 272,
+          "height": 401.390625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 272,
+          "height": 401.390625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 272,
+          "height": 401.390625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 272,
+          "height": 401.40625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 272,
+          "height": 401.390625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 272,
+          "height": 401.40625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 272,
+          "height": 401.390625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 272,
+          "height": 401.390625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 272,
+          "height": 401.390625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 272,
+          "height": 401.40625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 272,
+          "height": 401.390625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        },
+        {
+          "width": 272,
+          "height": 401.40625,
+          "titleFont": "17.92px",
+          "bodyFont": "14.72px",
+          "linkColor": "rgb(50, 115, 220)"
+        }
+      ]
+    }
+  ],
+  "tests_passed": 18,
+  "posters_created": 26,
+  "poster_bytes": 488200
+}

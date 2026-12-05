@@ -125,6 +125,26 @@ class HomepageUpdatesTests(unittest.TestCase):
             self.assertGreater(frames, 1)
             self.assertAlmostEqual(centiseconds / 100, source_duration, delta=.02)
 
+    def test_all_features_share_one_card_and_media_layout(self):
+        self.assertEqual(self.source.count('<article class="uz-feature-card"'), 9)
+        self.assertEqual(self.source.count('class="uz-feature-copy"'), 12)
+        self.assertNotIn('class="hero is-light is-small"', self.source)
+        self.assertEqual(self.source.count('class="uz-feature-carousel"'), 3)
+        self.assertEqual(self.source.count('class="uz-carousel-arrow '), 6)
+        legacy = [v for v in self.page.videos if 'data-autoplay' in v]
+        self.assertEqual(len(legacy), 26)
+        for video in legacy:
+            poster = ROOT / video['poster']
+            self.assertTrue(poster.is_file(), str(poster))
+            self.assertEqual(poster.read_bytes()[:4], b'RIFF')
+        script = (ROOT / 'static/js/index.js').read_text()
+        self.assertNotIn('bulmaCarousel.attach', script)
+        self.assertIn('data-step', script)
+        css = (ROOT / 'static/css/homepage-updates.css').read_text()
+        self.assertIn('.uz-feature-grid, .uz-task-grid', css)
+        self.assertIn('.uz-feature-card, .uz-task-card', css)
+        self.assertNotIn('.uz-current-platform { padding: 2.5rem 1rem;', css)
+
     def test_six_consistent_opt_in_feature_previews(self):
         videos = [v for v in self.page.videos if v.get('class') == 'uz-feature-video']
         self.assertEqual(len(videos), 6)
