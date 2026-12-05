@@ -30,17 +30,25 @@ $(document).ready(function() {
 
     });
 
-    var options = {
-			slidesToScroll: 1,
-			slidesToShow: 3,
-			loop: true,
-			infinite: true,
-			autoplay: false,
-			autoplaySpeed: 3000,
-    }
-
-		// Initialize all div with carousel class
-    var carousels = bulmaCarousel.attach('.carousel', options);
+    // Native scroll-snap galleries use the same media frame as the other cards.
+    document.querySelectorAll('.uz-feature-carousel').forEach(function(carousel) {
+      var count = carousel.querySelectorAll('.item').length;
+      function move(step) {
+        var width = carousel.getBoundingClientRect().width;
+        var currentIndex = Math.round(carousel.scrollLeft / width);
+        var nextIndex = (currentIndex + step + count) % count;
+        carousel.scrollTo({left: nextIndex * width, behavior: 'auto'});
+      }
+      document.querySelectorAll('[data-carousel="' + carousel.id + '"]').forEach(function(button) {
+        button.addEventListener('click', function() { move(Number(button.getAttribute('data-step'))); });
+      });
+      carousel.addEventListener('keydown', function(event) {
+        if (event.target === carousel && (event.key === 'ArrowLeft' || event.key === 'ArrowRight')) {
+          event.preventDefault();
+          move(event.key === 'ArrowLeft' ? -1 : 1);
+        }
+      });
+    });
 
     // Keep offscreen carousels from downloading/decoding alongside the task GIFs.
     var ambientVideos = document.querySelectorAll('video[data-autoplay], video[autoplay]');
@@ -66,23 +74,6 @@ $(document).ready(function() {
           });
         }
       });
-    }
-
-    // Loop on each carousel initialized
-    for(var i = 0; i < carousels.length; i++) {
-    	// Add listener to  event
-    	carousels[i].on('before:show', state => {
-    		console.log(state);
-    	});
-    }
-
-    // Access to bulmaCarousel instance of an element
-    var element = document.querySelector('#my-element');
-    if (element && element.bulmaCarousel) {
-    	// bulmaCarousel instance is available as element.bulmaCarousel
-    	element.bulmaCarousel.on('before-show', function(state) {
-    		console.log(state);
-    	});
     }
 
     /*var player = document.getElementById('interpolation-video');

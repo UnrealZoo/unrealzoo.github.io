@@ -41,12 +41,14 @@
 }
 .uz-section-intro .title { margin-bottom: 1.5rem; }
 .uz-section-intro .subtitle { margin-bottom: .8rem; }
-.uz-feature-grid {
+.uz-feature-grid, .uz-task-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.2rem;
 }
-.uz-feature-card {
+.uz-feature-card, .uz-task-card {
+  width: 100%;
+  margin: 0;
   min-width: 0;
   display: flex;
   flex-direction: column;
@@ -81,10 +83,12 @@
   font-weight: 700;
   line-height: 1.3;
   margin-bottom: .65rem;
+  min-height: 2.6em;
   color: #223b50;
 }
-.uz-feature-copy p { font-size: .92rem; line-height: 1.6; margin-bottom: 1rem; }
+.uz-feature-copy p { font-size: .92rem; line-height: 1.6; min-height: 8em; margin-bottom: 1rem; }
 .uz-feature-link { margin-top: auto; font-size: .9rem; font-weight: 600; }
+.uz-feature-link, .uz-feature-link:visited { color: #3273dc; }
 .uz-capability-note, .uz-download-note {
   font-size: .88rem;
   color: #536879;
@@ -99,31 +103,50 @@ a:focus-visible, button:focus-visible, video:focus-visible {
   outline-offset: 3px;
 }
 .uz-overview-copy { max-width: 860px; margin: 0 auto; line-height: 1.8; }
-.uz-features { padding-top: 1rem; }
+.uz-features { padding-top: 1rem; background: #f5f8fb; }
 .uz-features > .container > .title { margin-bottom: 2rem; }
-.uz-features .results-carousel video {
+.uz-feature-carousel {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.uz-feature-carousel::-webkit-scrollbar { display: none; }
+.uz-feature-carousel .item {
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  scroll-snap-align: start;
+}
+.uz-feature-carousel video {
   display: block;
   width: 100%;
-  height: auto;
-  aspect-ratio: 16 / 9;
+  height: 100%;
   object-fit: contain;
-  background: #101820;
 }
-.uz-task-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.2rem;
-  margin-top: 1.5rem;
-}
-.uz-task-card {
-  width: 100%;
-  min-width: 0;
-  margin: 0;
+.uz-carousel-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
   border: 1px solid #dce5ec;
-  border-radius: 12px;
-  overflow: hidden;
-  background: #fff;
+  border-radius: 50%;
+  background: #fffffff0;
+  color: #223b50;
+  font-size: 1.65rem;
+  line-height: 1;
+  cursor: pointer;
 }
+.uz-carousel-prev { left: .4rem; }
+.uz-carousel-next { right: .4rem; }
+.uz-task-grid { margin-top: 1.5rem; }
 .uz-task-media {
   display: block;
   width: 100%;
@@ -136,26 +159,10 @@ a:focus-visible, button:focus-visible, video:focus-visible {
   height: 100%;
   object-fit: contain;
 }
-.uz-task-card figcaption {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: calc(2.8em + 1.5rem);
-  padding: .75rem;
-  text-align: center;
-  font-weight: 600;
-  font-size: 1rem;
-  line-height: 1.4;
-}
-@media (max-width: 767px) {
-  .uz-task-grid { grid-template-columns: minmax(0, 1fr); }
-  .uz-task-card figcaption { min-height: 0; }
-}
 @media (max-width: 1023px) {
-  .uz-feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .uz-feature-grid, .uz-task-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 640px) {
-  .uz-feature-grid { grid-template-columns: minmax(0, 1fr); }
+  .uz-feature-grid, .uz-task-grid { grid-template-columns: minmax(0, 1fr); }
   .uz-section-intro .title { font-size: 2rem; }
-  .uz-current-platform { padding: 2.5rem 1rem; }
 }

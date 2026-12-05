@@ -1,0 +1,470 @@
+[
+  {
+    "id": "island",
+    "source": "static/videos/scene/island.mp4",
+    "source_sha256": "e0505ccfe5272bd48b7bf84e4d857fefaf6e14197b6f24cd7f8c2e4f465f7970",
+    "poster": "static/previews/features/island.webp",
+    "poster_sha256": "df9a5125495d02938f17d23436ac80d9495ea03f7e633de31851b3d33db33993",
+    "bytes": 7762,
+    "timestamp_seconds": 0.5,
+    "sample_aspect_ratio": "7227/7232",
+    "content_size": [
+      640,
+      360
+    ],
+    "canvas_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "id": "factory",
+    "source": "static/videos/scene/factory.mp4",
+    "source_sha256": "0029c7e4da89e65e5366ac649ff8d59cfa6953da0b2db978322fd230776897a4",
+    "poster": "static/previews/features/factory.webp",
+    "poster_sha256": "e1ed0d122a092a1cb59061fc0ca7f5009682decfb3d24b61ecb509a0d2d7caeb",
+    "bytes": 22208,
+    "timestamp_seconds": 0.5,
+    "sample_aspect_ratio": "7227/7232",
+    "content_size": [
+      640,
+      360
+    ],
+    "canvas_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "id": "forest",
+    "source": "static/videos/scene/forest.mp4",
+    "source_sha256": "ad50ca05c10e964bfbaf6e97c97c66a9a84d676f6d99ea562761b114bb13b108",
+    "poster": "static/previews/features/forest.webp",
+    "poster_sha256": "c0b4c963d4dbfbe2722e6f523ee89790bf6c23f4ede236f1577ef77c585f1324",
+    "bytes": 24020,
+    "timestamp_seconds": 0.5,
+    "sample_aspect_ratio": "3447/3448",
+    "content_size": [
+      640,
+      360
+    ],
+    "canvas_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "id": "cave",
+    "source": "static/videos/scene/cave.mp4",
+    "source_sha256": "16adba033b29206801c31497800929a376b2319b9801b4ecaafb7908b1c26012",
+    "poster": "static/previews/features/cave.webp",
+    "poster_sha256": "df29bee5e669d59848340ad32b5bc9a156b4de667d6140669825d1c50ed9daae",
+    "bytes": 29958,
+    "timestamp_seconds": 0.5,
+    "sample_aspect_ratio": "1",
+    "content_size": [
+      640,
+      359
+    ],
+    "canvas_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "id": "town",
+    "source": "static/videos/scene/town.mp4",
+    "source_sha256": "ae77f59f1e0b96dd3d77dc6c71f612719cefa175fff1bdbdc4bdaeaf0640bf85",
+    "poster": "static/previews/features/town.webp",
+    "poster_sha256": "ead539a275b36c476ed031aaf9660c176c62bd160486b50f82a04ec0be619ec5",
+    "bytes": 30320,
+    "timestamp_seconds": 0.5,
+    "sample_aspect_ratio": "24211/24196",
+    "content_size": [
+      640,
+      359
+    ],
+    "canvas_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "id": "museum",
+    "source": "static/videos/scene/museum.mp4",
+    "source_sha256": "c35223b8cfba1ee7d316a947da835c22388c581d8ebe94ea95f59b34bf2637eb",
+    "poster": "static/previews/features/museum.webp",
+    "poster_sha256": "e2fd770b016041538b58b5e876fb386e8e102889af21c57644b05c0eb33eb3d6",
+    "bytes": 12312,
+    "timestamp_seconds": 0.5,
+    "sample_aspect_ratio": "3609/3608",
+    "content_size": [
+      640,
+      360
+    ],
+    "canvas_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "id": "parkinglot",
+    "source": "static/videos/scene/parkinglot.mp4",
+    "source_sha256": "b1f411eb6aeeb75fc5bb8173d8305914945bef4ff75912edbaf2269975ba1834",
+    "poster": "static/previews/features/parkinglot.webp",
+    "poster_sha256": "e9c66a9569dac463dd09549003d238574ccb7c0072f9ca7b46c6c74ef6c2d64f",
+    "bytes": 12040,
+    "timestamp_seconds": 0.5,
+    "sample_aspect_ratio": "3447/3448",
+    "content_size": [
+      640,
+      360
+    ],
+    "canvas_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "id": "classroom",
+    "source": "static/videos/scene/classroom.mp4",
+    "source_sha256": "bc2d48742ac4bfddfa72a642eac647f3b17812f484e6f0da5e4007ebd4a97dc2",
+    "poster": "static/previews/features/classroom.webp",
+    "poster_sha256": "6d50ef8fc37a7d056594b7fb59585db76597f274e3b175217dc3bc3f740bba94",
+    "bytes": 12182,
+    "timestamp_seconds": 0.5,
+    "sample_aspect_ratio": "10720/10721",
+    "content_size": [
+      639,
+      360
+    ],
+    "canvas_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "id": "city",
+    "source": "static/videos/scene/city.mp4",
+    "source_sha256": "8291bae99187454bda4f957e3e5427d508c0601479995dd128313d9853adb8f0",
+    "poster": "static/previews/features/city.webp",
+    "poster_sha256": "64e3aca9910b307e52177104c885893098d6097d60a35b0294f576b55de34a01",
+    "bytes": 10632,
+    "timestamp_seconds": 0.5,
+    "sample_aspect_ratio": "23280/23287",
+    "content_size": [
+      638,
+      360
+    ],
+    "canvas_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "id": "human",
+    "source": "static/videos/body/human.mp4",
+    "source_sha256": "3451f8eca856de63556f2383aaeecb2772c2ca8ee65885fbe9798ef9551cb226",
+    "poster": "static/previews/features/human.webp",
+    "poster_sha256": "c1d5bb463a4224d6cf5b48d02d62c8dabad7b64c53581332808d382520bbe125",
+    "bytes": 19520,
+    "timestamp_seconds": 0.5,
+    "sample_aspect_ratio": "4/3",
+    "content_size": [
+      640,
+      360
+    ],
+    "canvas_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "id": "machine",
+    "source": "static/videos/body/machine.mp4",
+    "source_sha256": "dfe92e48861894e77ce5ee20fb25c904d1aefe0e3da9a67b69fd02482114f05d",
+    "poster": "static/previews/features/machine.webp",
+    "poster_sha256": "0a7411184c5f122d0357d2c317306720e93375bbcfea2cc8a06702476072b65b",
+    "bytes": 12196,
+    "timestamp_seconds": 0.5,
+    "sample_aspect_ratio": "4/3",
+    "content_size": [
+      640,
+      360
+    ],
+    "canvas_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "id": "animal",
+    "source": "static/videos/body/animal.mp4",
+    "source_sha256": "76eb3c9a8ccc7951de7d9e6d7d3f20e9ca1f6858ffc103943d7f676488fda04f",
+    "poster": "static/previews/features/animal.webp",
+    "poster_sha256": "8766d941bd09a50ddf96796f75fcac89e062f6e119e6b908a899677929633c87",
+    "bytes": 12616,
+    "timestamp_seconds": 0.5,
+    "sample_aspect_ratio": "4/3",
+    "content_size": [
+      640,
+      360
+    ],
+    "canvas_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "id": "drone",
+    "source": "static/videos/body/drone.mp4",
+    "source_sha256": "601bfd203b31c6d87c131d5e0b53225355cd7a691bbaf3456ecc8f810a63f5c1",
+    "poster": "static/previews/features/drone.webp",
+    "poster_sha256": "30a2c86f6c57c3b1508e26772c348005def1ea92c9cd736cf5effbee05353540",
+    "bytes": 26118,
+    "timestamp_seconds": 0.5,
+    "sample_aspect_ratio": "1",
+    "content_size": [
+      640,
+      360
+    ],
+    "canvas_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "id": "motorbike",
+    "source": "static/videos/body/motorbike.mp4",
+    "source_sha256": "49c66c09a9cdd27f4dbf5a512d66c5716658f0d9372010758a2ce3523533a00f",
+    "poster": "static/previews/features/motorbike.webp",
+    "poster_sha256": "f3e8cc6991af01596dd5bfef07c0fb92f4a20690b348765ecf19d7bf6a5c5158",
+    "bytes": 21254,
+    "timestamp_seconds": 0.5,
+    "sample_aspect_ratio": "1",
+    "content_size": [
+      640,
+      360
+    ],
+    "canvas_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "id": "robot",
+    "source": "static/videos/body/mobilerobot.mp4",
+    "source_sha256": "162e6b56fe09ed0340dd9b880720650ca06b2e1e63868a777af68975f029e682",
+    "poster": "static/previews/features/robot.webp",
+    "poster_sha256": "f03404094917f31f746f9b571c0c7a02bd5106b71711b34676e35489e825505d",
+    "bytes": 16946,
+    "timestamp_seconds": 0.5,
+    "sample_aspect_ratio": "1",
+    "content_size": [
+      640,
+      360
+    ],
+    "canvas_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "id": "car",
+    "source": "static/videos/body/car.mp4",
+    "source_sha256": "b94d3a41313c2bf2da8d43a4bddd9b8757fa99f0bacaac7f2af2e7473d2267f6",
+    "poster": "static/previews/features/car.webp",
+    "poster_sha256": "e5c0a50942d9aa5e3105feaee98c121f656fd528fbeb2ae0aaf310c7cbd9a2aa",
+    "bytes": 23476,
+    "timestamp_seconds": 0.5,
+    "sample_aspect_ratio": "1",
+    "content_size": [
+      640,
+      360
+    ],
+    "canvas_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "id": "climb_ladder",
+    "source": "static/videos/interaction/climb_ladder.mp4",
+    "source_sha256": "0a4ca74043bc37eeebd8e2bf899970ba11a00b5fac56e5705f7fe4cddf065a50",
+    "poster": "static/previews/features/climb_ladder.webp",
+    "poster_sha256": "aab4b6b65c6c2f997149a7d73d7a159e5a148a77795587a49b40f5ad88845a8a",
+    "bytes": 24810,
+    "timestamp_seconds": 0.5,
+    "sample_aspect_ratio": "4/3",
+    "content_size": [
+      640,
+      360
+    ],
+    "canvas_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "id": "kick",
+    "source": "static/videos/interaction/kick.mp4",
+    "source_sha256": "90c4ac09c6474e2fdcc4dc6f94d70e9a448658daec8f5e7607d5bca374e28897",
+    "poster": "static/previews/features/kick.webp",
+    "poster_sha256": "9c9b7778d4ec763a0c6c6482d0bc72210af1075ca7cf951236ac85e16cf4b8e3",
+    "bytes": 5848,
+    "timestamp_seconds": 0.5,
+    "sample_aspect_ratio": "4/3",
+    "content_size": [
+      640,
+      360
+    ],
+    "canvas_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "id": "climb_woman",
+    "source": "static/videos/interaction/climb_woman.mp4",
+    "source_sha256": "d9099d5e344822d0db7be18139050fb2f226c66fe2917abf561e884f0dc57406",
+    "poster": "static/previews/features/climb_woman.webp",
+    "poster_sha256": "9359386f7586179d76ecce9c7216d21b4e8782e62f2de2bcc3546962de864be2",
+    "bytes": 10882,
+    "timestamp_seconds": 0.5,
+    "sample_aspect_ratio": "1",
+    "content_size": [
+      640,
+      360
+    ],
+    "canvas_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "id": "climb",
+    "source": "static/videos/interaction/climb.mp4",
+    "source_sha256": "ce6d4ae92b99e87ea8c4d1574c9f468ca53dba270a76f283921d3a1c711ba36c",
+    "poster": "static/previews/features/climb.webp",
+    "poster_sha256": "75f193b83e7481e1c0b6d97bdc2d8af6dd218ff9f007b054c413708ed6735ead",
+    "bytes": 30718,
+    "timestamp_seconds": 0.5,
+    "sample_aspect_ratio": "1",
+    "content_size": [
+      640,
+      360
+    ],
+    "canvas_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "id": "squat",
+    "source": "static/videos/interaction/squat.mp4",
+    "source_sha256": "556c0357364b77dc1af557573018a8022cc2ad7ced4a930de449b9fdabb892a1",
+    "poster": "static/previews/features/squat.webp",
+    "poster_sha256": "a9d33ec7840682b42c0f7ad056b3a5393db1aea17e8aa39da48eb1933f6e3751",
+    "bytes": 12480,
+    "timestamp_seconds": 0.5,
+    "sample_aspect_ratio": "4/3",
+    "content_size": [
+      640,
+      360
+    ],
+    "canvas_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "id": "jump",
+    "source": "static/videos/interaction/jump.mp4",
+    "source_sha256": "d083d34bb6f2a4b92cc679b77fc50b4fda01ae808c8b2c15e17e4d84543d6225",
+    "poster": "static/previews/features/jump.webp",
+    "poster_sha256": "3190148adb4b533c10e81cd3968d8b82300d3fe8e049a9b61b576b15c9b1f599",
+    "bytes": 29818,
+    "timestamp_seconds": 0.5,
+    "sample_aspect_ratio": "1",
+    "content_size": [
+      640,
+      360
+    ],
+    "canvas_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "id": "opendoor",
+    "source": "static/videos/interaction/open_door.mp4",
+    "source_sha256": "a2d29e519d803738230a3b552c21b1a2ec4d7bd3b770f79601cfefd430b7338e",
+    "poster": "static/previews/features/opendoor.webp",
+    "poster_sha256": "2179ad3aa9cde24e641a3f71aed14d88b9576018e1079d3c4da8af1d6fca4ac5",
+    "bytes": 10016,
+    "timestamp_seconds": 0.5,
+    "sample_aspect_ratio": "19200/19199",
+    "content_size": [
+      640,
+      351
+    ],
+    "canvas_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "id": "sit",
+    "source": "static/videos/interaction/sit.mp4",
+    "source_sha256": "7b6d970ec2e405e9768a072fb154d087f2b19a78fa92986e20ae72d0473ef6c8",
+    "poster": "static/previews/features/sit.webp",
+    "poster_sha256": "7dbc6cd6c309856e7704411722153b9a2a0c4cb371c89ebc6dfa894d5cad1fb0",
+    "bytes": 27238,
+    "timestamp_seconds": 0.5,
+    "sample_aspect_ratio": "4/3",
+    "content_size": [
+      640,
+      360
+    ],
+    "canvas_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "id": "enter_exit_car",
+    "source": "static/videos/interaction/enter_exit_car.mp4",
+    "source_sha256": "b5327d335115b157f74d4fa52f25d6ae6b2f8dd9db1fa2b6cc0871a591d7cf42",
+    "poster": "static/previews/features/enter_exit_car.webp",
+    "poster_sha256": "07fc2c50fef3031974389ad7df2c85e44e4aa0eaad5eaf5b93a2706cc70e81d2",
+    "bytes": 23658,
+    "timestamp_seconds": 0.5,
+    "sample_aspect_ratio": "4/3",
+    "content_size": [
+      640,
+      360
+    ],
+    "canvas_size": [
+      640,
+      360
+    ]
+  },
+  {
+    "id": "destroy_car",
+    "source": "static/videos/interaction/destroy_car.mp4",
+    "source_sha256": "f81c44a98e092389065b5f0fcff1ec4e4e1d965b9261c241e1d353ba53169e17",
+    "poster": "static/previews/features/destroy_car.webp",
+    "poster_sha256": "011ffe84bea40e313483a0d8ff33aa8fda27b39dfb496c100cff1410bc604a6f",
+    "bytes": 19172,
+    "timestamp_seconds": 0.5,
+    "sample_aspect_ratio": "3591/3592",
+    "content_size": [
+      640,
+      360
+    ],
+    "canvas_size": [
+      640,
+      360
+    ]
+  }
+]
