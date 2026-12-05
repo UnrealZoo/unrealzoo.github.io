@@ -15,14 +15,6 @@
 .uz-news-entry a { font-size: .88rem; font-weight: 600; }
 .uz-news-entry time { font-weight: 700; }
 
-.uz-eyebrow {
-  color: #35637a;
-  font-size: .78rem;
-  font-weight: 700;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  margin-bottom: .45rem;
-}
 .uz-start-actions {
   display: flex;
   justify-content: center;
@@ -33,14 +25,8 @@
 .uz-current-platform {
   background: #f5f8fb;
   scroll-margin-top: 1rem;
+  padding-top: 0;
 }
-.uz-section-intro {
-  text-align: center;
-  max-width: 780px;
-  margin: 0 auto 2rem;
-}
-.uz-section-intro .title { margin-bottom: 1.5rem; }
-.uz-section-intro .subtitle { margin-bottom: .8rem; }
 .uz-feature-grid, .uz-task-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -164,5 +150,4 @@ a:focus-visible, button:focus-visible, video:focus-visible {
 }
 @media (max-width: 640px) {
   .uz-feature-grid, .uz-task-grid { grid-template-columns: minmax(0, 1fr); }
-  .uz-section-intro .title { font-size: 2rem; }
 }

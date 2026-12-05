@@ -34,7 +34,6 @@ class HomepageUpdatesTests(unittest.TestCase):
         self.assertIn('ICCV 2025 (Highlight)', text)
         self.assertIn('zhong2025unrealzoo', self.source)
         self.assertIn('UnrealZoo+', text)
-        self.assertIn('UE5.7', text)
 
     def test_two_news_entries_are_after_resources_before_teaser(self):
         self.assertIn('id="project-news"', self.source)
@@ -64,7 +63,7 @@ class HomepageUpdatesTests(unittest.TestCase):
         for phrase in ['Unreal Engine', 'UnrealCV', 'MuJoCo', 'MCP', 'Gym', 'UnrealZoo+']:
             self.assertIn(phrase, overview)
         features = self.source.split('id="features"', 1)[1].split('<!-- /Features -->', 1)[0]
-        for title in ['UnrealZoo+', 'Enriching Scenes', 'Enriching Bodies',
+        for title in ['Enriching Scenes', 'Enriching Bodies',
                       'Enriching Interactions', 'Gym Interface for Agents']:
             self.assertIn(title, features)
         self.assertNotIn('youtube.com/embed', features)
@@ -144,6 +143,14 @@ class HomepageUpdatesTests(unittest.TestCase):
         self.assertIn('.uz-feature-grid, .uz-task-grid', css)
         self.assertIn('.uz-feature-card, .uz-task-card', css)
         self.assertNotIn('.uz-current-platform { padding: 2.5rem 1rem;', css)
+
+    def test_features_start_with_cards_without_redundant_intro(self):
+        for phrase in ['Current platform ·', 'More than worlds:',
+                       'Build on the original UnrealZoo collection with practical workflows',
+                       'id="current-platform-title"', 'class="uz-section-intro"']:
+            self.assertNotIn(phrase, self.source)
+        self.assertIn('id="unrealzoo-plus"', self.source)
+        self.assertIn('id="features-title"', self.source)
 
     def test_six_consistent_opt_in_feature_previews(self):
         videos = [v for v in self.page.videos if v.get('class') == 'uz-feature-video']
