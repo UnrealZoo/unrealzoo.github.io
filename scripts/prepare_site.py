@@ -49,6 +49,17 @@ def prepare(website, docs, output, docs_commit, website_commit, max_bytes=950_00
             shutil.copy2(website / name, output / name)
     shutil.copytree(website / 'static', output / 'static')
     shutil.copytree(docs, output / 'doc')
+    # Keep the old icon bundle in Git for offline SVG generation, not in Pages.
+    # Fail closed if any shipped runtime page/script/style still mentions it.
+    excluded_unused_runtime = []
+    retired = output / 'static/js/fontawesome.all.min.js'
+    if retired.is_file():
+        for page in output.rglob('*'):
+            if page != retired and page.suffix in {'.html', '.js', '.css'}:
+                if retired.name in page.read_text(errors='replace'):
+                    raise ValueError('Retired icon bundle is still referenced: ' + str(page.relative_to(output)))
+        retired.unlink()
+        excluded_unused_runtime.append('static/js/fontawesome.all.min.js')
     (output / '.nojekyll').touch()
     external = {}
     for path in sorted((output / 'doc/notion/assets/web-video').glob('*.mp4')):
@@ -92,7 +103,7 @@ def prepare(website, docs, output, docs_commit, website_commit, max_bytes=950_00
             list(pool.map(check_remote, external.values()))
     for key in external:
         (output / 'doc' / key).unlink()
-    info = {'docs_repository': 'UnrealZoo/unrealzoo-docs', 'docs_commit': docs_commit, 'website_commit': website_commit, 'external_media': list(external.values())}
+    info = {'docs_repository': 'UnrealZoo/unrealzoo-docs', 'docs_commit': docs_commit, 'website_commit': website_commit, 'external_media': list(external.values()), 'excluded_unused_runtime': excluded_unused_runtime}
     (output / 'doc/build-info.json').write_text(json.dumps(info, indent=2) + '\n')
     size = sum(path.stat().st_size for path in output.rglob('*') if path.is_file())
     if size > max_bytes:
