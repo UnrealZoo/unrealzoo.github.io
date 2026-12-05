@@ -89,6 +89,7 @@ a:focus-visible, button:focus-visible, video:focus-visible {
   outline-offset: 3px;
 }
 .uz-icon { width: 1em; height: 1em; fill: currentColor; vertical-align: -.125em; }
+.hero.teaser > .container { width: 100%; }
 #teaser { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #101820; }
 .image-container picture, .image-container img { display: block; width: 100%; }
 .image-container img { height: auto; aspect-ratio: 2578 / 1557; object-fit: contain; }
