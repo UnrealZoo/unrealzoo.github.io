@@ -81,6 +81,24 @@ class PrepareSiteTests(unittest.TestCase):
             self.module.prepare(self.web, self.docs, self.out, 'not-a-sha', self.websha)
         self.assertFalse(self.out.exists())
 
+    def test_excludes_retired_runtime_bundle_but_keeps_repository_source(self):
+        bundle = self.web / 'static/js/fontawesome.all.min.js'
+        bundle.parent.mkdir(parents=True)
+        bundle.write_bytes(b'old offline icon-extraction input')
+        self.build()
+        self.assertTrue(bundle.is_file())
+        self.assertFalse((self.out / 'static/js/fontawesome.all.min.js').exists())
+        info = json.loads((self.out / 'doc/build-info.json').read_text())
+        self.assertEqual(info['excluded_unused_runtime'], ['static/js/fontawesome.all.min.js'])
+
+    def test_refuses_to_omit_a_still_referenced_runtime_bundle(self):
+        bundle = self.web / 'static/js/fontawesome.all.min.js'
+        bundle.parent.mkdir(parents=True)
+        bundle.write_bytes(b'old icon bundle')
+        (self.web / 'index.html').write_text('<script src="static/js/fontawesome.all.min.js"></script>')
+        with self.assertRaisesRegex(ValueError, 'still referenced'):
+            self.build()
+
     def test_enforces_publish_budget(self):
         with self.assertRaises(ValueError):
             self.build(max_bytes=10)
