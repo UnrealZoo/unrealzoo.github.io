@@ -57,6 +57,16 @@
     var visible = new Set();
     var pending = new WeakSet();
     var images = Array.from(document.querySelectorAll('img[data-src]'));
+    var bufferedLoops = new WeakMap();
+    videos.forEach(function (video) {
+      if (!video.hasAttribute('data-buffered-loop') || !ambient.has(video)) return;
+      var button = video.parentElement && video.parentElement.querySelector('.uz-task-toggle');
+      bufferedLoops.set(video, {
+        button: button, userPaused: false, blocked: false, failed: false,
+        playLabel: button && button.getAttribute('aria-label') || 'Play demonstration'
+      });
+      video.controls = false;
+    });
 
     function transfer(element, attribute) {
       var value = element.getAttribute('data-' + attribute);
@@ -71,6 +81,8 @@
     }
 
     function loadVideo(video) {
+      // Task loops are small enough to fetch completely before playback.
+      if (bufferedLoops.has(video)) video.preload = 'auto';
       loadPoster(video);
       var changed = transfer(video, 'src');
       video.querySelectorAll('source[data-src]').forEach(function (source) {
@@ -114,7 +126,75 @@
       return rect.width && rect.height ? Math.max(0, right - left) * Math.max(0, bottom - top) / (rect.width * rect.height) : 0;
     }
 
+    function taskButtonState(video, value) {
+      var state = bufferedLoops.get(video);
+      if (!state.button) return;
+      state.button.hidden = false;
+      state.button.setAttribute('data-state', value);
+      state.button.setAttribute('aria-label', value === 'playing' ? state.playLabel.replace(/^Play\b/, 'Pause') : state.playLabel);
+      state.button.setAttribute('aria-busy', String(value === 'waiting'));
+    }
+
+    function taskCanPlay(video) {
+      var state = bufferedLoops.get(video);
+      return !document.hidden && visible.has(video) && visibleRatio(video) >= 0.12 &&
+        !state.userPaused && !state.blocked && !state.failed;
+    }
+
+    function fullyBuffered(video) {
+      // canplaythrough is only an estimate. Require a single actual TimeRange
+      // spanning the whole finite clip (allowing timestamp rounding at edges).
+      var duration = video.duration;
+      if (video.readyState < 1 || !Number.isFinite(duration) || duration <= 0) return false;
+      var ranges = video.buffered;
+      for (var i = 0; ranges && i < ranges.length; i++) {
+        if (ranges.start(i) <= 0.05 && ranges.end(i) >= duration - 0.04) return true;
+      }
+      return false;
+    }
+
+    function playBufferedLoop(video, alreadyLoaded) {
+      var state = bufferedLoops.get(video);
+      if (!taskCanPlay(video)) {
+        video.pause();
+        return;
+      }
+      if (!alreadyLoaded) loadVideo(video);
+      if (pending.has(video) || !video.paused) return;
+      if (!fullyBuffered(video)) {
+        taskButtonState(video, 'waiting');
+        return;
+      }
+      video.muted = true;
+      pending.add(video);
+      function rejected(error) {
+        pending.delete(video);
+        // Visibility-induced AbortError is not an autoplay policy denial.
+        if (error && error.name === 'AbortError' && !taskCanPlay(video)) return;
+        state.blocked = true;
+        taskButtonState(video, 'blocked');
+      }
+      try {
+        var result = video.play();
+        if (result && typeof result.then === 'function') {
+          result.then(function () {
+            pending.delete(video);
+            if (!taskCanPlay(video)) video.pause();
+          }, rejected);
+        } else {
+          pending.delete(video);
+          if (!taskCanPlay(video)) video.pause();
+        }
+      } catch (error) {
+        rejected(error);
+      }
+    }
+
     function playAmbient(video) {
+      if (bufferedLoops.has(video)) {
+        playBufferedLoop(video);
+        return;
+      }
       if (document.hidden || !visible.has(video) || visibleRatio(video) < 0.12) {
         video.pause();
         return;
@@ -147,6 +227,42 @@
       // Scheduling belongs exclusively to the visibility observer.
       video.autoplay = false;
       video.removeAttribute('autoplay');
+      var task = bufferedLoops.get(video);
+      if (task) {
+        ['loadedmetadata', 'progress', 'canplaythrough', 'loadeddata'].forEach(function (event) {
+          video.addEventListener(event, function () { playBufferedLoop(video); });
+        });
+        video.addEventListener('playing', function () {
+          if (!taskCanPlay(video)) {
+            video.pause();
+            return;
+          }
+          taskButtonState(video, 'playing');
+        });
+        video.addEventListener('pause', function () {
+          taskButtonState(video, task.blocked || task.failed ? 'blocked' : 'paused');
+        });
+        video.addEventListener('error', function () {
+          task.failed = true;
+          video.pause();
+          taskButtonState(video, 'blocked');
+        });
+        if (task.button) task.button.addEventListener('click', function () {
+          if (!video.paused || pending.has(video)) {
+            task.userPaused = true;
+            video.pause();
+            taskButtonState(video, 'paused');
+            return;
+          }
+          task.userPaused = false;
+          task.blocked = false;
+          task.failed = false;
+          loadVideo(video);
+          if (visibleRatio(video) >= 0.12) visible.add(video);
+          playBufferedLoop(video, true);
+        });
+        return;
+      }
       if (ambient.has(video)) return;
       var button = video.parentElement && video.parentElement.querySelector('.uz-preview-play');
       function restoreButton() {
@@ -191,7 +307,20 @@
       }, { rootMargin: '300px 0px', threshold: 0.01 });
       // No horizontal margin or scrollMargin: preserve overflow clipping so
       // only each gallery's active slide can start fetching its media.
-      videos.concat(images).forEach(function (element) { nearObserver.observe(element); });
+      videos.concat(images).forEach(function (element) {
+        if (!bufferedLoops.has(element)) nearObserver.observe(element);
+      });
+      var taskVideos = videos.filter(function (video) { return bufferedLoops.has(video); });
+      if (taskVideos.length) {
+        var taskNearObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting || entry.intersectionRatio < 0.01) return;
+            loadVideo(entry.target);
+            taskNearObserver.unobserve(entry.target);
+          });
+        }, { rootMargin: '800px 0px', threshold: 0.01 });
+        taskVideos.forEach(function (video) { taskNearObserver.observe(video); });
+      }
 
       var playbackObserver = new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {

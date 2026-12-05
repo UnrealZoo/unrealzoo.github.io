@@ -71,17 +71,18 @@ class HomepageUpdatesTests(unittest.TestCase):
             self.assertIn(title, features)
         self.assertNotIn('youtube.com/embed', features)
 
-    def test_three_real_task_gifs_share_one_responsive_grid(self):
+    def test_three_looping_task_videos_share_one_responsive_grid(self):
         self.assertEqual(self.source.count('class="uz-task-card"'), 3)
         self.assertIn('class="uz-task-grid"', self.source)
         for name in ['navigation', 'tracking', 'cooperation']:
-            self.assertIn(f'static/previews/tasks/{name}.gif', self.source)
+            self.assertIn(f'static/previews/task-loops/{name}.mp4', self.source)
+            self.assertNotIn(f'data-src="static/previews/tasks/{name}.gif"', self.source)
             self.assertIn(f'./static/videos/{name}.mp4', self.page.links)
         css = (ROOT / 'static/css/homepage-updates.css').read_text()
         self.assertRegex(css, r'\.uz-task-grid\s*\{[^}]*repeat\(3,\s*minmax\(0,\s*1fr\)\)')
         self.assertIn('data-autoplay', (ROOT / 'static/js/index.js').read_text())
 
-    def test_task_gifs_are_complete_small_looping_animations(self):
+    def test_original_task_gifs_remain_complete_preserved_archives(self):
         import struct
         import hashlib
         from fractions import Fraction
@@ -133,7 +134,7 @@ class HomepageUpdatesTests(unittest.TestCase):
         self.assertNotIn('class="hero is-light is-small"', self.source)
         self.assertEqual(self.source.count('class="uz-feature-carousel"'), 3)
         self.assertEqual(self.source.count('class="uz-carousel-arrow '), 6)
-        legacy = [v for v in self.page.videos if 'data-autoplay' in v and v.get('id') != 'teaser']
+        legacy = [v for v in self.page.videos if 'data-autoplay' in v and v.get('id') != 'teaser' and 'data-buffered-loop' not in v]
         self.assertEqual(len(legacy), 26)
         for video in legacy:
             poster = ROOT / video['poster']

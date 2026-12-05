@@ -49,17 +49,25 @@ def prepare(website, docs, output, docs_commit, website_commit, max_bytes=950_00
             shutil.copy2(website / name, output / name)
     shutil.copytree(website / 'static', output / 'static')
     shutil.copytree(docs, output / 'doc')
-    # Keep the old icon bundle in Git for offline SVG generation, not in Pages.
-    # Fail closed if any shipped runtime page/script/style still mentions it.
-    excluded_unused_runtime = []
-    retired = output / 'static/js/fontawesome.all.min.js'
-    if retired.is_file():
-        for page in output.rglob('*'):
-            if page != retired and page.suffix in {'.html', '.js', '.css'}:
-                if retired.name in page.read_text(errors='replace'):
-                    raise ValueError('Retired icon bundle is still referenced: ' + str(page.relative_to(output)))
-        retired.unlink()
-        excluded_unused_runtime.append('static/js/fontawesome.all.min.js')
+    # Keep offline generator inputs and retired widgets in Git, not in Pages.
+    # Check only files that will actually ship; retired bundles may reference one another.
+    retired_paths = [
+        'static/js/fontawesome.all.min.js', 'static/images/logo.png',
+        'static/js/bulma-carousel.js', 'static/js/bulma-carousel.min.js',
+        'static/js/bulma-slider.js', 'static/js/bulma-slider.min.js',
+        'static/css/bulma-carousel.min.css', 'static/css/bulma-slider.min.css',
+        'static/css/fontawesome.all.min.css', 'static/css/bulma.css.map.txt',
+    ]
+    retired = {output / name for name in retired_paths if (output / name).is_file()}
+    for page in output.rglob('*'):
+        if page not in retired and page.suffix in {'.html', '.js', '.css'}:
+            text = page.read_text(errors='replace')
+            for asset in retired:
+                if asset.name in text:
+                    raise ValueError('Retired asset is still referenced: ' + str(page.relative_to(output)))
+    excluded_unused_runtime = [name for name in retired_paths if output / name in retired]
+    for asset in retired:
+        asset.unlink()
     (output / '.nojekyll').touch()
     external = {}
     for path in sorted((output / 'doc/notion/assets/web-video').glob('*.mp4')):

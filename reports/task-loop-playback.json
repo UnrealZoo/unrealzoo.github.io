@@ -1,0 +1,367 @@
+{
+  "policy": "Prioritize steady playback: preload near viewport, buffer entire short clip before starting, pause offscreen/hidden, retain explicit user pause. No claim of instant start or all-device guarantees.",
+  "gif_bytes": 5837045,
+  "loop_mp4_bytes": 1364607,
+  "reduction_percent": 76.62,
+  "encoding": "640x360, 24fps H264/yuv420p, no B frames, 1s GOP, faststart, silent like GIF. Original files preserved.",
+  "desktop_sample": {
+    "elapsed": 49718.699999809265,
+    "probe": {
+      "task-nav": {
+        "frames": 1192,
+        "loops": 4,
+        "maxGap": 83.29999999999995,
+        "waits": [
+          {
+            "time": 0,
+            "started": 11035.900000095367,
+            "bufferEnd": 10.666667,
+            "ms": 3.4000000953674316
+          },
+          {
+            "time": 0,
+            "started": 21706.099999904633,
+            "bufferEnd": 10.666667,
+            "ms": 3
+          },
+          {
+            "time": 0,
+            "started": 32375.800000190735,
+            "bufferEnd": 10.666667,
+            "ms": 2.5
+          },
+          {
+            "time": 0,
+            "started": 43045.09999990463,
+            "bufferEnd": 10.666667,
+            "ms": 2.5
+          }
+        ],
+        "errors": 0,
+        "baseTotal": 0,
+        "baseDropped": 0,
+        "firstBuffer": {
+          "start": 0,
+          "end": 10.666667,
+          "duration": 10.666667
+        }
+      },
+      "task-track": {
+        "frames": 1189,
+        "loops": 5,
+        "maxGap": 116.69999999999993,
+        "waits": [
+          {
+            "time": 0,
+            "started": 9332.300000190735,
+            "bufferEnd": 8.958333,
+            "ms": 3.299999713897705
+          },
+          {
+            "time": 0,
+            "started": 18293.900000095367,
+            "bufferEnd": 8.958333,
+            "ms": 3.0999999046325684
+          },
+          {
+            "time": 0,
+            "started": 27255.400000095367,
+            "bufferEnd": 8.958333,
+            "ms": 3.0999999046325684
+          },
+          {
+            "time": 0,
+            "started": 36216.800000190735,
+            "bufferEnd": 8.958333,
+            "ms": 4
+          },
+          {
+            "time": 0,
+            "started": 45178.5,
+            "bufferEnd": 8.958333,
+            "ms": 3.9000000953674316
+          }
+        ],
+        "errors": 0,
+        "baseTotal": 0,
+        "baseDropped": 0,
+        "firstBuffer": {
+          "start": 0,
+          "end": 8.958333,
+          "duration": 8.958333
+        }
+      },
+      "task-cooperation": {
+        "frames": 1190,
+        "loops": 3,
+        "maxGap": 66.79999999999927,
+        "waits": [
+          {
+            "time": 0,
+            "started": 12962.900000095367,
+            "bufferEnd": 12.583333,
+            "ms": 4.300000190734863
+          },
+          {
+            "time": 0,
+            "started": 25550.700000286102,
+            "bufferEnd": 12.583333,
+            "ms": 3.799999713897705
+          },
+          {
+            "time": 0,
+            "started": 38137.800000190735,
+            "bufferEnd": 12.583333,
+            "ms": 4
+          }
+        ],
+        "errors": 0,
+        "baseTotal": 0,
+        "baseDropped": 0,
+        "firstBuffer": {
+          "start": 0,
+          "end": 12.583333,
+          "duration": 12.583333
+        }
+      }
+    },
+    "viewport": {
+      "innerWidth": 1440,
+      "outerWidth": 1500
+    },
+    "videos": [
+      {
+        "id": "task-nav",
+        "total": 1196,
+        "dropped": 0,
+        "paused": false,
+        "error": null
+      },
+      {
+        "id": "task-track",
+        "total": 1196,
+        "dropped": 0,
+        "paused": false,
+        "error": null
+      },
+      {
+        "id": "task-cooperation",
+        "total": 1196,
+        "dropped": 1,
+        "paused": false,
+        "error": null
+      }
+    ]
+  },
+  "throttled_sample": {
+    "elapsed": 42170.7000002861,
+    "probe": {
+      "task-nav": {
+        "frames": 836,
+        "loops": 3,
+        "maxGap": 99.89999999999964,
+        "waits": [
+          {
+            "time": 0,
+            "started": 19527.900000095367,
+            "bufferEnd": 10.666667,
+            "ms": 3.6999998092651367
+          },
+          {
+            "time": 0,
+            "started": 30197.799999713898,
+            "bufferEnd": 10.666667,
+            "ms": 2.8000001907348633
+          },
+          {
+            "time": 0,
+            "started": 40866.699999809265,
+            "bufferEnd": 10.666667,
+            "ms": 3.5
+          }
+        ],
+        "errors": 0,
+        "baseTotal": 0,
+        "baseDropped": 0,
+        "firstBuffer": {
+          "start": 0,
+          "end": 10.666667,
+          "duration": 10.666667
+        }
+      },
+      "task-track": {
+        "frames": 811,
+        "loops": 3,
+        "maxGap": 100.10000000000036,
+        "waits": [
+          {
+            "time": 0,
+            "started": 18716.799999713898,
+            "bufferEnd": 8.958333,
+            "ms": 3.8000001907348633
+          },
+          {
+            "time": 0,
+            "started": 27679.400000095367,
+            "bufferEnd": 8.958333,
+            "ms": 4.199999809265137
+          },
+          {
+            "time": 0,
+            "started": 36641.2999997139,
+            "bufferEnd": 8.958333,
+            "ms": 4.300000190734863
+          }
+        ],
+        "errors": 0,
+        "baseTotal": 0,
+        "baseDropped": 0,
+        "firstBuffer": {
+          "start": 0,
+          "end": 8.958333,
+          "duration": 8.958333
+        }
+      },
+      "task-cooperation": {
+        "frames": 796,
+        "loops": 2,
+        "maxGap": 66.80000000000291,
+        "waits": [
+          {
+            "time": 0,
+            "started": 23230.099999904633,
+            "bufferEnd": 12.583333,
+            "ms": 4.699999809265137
+          },
+          {
+            "time": 0,
+            "started": 35818.2999997139,
+            "bufferEnd": 12.583333,
+            "ms": 5.900000095367432
+          }
+        ],
+        "errors": 0,
+        "baseTotal": 0,
+        "baseDropped": 0,
+        "firstBuffer": {
+          "start": 0,
+          "end": 12.583333,
+          "duration": 12.583333
+        }
+      }
+    },
+    "videos": [
+      {
+        "id": "task-nav",
+        "total": 845,
+        "dropped": 0,
+        "paused": false,
+        "error": null
+      },
+      {
+        "id": "task-track",
+        "total": 824,
+        "dropped": 0,
+        "paused": false,
+        "error": null
+      },
+      {
+        "id": "task-cooperation",
+        "total": 802,
+        "dropped": 0,
+        "paused": false,
+        "error": null
+      }
+    ],
+    "ready_ms": 9169.400000095367,
+    "network_mbps": 1.6,
+    "latency_ms": 150,
+    "cpu_throttle": 4
+  },
+  "mobile_emulation_focused_samples": [
+    {
+      "id": "task-nav",
+      "paused": false,
+      "total": 2058,
+      "dropped": 0,
+      "width": 340,
+      "height": 191.25,
+      "error": null,
+      "loops": 8,
+      "overflow": false,
+      "focused_total": 336,
+      "focused_dropped": 0,
+      "focused_loops": 2
+    },
+    {
+      "id": "task-track",
+      "paused": false,
+      "total": 2403,
+      "dropped": 677,
+      "width": 340,
+      "height": 191.25,
+      "error": null,
+      "loops": 11,
+      "overflow": false,
+      "focused_total": 336,
+      "focused_dropped": 0,
+      "focused_loops": 2
+    },
+    {
+      "id": "task-cooperation",
+      "paused": false,
+      "total": 2064,
+      "dropped": 1690,
+      "width": 340,
+      "height": 191.25,
+      "error": null,
+      "loops": 6,
+      "overflow": false,
+      "focused_total": 336,
+      "focused_dropped": 0,
+      "focused_loops": 1
+    }
+  ],
+  "controls": {
+    "user_pause_persists": true,
+    "offscreen_pause": true,
+    "hidden_tab_pause": {
+      "hidden": true,
+      "paused": true
+    },
+    "visible_resume": true
+  },
+  "autoplay_fallback": {
+    "synthetic_policy_denial": {
+      "paused": true,
+      "hidden": false,
+      "state": "blocked",
+      "opacity": "1"
+    },
+    "native_play_after_real_click": true
+  },
+  "layout_viewports": [
+    1440,
+    1024,
+    768,
+    640,
+    390,
+    320
+  ],
+  "noscript_checked": [
+    1440,
+    390
+  ],
+  "python_tests_passed": 28,
+  "js_harnesses": [
+    "tests/media_loader.cjs",
+    "tests/task_buffer.cjs"
+  ],
+  "publication_preflight_bytes": 949608344,
+  "measurement_notes": [
+    "Physical window enlarged to match emulated desktop.",
+    "Ignore pre-play poster/metadata frame gap; only measure ongoing playback.",
+    "Native loop seek waiting events were brief with fully buffered content, not network rebuffering.",
+    "Phone layout is Chromium emulation, not physical iPhone/Android hardware."
+  ]
+}

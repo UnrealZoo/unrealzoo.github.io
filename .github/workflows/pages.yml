@@ -35,6 +35,11 @@ jobs:
             static/previews
       - name: Test publication assembly and homepage
         run: python -m unittest discover -s website/tests -v
+      - name: Test deferred and fully buffered media behavior
+        run: |
+          node --check website/static/js/index.js
+          node website/tests/media_loader.cjs
+          node website/tests/task_buffer.cjs
       - name: Check published source revisions
         id: revision
         env:

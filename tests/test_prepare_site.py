@@ -91,6 +91,18 @@ class PrepareSiteTests(unittest.TestCase):
         info = json.loads((self.out / 'doc/build-info.json').read_text())
         self.assertEqual(info['excluded_unused_runtime'], ['static/js/fontawesome.all.min.js'])
 
+    def test_retired_logo_is_not_published_but_original_media_is(self):
+        logo = self.web / 'static/images/logo.png'
+        logo.parent.mkdir(parents=True)
+        logo.write_bytes(b'offline favicon source')
+        gif = self.web / 'static/original.gif'
+        gif.write_bytes(b'preserved original animation fixture')
+        self.build()
+        self.assertTrue(logo.is_file())
+        self.assertFalse((self.out / 'static/images/logo.png').exists())
+        self.assertEqual((self.out / 'static/original.gif').read_bytes(), gif.read_bytes())
+        self.assertEqual((self.out / 'static/video.mp4').read_bytes(), (self.web / 'static/video.mp4').read_bytes())
+
     def test_refuses_to_omit_a_still_referenced_runtime_bundle(self):
         bundle = self.web / 'static/js/fontawesome.all.min.js'
         bundle.parent.mkdir(parents=True)

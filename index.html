@@ -31,12 +31,12 @@
 
   <link rel="stylesheet" href="./static/css/bulma.min.css">
   <link rel="stylesheet" href="./static/css/index.css?v=a6c66cfeee03">
-  <link rel="stylesheet" href="./static/css/homepage-updates.css?v=2d18bc9e2161">
+  <link rel="stylesheet" href="./static/css/homepage-updates.css?v=765fbee8ee77">
   <link rel="icon" type="image/png" sizes="32x32" href="./static/images/favicon-32.png">
 
-  <script defer src="./static/js/index.js?v=61cd1d0461dc"></script>
+  <script defer src="./static/js/index.js?v=e5d6e10209e3"></script>
 <noscript><style>
-  #teaser, .uz-feature-video, .uz-feature-carousel video, .uz-preview-play, .uz-embed-play, .uz-carousel-arrow, img[data-src] { display: none !important; }
+  #teaser, .uz-feature-video, .uz-feature-carousel video, .uz-task-video, .uz-task-toggle, .uz-task-original, .uz-preview-play, .uz-embed-play, .uz-carousel-arrow, img[data-src] { display: none !important; }
   .uz-noscript-media { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
   .uz-noscript-media img, .uz-task-media noscript img { display: block; width: 100%; height: 100%; object-fit: contain; }
   .uz-task-media noscript { display: contents; }
@@ -545,21 +545,30 @@
     <h3 class="title is-3 has-text-centered" id="gym-interface-title">Gym Interface for Agents</h3>
     <div class="uz-task-grid">
       <figure class="uz-task-card">
-        <a class="uz-task-media" href="./static/videos/navigation.mp4" aria-label="Open Embodied Visual Navigation demonstration">
-          <img id="task-nav" data-src="static/previews/tasks/navigation.gif" width="384" height="216" loading="lazy" decoding="async" alt="Embodied Visual Navigation"><noscript><img src="static/previews/tasks/navigation.gif" width="384" height="216" loading="lazy" alt="Task demonstration"></noscript>
-        </a>
+        <div class="uz-task-media">
+          <video id="task-nav" class="uz-task-video" data-buffered-loop data-autoplay muted loop playsinline preload="none" width="640" height="360" data-src="static/previews/task-loops/navigation.mp4" data-poster="static/previews/task-loops/navigation.webp" data-original-src="./static/videos/navigation.mp4" aria-label="Embodied Visual Navigation"></video>
+          <button class="uz-task-toggle" type="button" hidden aria-label="Play Embodied Visual Navigation" data-state="paused"></button>
+          <a class="uz-task-original" href="./static/videos/navigation.mp4" target="_blank" rel="noopener" aria-label="Open original Embodied Visual Navigation video" title="Open original video">↗</a>
+          <noscript><a class="uz-noscript-media" href="./static/videos/navigation.mp4"><img src="static/previews/task-loops/navigation.webp" width="640" height="360" loading="lazy" alt="Embodied Visual Navigation"></a></noscript>
+        </div>
         <figcaption class="uz-feature-copy"><h4>Embodied Visual Navigation</h4><p>Navigate toward a target using visual observations across diverse virtual scenes.</p><a class="uz-feature-link" href="/doc/navigation-system/">Navigation guide →</a></figcaption>
       </figure>
       <figure class="uz-task-card">
-        <a class="uz-task-media" href="./static/videos/tracking.mp4" aria-label="Open Embodied Visual Tracking demonstration">
-          <img id="task-track" data-src="static/previews/tasks/tracking.gif" width="384" height="216" loading="lazy" decoding="async" alt="Embodied Visual Tracking"><noscript><img src="static/previews/tasks/tracking.gif" width="384" height="216" loading="lazy" alt="Task demonstration"></noscript>
-        </a>
+        <div class="uz-task-media">
+          <video id="task-track" class="uz-task-video" data-buffered-loop data-autoplay muted loop playsinline preload="none" width="640" height="360" data-src="static/previews/task-loops/tracking.mp4" data-poster="static/previews/task-loops/tracking.webp" data-original-src="./static/videos/tracking.mp4" aria-label="Embodied Visual Tracking"></video>
+          <button class="uz-task-toggle" type="button" hidden aria-label="Play Embodied Visual Tracking" data-state="paused"></button>
+          <a class="uz-task-original" href="./static/videos/tracking.mp4" target="_blank" rel="noopener" aria-label="Open original Embodied Visual Tracking video" title="Open original video">↗</a>
+          <noscript><a class="uz-noscript-media" href="./static/videos/tracking.mp4"><img src="static/previews/task-loops/tracking.webp" width="640" height="360" loading="lazy" alt="Embodied Visual Tracking"></a></noscript>
+        </div>
         <figcaption class="uz-feature-copy"><h4>Embodied Visual Tracking</h4><p>Keep a moving target in view through active perception and camera control.</p><a class="uz-feature-link" href="/doc/active-visual-tracking/">Tracking guide →</a></figcaption>
       </figure>
       <figure class="uz-task-card">
-        <a class="uz-task-media" href="./static/videos/cooperation.mp4" aria-label="Open Heterogeneous Multi-agent Cooperation demonstration">
-          <img id="task-cooperation" data-src="static/previews/tasks/cooperation.gif" width="384" height="216" loading="lazy" decoding="async" alt="Heterogeneous Multi-agent Cooperation"><noscript><img src="static/previews/tasks/cooperation.gif" width="384" height="216" loading="lazy" alt="Task demonstration"></noscript>
-        </a>
+        <div class="uz-task-media">
+          <video id="task-cooperation" class="uz-task-video" data-buffered-loop data-autoplay muted loop playsinline preload="none" width="640" height="360" data-src="static/previews/task-loops/cooperation.mp4" data-poster="static/previews/task-loops/cooperation.webp" data-original-src="./static/videos/cooperation.mp4" aria-label="Heterogeneous Multi-agent Cooperation"></video>
+          <button class="uz-task-toggle" type="button" hidden aria-label="Play Heterogeneous Multi-agent Cooperation" data-state="paused"></button>
+          <a class="uz-task-original" href="./static/videos/cooperation.mp4" target="_blank" rel="noopener" aria-label="Open original Heterogeneous Multi-agent Cooperation video" title="Open original video">↗</a>
+          <noscript><a class="uz-noscript-media" href="./static/videos/cooperation.mp4"><img src="static/previews/task-loops/cooperation.webp" width="640" height="360" loading="lazy" alt="Heterogeneous Multi-agent Cooperation"></a></noscript>
+        </div>
         <figcaption class="uz-feature-copy"><h4>Heterogeneous Multi-agent Cooperation</h4><p>Coordinate heterogeneous agents with complementary bodies and viewpoints.</p><a class="uz-feature-link" href="/doc/user-guide/">Gym interface guide →</a></figcaption>
       </figure>
     </div>
