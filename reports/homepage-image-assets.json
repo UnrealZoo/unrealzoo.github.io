@@ -1,0 +1,47 @@
+[
+  {
+    "source": "static/images/overview.png",
+    "source_sha256": "9f747ed66faea56f166c256420f76ce0385678091921f014d5a29e676b7453eb",
+    "output": "static/images/overview-960.webp",
+    "bytes": 140886,
+    "width": 960,
+    "height": 580,
+    "sha256": "d2766807f8746d089b97f41a82b3ea68a5dda33618e262fa96cc5a3e261a8cd0",
+    "encoding": "lossy WebP quality 90"
+  },
+  {
+    "source": "static/images/overview.png",
+    "source_sha256": "9f747ed66faea56f166c256420f76ce0385678091921f014d5a29e676b7453eb",
+    "output": "static/images/overview-1600.webp",
+    "bytes": 316086,
+    "width": 1600,
+    "height": 966,
+    "sha256": "cd386fd2ce7443ffc21614e057c0e22c1cba66f65fb7478261f8e6861d93fc28",
+    "encoding": "lossy WebP quality 90"
+  },
+  {
+    "source": "static/images/overview.png",
+    "source_sha256": "9f747ed66faea56f166c256420f76ce0385678091921f014d5a29e676b7453eb",
+    "output": "static/images/overview-2578.webp",
+    "bytes": 676420,
+    "width": 2578,
+    "height": 1557,
+    "sha256": "a5edb87b2d7830d6b54667c5c3e1a83d90a6a826c94ef64390081d3e8a4d53bd",
+    "encoding": "lossy WebP quality 90"
+  },
+  {
+    "output": "static/images/favicon-32.png",
+    "bytes": 2870,
+    "sha256": "e19a56f0ff38ab02c3b7e0a427a58047a08b645c9a0b8c42dbe93627e0230754"
+  },
+  {
+    "output": "static/previews/teaser.webp",
+    "bytes": 96572,
+    "sha256": "0a2e8db17678af7a911b22fad0ae62af7911f2776e235688de4cb0e758485aae"
+  },
+  {
+    "output": "static/images/icons.svg",
+    "bytes": 4209,
+    "sha256": "efe752a918ceda4c1e99221e2c1cb0e73063cea5ef03a30ca2279d505f60d9a8"
+  }
+]

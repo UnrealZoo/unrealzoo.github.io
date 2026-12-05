@@ -1,0 +1,1 @@
+Font Awesome Free 5.15.1 by @fontawesome — https://fontawesome.com. Icons licensed CC BY 4.0: https://creativecommons.org/licenses/by/4.0/. Selected paths extracted unchanged from the existing repository bundle; packaged as symbols.

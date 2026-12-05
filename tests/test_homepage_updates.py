@@ -11,10 +11,13 @@ ROOT = Path(__file__).resolve().parents[1]
 class Page(HTMLParser):
     def __init__(self):
         super().__init__()
-        self.links, self.videos, self.ids, self.text = [], [], [], []
+        self.links, self.videos, self.ids, self.text, self.tags = [], [], [], [], []
     def handle_starttag(self, tag, attrs):
         d = dict(attrs)
+        self.tags.append((tag, d.copy()))
         if tag == 'a': self.links.append(d.get('href'))
+        for key in ['src', 'poster']:
+            if 'data-' + key in d: d[key] = d['data-' + key]
         if tag == 'video': self.videos.append(d)
         if 'id' in d: self.ids.append(d['id'])
     def handle_data(self, data):
@@ -76,7 +79,7 @@ class HomepageUpdatesTests(unittest.TestCase):
             self.assertIn(f'./static/videos/{name}.mp4', self.page.links)
         css = (ROOT / 'static/css/homepage-updates.css').read_text()
         self.assertRegex(css, r'\.uz-task-grid\s*\{[^}]*repeat\(3,\s*minmax\(0,\s*1fr\)\)')
-        self.assertIn('video[data-autoplay]', (ROOT / 'static/js/index.js').read_text())
+        self.assertIn('data-autoplay', (ROOT / 'static/js/index.js').read_text())
 
     def test_task_gifs_are_complete_small_looping_animations(self):
         import struct
@@ -130,7 +133,7 @@ class HomepageUpdatesTests(unittest.TestCase):
         self.assertNotIn('class="hero is-light is-small"', self.source)
         self.assertEqual(self.source.count('class="uz-feature-carousel"'), 3)
         self.assertEqual(self.source.count('class="uz-carousel-arrow '), 6)
-        legacy = [v for v in self.page.videos if 'data-autoplay' in v]
+        legacy = [v for v in self.page.videos if 'data-autoplay' in v and v.get('id') != 'teaser']
         self.assertEqual(len(legacy), 26)
         for video in legacy:
             poster = ROOT / video['poster']
@@ -167,11 +170,75 @@ class HomepageUpdatesTests(unittest.TestCase):
             self.assertLessEqual(float(record['duration']), 12.2)
             self.assertRegex(record['source_url'], r'/[0-9a-f]{40}/')
 
-    def test_unused_interpolation_preload_is_guarded(self):
+    def test_runtime_cache_keys_match_content(self):
+        import hashlib
+        for path in ['static/css/index.css', 'static/css/homepage-updates.css', 'static/js/index.js']:
+            version = hashlib.sha256((ROOT / path).read_bytes()).hexdigest()[:12]
+            self.assertIn('./' + path + '?v=' + version, self.source)
+
+    def test_optimized_videos_are_verified_and_faststart(self):
+        import hashlib
+        from fractions import Fraction
+        import struct
+        manifest = json.loads((ROOT / 'static/previews/optimized/sources.json').read_text())
+        self.assertEqual(set(manifest['assets']), {'teaser', 'town', 'cave', 'factory', 'forest', 'parkinglot'})
+        for name, asset in manifest['assets'].items():
+            path = ROOT / asset['output']['path']
+            self.assertLess(path.stat().st_size, 3_000_000)
+            self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), asset['output']['sha256'])
+            stream = next(v for v in asset['output']['metadata']['streams'] if v['codec_type'] == 'video')
+            self.assertEqual(Fraction(stream['avg_frame_rate']), 30)
+            self.assertEqual(stream['codec_name'], 'h264')
+            self.assertEqual(stream['pix_fmt'], 'yuv420p')
+            self.assertLessEqual(asset['verification']['video_duration_delta_seconds'], 1/30 + .00001)
+            self.assertTrue(asset['verification']['audio_packet_payload_hashes_identical'])
+            self.assertTrue(asset['verification']['source_sha256_unchanged'])
+            positions = {}
+            with path.open('rb') as source:
+                while source.tell() < path.stat().st_size:
+                    offset = source.tell()
+                    size, kind = struct.unpack('>I4s', source.read(8))
+                    if size == 1: size = struct.unpack('>Q', source.read(8))[0]
+                    self.assertGreaterEqual(size, 8)
+                    positions[kind] = offset
+                    source.seek(offset + size)
+            self.assertLess(positions[b'moov'], positions[b'mdat'])
+            self.assertIn(asset['output']['path'], self.source)
+
+    def test_no_unused_template_or_blocking_dependencies(self):
         script = (ROOT / 'static/js/index.js').read_text()
-        self.assertIn("document.getElementById('interpolation-image-wrapper')", script)
-        self.assertIn("document.getElementById('interpolation-slider')", script)
-        self.assertIn("attr('aria-expanded'", script)
+        for text in ['preloadInterpolationImages', 'bulmaSlider', 'bulmaCarousel', '$(document)']:
+            self.assertNotIn(text, script)
+        self.assertIn('aria-expanded', script)
+        for tag, attrs in self.page.tags:
+            if tag == 'script' and attrs.get('src'):
+                self.assertFalse(attrs['src'].startswith('http'))
+                self.assertIn('defer', attrs)
+            if tag == 'link':
+                self.assertNotIn('fonts.googleapis', attrs.get('href', ''))
+                self.assertNotIn('fontawesome', attrs.get('href', ''))
+                self.assertNotIn('bulma-carousel', attrs.get('href', ''))
+                self.assertNotIn('bulma-slider', attrs.get('href', ''))
+
+    def test_media_are_really_deferred_and_embed_is_click_to_load(self):
+        raw_videos = [attrs for tag, attrs in self.page.tags if tag == 'video']
+        for video in raw_videos:
+            self.assertNotIn('src', video)
+            self.assertNotIn('poster', video)
+            self.assertNotIn('autoplay', video)
+            self.assertEqual(video.get('preload'), 'none')
+        for tag, attrs in self.page.tags:
+            if tag == 'source' and attrs.get('type') == 'video/mp4':
+                self.assertNotIn('src', attrs)
+                self.assertIn('data-src', attrs)
+        self.assertFalse(any(tag == 'iframe' for tag, _ in self.page.tags))
+        self.assertIn('data-youtube=', self.source)
+        self.assertEqual(self.source.count('class="uz-preview-play"'), 6)
+        self.assertIn('srcset=', self.source)
+        favicon = ROOT / 'static/images/favicon-32.png'
+        self.assertTrue(favicon.is_file())
+        self.assertLess(favicon.stat().st_size, 5000)
+
 
 
 if __name__ == '__main__':
