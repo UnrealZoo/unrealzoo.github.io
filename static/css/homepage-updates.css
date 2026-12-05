@@ -167,17 +167,34 @@ a:focus-visible, button:focus-visible, video:focus-visible {
 .uz-carousel-next { right: .4rem; }
 .uz-task-grid { margin-top: 1.5rem; }
 .uz-task-media {
+  position: relative;
   display: block;
   width: 100%;
   aspect-ratio: 16 / 9;
   background: #101820;
 }
-.uz-task-media img {
+.uz-task-media img, .uz-task-video {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: contain;
 }
+.uz-task-video { position: absolute; inset: 0; }
+.uz-task-toggle, .uz-task-original {
+  position: absolute; z-index: 2; width: 2.75rem; height: 2.75rem;
+  display: grid; place-items: center; border: 1px solid #ffffff80;
+  border-radius: 50%; background: #101820cc; color: white;
+  opacity: 0; transition: opacity .15s; cursor: pointer;
+}
+.uz-task-toggle { top: .4rem; right: .4rem; }
+.uz-task-original { bottom: .4rem; right: .4rem; font-size: 1.2rem; }
+.uz-task-toggle::after { content: '▶'; }
+.uz-task-toggle[data-state="playing"]::after { content: 'Ⅱ'; font-weight: bold; }
+.uz-task-toggle[hidden] { display: none; }
+.uz-task-media:hover .uz-task-toggle, .uz-task-media:focus-within .uz-task-toggle,
+.uz-task-media:hover .uz-task-original, .uz-task-media:focus-within .uz-task-original,
+.uz-task-toggle:not([data-state="playing"]) { opacity: 1; }
+@media (hover: none) { .uz-task-toggle, .uz-task-original { opacity: .85; } }
 @media (max-width: 1023px) {
   .uz-feature-grid, .uz-task-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
