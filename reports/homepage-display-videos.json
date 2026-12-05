@@ -1,0 +1,398 @@
+{
+  "scope": "Display-sized video assets only; no CDN, duration cuts, task GIF changes, or layout redesign.",
+  "selected_occurrences": 33,
+  "new_derivatives": 32,
+  "retained": [
+    "feature-mujoco"
+  ],
+  "previous_selected_bytes": 35956020,
+  "display_selected_bytes": 13680639,
+  "reduction_percent": 61.95,
+  "hero_previous_bytes": 2792098,
+  "hero_display_bytes": 1190559,
+  "hero_reduction_percent": 57.36,
+  "display_policy": {
+    "hero_max_width": 960,
+    "card_max_width": 640,
+    "max_fps": 24,
+    "preserve_lower_fps": true,
+    "preserve_audio_packets": true,
+    "no_upscale": true
+  },
+  "quality_decisions": [
+    "Retain already-efficient MuJoCo preview.",
+    "Use CRF28 for terminal/diagram previews.",
+    "Increase town motion/foliage budget to 480k/CRF28 after visual review; do not force every card below 650KB."
+  ],
+  "browser_playback_count": 33,
+  "layout_checks": {
+    "cases": [
+      {
+        "viewport": 1440,
+        "teaser": {
+          "width": 912,
+          "height": 513
+        },
+        "nativeWidth": 960,
+        "frames": [
+          {
+            "width": 305.203125,
+            "height": 171.671875
+          },
+          {
+            "width": 305.203125,
+            "height": 171.671875
+          },
+          {
+            "width": 305.21875,
+            "height": 171.671875
+          },
+          {
+            "width": 305.203125,
+            "height": 171.671875
+          },
+          {
+            "width": 305.203125,
+            "height": 171.671875
+          },
+          {
+            "width": 305.21875,
+            "height": 171.671875
+          },
+          {
+            "width": 305.203125,
+            "height": 171.671875
+          },
+          {
+            "width": 305.203125,
+            "height": 171.671875
+          },
+          {
+            "width": 305.21875,
+            "height": 171.671875
+          },
+          {
+            "width": 305.203125,
+            "height": 171.671875
+          },
+          {
+            "width": 305.203125,
+            "height": 171.671875
+          },
+          {
+            "width": 305.21875,
+            "height": 171.671875
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "viewport": 1024,
+        "teaser": {
+          "width": 912,
+          "height": 513
+        },
+        "nativeWidth": 960,
+        "frames": [
+          {
+            "width": 305.203125,
+            "height": 171.671875
+          },
+          {
+            "width": 305.203125,
+            "height": 171.671875
+          },
+          {
+            "width": 305.21875,
+            "height": 171.671875
+          },
+          {
+            "width": 305.203125,
+            "height": 171.671875
+          },
+          {
+            "width": 305.203125,
+            "height": 171.671875
+          },
+          {
+            "width": 305.21875,
+            "height": 171.671875
+          },
+          {
+            "width": 305.203125,
+            "height": 171.671875
+          },
+          {
+            "width": 305.203125,
+            "height": 171.671875
+          },
+          {
+            "width": 305.21875,
+            "height": 171.671875
+          },
+          {
+            "width": 305.203125,
+            "height": 171.671875
+          },
+          {
+            "width": 305.203125,
+            "height": 171.671875
+          },
+          {
+            "width": 305.21875,
+            "height": 171.671875
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "viewport": 768,
+        "teaser": {
+          "width": 705,
+          "height": 396.5625
+        },
+        "nativeWidth": 960,
+        "frames": [
+          {
+            "width": 340.90625,
+            "height": 191.75
+          },
+          {
+            "width": 340.90625,
+            "height": 191.75
+          },
+          {
+            "width": 340.90625,
+            "height": 191.75
+          },
+          {
+            "width": 340.90625,
+            "height": 191.75
+          },
+          {
+            "width": 340.90625,
+            "height": 191.75
+          },
+          {
+            "width": 340.90625,
+            "height": 191.75
+          },
+          {
+            "width": 340.90625,
+            "height": 191.75
+          },
+          {
+            "width": 340.90625,
+            "height": 191.75
+          },
+          {
+            "width": 340.90625,
+            "height": 191.75
+          },
+          {
+            "width": 340.90625,
+            "height": 191.75
+          },
+          {
+            "width": 340.90625,
+            "height": 191.75
+          },
+          {
+            "width": 340.90625,
+            "height": 191.75
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "viewport": 640,
+        "teaser": {
+          "width": 577,
+          "height": 324.5625
+        },
+        "nativeWidth": 960,
+        "frames": [
+          {
+            "width": 575,
+            "height": 323.4375
+          },
+          {
+            "width": 575,
+            "height": 323.4375
+          },
+          {
+            "width": 575,
+            "height": 323.4375
+          },
+          {
+            "width": 575,
+            "height": 323.4375
+          },
+          {
+            "width": 575,
+            "height": 323.4375
+          },
+          {
+            "width": 575,
+            "height": 323.4375
+          },
+          {
+            "width": 575,
+            "height": 323.4375
+          },
+          {
+            "width": 575,
+            "height": 323.4375
+          },
+          {
+            "width": 575,
+            "height": 323.4375
+          },
+          {
+            "width": 575,
+            "height": 323.4375
+          },
+          {
+            "width": 575,
+            "height": 323.4375
+          },
+          {
+            "width": 575,
+            "height": 323.4375
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "viewport": 390,
+        "teaser": {
+          "width": 342,
+          "height": 192.375
+        },
+        "nativeWidth": 960,
+        "frames": [
+          {
+            "width": 340,
+            "height": 191.25
+          },
+          {
+            "width": 340,
+            "height": 191.25
+          },
+          {
+            "width": 340,
+            "height": 191.25
+          },
+          {
+            "width": 340,
+            "height": 191.25
+          },
+          {
+            "width": 340,
+            "height": 191.25
+          },
+          {
+            "width": 340,
+            "height": 191.25
+          },
+          {
+            "width": 340,
+            "height": 191.25
+          },
+          {
+            "width": 340,
+            "height": 191.25
+          },
+          {
+            "width": 340,
+            "height": 191.25
+          },
+          {
+            "width": 340,
+            "height": 191.25
+          },
+          {
+            "width": 340,
+            "height": 191.25
+          },
+          {
+            "width": 340,
+            "height": 191.25
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "viewport": 320,
+        "teaser": {
+          "width": 272,
+          "height": 153
+        },
+        "nativeWidth": 960,
+        "frames": [
+          {
+            "width": 270,
+            "height": 151.875
+          },
+          {
+            "width": 270,
+            "height": 151.875
+          },
+          {
+            "width": 270,
+            "height": 151.875
+          },
+          {
+            "width": 270,
+            "height": 151.875
+          },
+          {
+            "width": 270,
+            "height": 151.875
+          },
+          {
+            "width": 270,
+            "height": 151.875
+          },
+          {
+            "width": 270,
+            "height": 151.875
+          },
+          {
+            "width": 270,
+            "height": 151.875
+          },
+          {
+            "width": 270,
+            "height": 151.875
+          },
+          {
+            "width": 270,
+            "height": 151.875
+          },
+          {
+            "width": 270,
+            "height": 151.875
+          },
+          {
+            "width": 270,
+            "height": 151.875
+          }
+        ],
+        "overflow": false
+      }
+    ],
+    "late_seek": {
+      "time": 14.557439,
+      "paused": false,
+      "frames": 24,
+      "error": null
+    }
+  },
+  "noscript_viewports": [
+    1440,
+    390
+  ],
+  "unit_tests_passed": 24,
+  "limitations": "Lossy resized/resampled display versions, not lossless replacements. Network first-byte latency remains outside this file-size change."
+}
