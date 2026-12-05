@@ -54,6 +54,77 @@ class HomepageUpdatesTests(unittest.TestCase):
         self.assertIn('unrealzoo-plus', self.page.ids)
         self.assertEqual(len(self.page.ids), len(set(self.page.ids)))
 
+    def test_integrated_overview_precedes_a_single_features_group(self):
+        self.assertIn('id="overview"', self.source)
+        self.assertIn('id="features"', self.source)
+        self.assertNotIn('>Paper overview<', self.source)
+        self.assertLess(self.source.index('id="overview"'), self.source.index('id="features"'))
+        self.assertLess(self.source.index('id="features"'), self.source.index('id="unrealzoo-plus"'))
+        overview = self.source.split('id="overview"', 1)[1].split('</section>', 1)[0]
+        for phrase in ['Unreal Engine', 'UnrealCV', 'MuJoCo', 'MCP', 'Gym', 'UnrealZoo+']:
+            self.assertIn(phrase, overview)
+        features = self.source.split('id="features"', 1)[1].split('<!-- /Features -->', 1)[0]
+        for title in ['UnrealZoo+', 'Enriching Scenes', 'Enriching Bodies',
+                      'Enriching Interactions', 'Gym Interface for Agents']:
+            self.assertIn(title, features)
+        self.assertNotIn('youtube.com/embed', features)
+
+    def test_three_real_task_gifs_share_one_responsive_grid(self):
+        self.assertEqual(self.source.count('class="uz-task-card"'), 3)
+        self.assertIn('class="uz-task-grid"', self.source)
+        for name in ['navigation', 'tracking', 'cooperation']:
+            self.assertIn(f'static/previews/tasks/{name}.gif', self.source)
+            self.assertIn(f'./static/videos/{name}.mp4', self.page.links)
+        css = (ROOT / 'static/css/homepage-updates.css').read_text()
+        self.assertRegex(css, r'\.uz-task-grid\s*\{[^}]*repeat\(3,\s*minmax\(0,\s*1fr\)\)')
+        self.assertIn('video[data-autoplay]', (ROOT / 'static/js/index.js').read_text())
+
+    def test_task_gifs_are_complete_small_looping_animations(self):
+        import struct
+        import hashlib
+        from fractions import Fraction
+        manifest = json.loads((ROOT / 'static/previews/tasks/sources.json').read_text())
+        records = {asset['name']: asset for asset in manifest['assets']}
+        durations = {'navigation': 10.667, 'tracking': 8.963, 'cooperation': 12.587}
+        for name, source_duration in durations.items():
+            data = (ROOT / f'static/previews/tasks/{name}.gif').read_bytes()
+            record = records[name]
+            self.assertEqual(hashlib.sha256(data).hexdigest(), record['output']['sha256'])
+            content_width, content_height = record['encoding']['content_size']
+            source_ratio = float(Fraction(record['source']['display_aspect_ratio_metadata'].replace(':', '/')))
+            self.assertLess(abs(content_width / content_height / source_ratio - 1), .005)
+            self.assertIn(data[:6], (b'GIF87a', b'GIF89a'))
+            width, height = struct.unpack_from('<HH', data, 6)
+            self.assertEqual(width * 9, height * 16)
+            self.assertLessEqual(width, 480)
+            self.assertLess(len(data), 3_000_000)
+            self.assertIn(b'NETSCAPE2.0\x03\x01\x00\x00\x00', data)
+            position = 13 + (3 * (2 ** ((data[10] & 7) + 1)) if data[10] & 128 else 0)
+            frames, centiseconds = 0, 0
+            def skip_blocks(offset):
+                while data[offset]:
+                    offset += data[offset] + 1
+                return offset + 1
+            while data[position] != 0x3B:
+                tag = data[position]
+                position += 1
+                if tag == 0x21:
+                    label = data[position]
+                    position += 1
+                    if label == 0xF9:
+                        centiseconds += struct.unpack_from('<H', data, position + 2)[0]
+                    position = skip_blocks(position)
+                elif tag == 0x2C:
+                    packed = data[position + 8]
+                    position += 9 + (3 * (2 ** ((packed & 7) + 1)) if packed & 128 else 0)
+                    position = skip_blocks(position + 1)
+                    frames += 1
+                else:
+                    self.fail(f'Invalid GIF block {tag:#x}: {name}')
+            self.assertEqual(position + 1, len(data))
+            self.assertGreater(frames, 1)
+            self.assertAlmostEqual(centiseconds / 100, source_duration, delta=.02)
+
     def test_six_consistent_opt_in_feature_previews(self):
         videos = [v for v in self.page.videos if v.get('class') == 'uz-feature-video']
         self.assertEqual(len(videos), 6)

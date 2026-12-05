@@ -1,0 +1,400 @@
+{
+  "schema_version": 1,
+  "generator": "scripts/prepare_task_gifs.py",
+  "ffmpeg_version": "ffmpeg version 4.2.7-0ubuntu0.1 Copyright (c) 2000-2022 the FFmpeg developers",
+  "notes": [
+    "Genuine infinitely looping GIF89a images, not MP4 replacements.",
+    "Lossy downscaling, 12fps sampling and indexed-color quantization; GIF has no audio.",
+    "Full source container duration retained within centisecond rounding; no preview truncation.",
+    "MP4 SAR=4:3 is honored while converting to square-pixel GIF content.",
+    "GIF sizes are not claimed to be smaller than the original MP4s.",
+    "Dense cooperation clip additionally uses lossy GIF optimization to meet 3MB; fine texture is degraded."
+  ],
+  "assets": [
+    {
+      "name": "navigation",
+      "source": {
+        "path": "static/videos/navigation.mp4",
+        "bytes": 484574,
+        "sha256": "b7b42538cd189a090128b60bf3eb8d3aba9d1df9d5b31eae6aa777fc70577150",
+        "duration_seconds": 10.667,
+        "video_duration_seconds": 10.643967,
+        "width": 1440,
+        "height": 720,
+        "sample_aspect_ratio_metadata": "4:3",
+        "display_aspect_ratio_metadata": "8:3",
+        "frame_rate": "30000/1001",
+        "frames": 319
+      },
+      "output": {
+        "path": "static/previews/tasks/navigation.gif",
+        "bytes": 1495992,
+        "sha256": "fc805e3d082e58d22077e5a878aa1121884573be9e425df778aaa9dbdbb21fc4",
+        "width": 384,
+        "height": 216,
+        "frames": 128,
+        "duration_ms": 10670,
+        "final_frame_delay_ms": 90,
+        "minimum_frame_delay_ms": 80,
+        "loop": 0,
+        "all_frames_decoded_with_pillow": true,
+        "duration_error_ms": 3.0
+      },
+      "encoding": {
+        "fps": 12,
+        "palette_max_colors": 128,
+        "dither": "bayer",
+        "bayer_scale": 3,
+        "canvas": [
+          384,
+          216
+        ],
+        "content_size": [
+          384,
+          144
+        ],
+        "fit": "contain; black letterbox; no cropping",
+        "pixel_aspect_policy": "square pixels; preserve source display aspect ratio including SAR",
+        "complete_timeline": true,
+        "final_delay_policy": "Patch only final GIF GCE to nearest centisecond of MP4 container duration",
+        "palette_command": [
+          "ffmpeg",
+          "-v",
+          "error",
+          "-y",
+          "-threads",
+          "1",
+          "-i",
+          "/home/zfw/codes/unrealzoo.github.io/static/videos/navigation.mp4",
+          "-vf",
+          "fps=12,scale=384:144:flags=lanczos,setsar=1,pad=384:216:(ow-iw)/2:(oh-ih)/2:color=black,palettegen=max_colors=128:stats_mode=diff",
+          "-frames:v",
+          "1",
+          "-threads",
+          "1",
+          "/home/zfw/.hermes/cache/scratch/task-gifs-0udljev0/navigation-palette.png"
+        ],
+        "gif_command": [
+          "ffmpeg",
+          "-v",
+          "error",
+          "-y",
+          "-threads",
+          "1",
+          "-i",
+          "/home/zfw/codes/unrealzoo.github.io/static/videos/navigation.mp4",
+          "-i",
+          "/home/zfw/.hermes/cache/scratch/task-gifs-0udljev0/navigation-palette.png",
+          "-filter_complex_threads",
+          "1",
+          "-filter_complex",
+          "[0:v]fps=12,scale=384:144:flags=lanczos,setsar=1,pad=384:216:(ow-iw)/2:(oh-ih)/2:color=black[v];[v][1:v]paletteuse=dither=bayer:bayer_scale=3:diff_mode=rectangle",
+          "-an",
+          "-loop",
+          "0",
+          "-gifflags",
+          "+transdiff",
+          "-threads",
+          "1",
+          "/home/zfw/.hermes/cache/scratch/task-gifs-0udljev0/navigation.gif"
+        ],
+        "attempts": [
+          {
+            "width": 384,
+            "height": 216,
+            "colors": 128,
+            "dither": "bayer",
+            "bayer_scale": 3,
+            "bytes": 1495992
+          }
+        ],
+        "optimizer": null
+      }
+    },
+    {
+      "name": "tracking",
+      "source": {
+        "path": "static/videos/tracking.mp4",
+        "bytes": 3498862,
+        "sha256": "5a0e06d505dbf0ef2383fae9b4372665421977a23b1ceba3a9ea75d243e0eea2",
+        "duration_seconds": 8.963,
+        "video_duration_seconds": 8.942267,
+        "width": 1156,
+        "height": 532,
+        "sample_aspect_ratio_metadata": "4:3",
+        "display_aspect_ratio_metadata": "1156:399",
+        "frame_rate": "30000/1001",
+        "frames": 268
+      },
+      "output": {
+        "path": "static/previews/tasks/tracking.gif",
+        "bytes": 1928822,
+        "sha256": "098498494a07b68cfff52e381be14d82bebf30761e60905c5c64b4c28e777648",
+        "width": 384,
+        "height": 216,
+        "frames": 107,
+        "duration_ms": 8960,
+        "final_frame_delay_ms": 130,
+        "minimum_frame_delay_ms": 80,
+        "loop": 0,
+        "all_frames_decoded_with_pillow": true,
+        "duration_error_ms": -3.0
+      },
+      "encoding": {
+        "fps": 12,
+        "palette_max_colors": 32,
+        "dither": "none",
+        "bayer_scale": 5,
+        "canvas": [
+          384,
+          216
+        ],
+        "content_size": [
+          384,
+          133
+        ],
+        "fit": "contain; black letterbox; no cropping",
+        "pixel_aspect_policy": "square pixels; preserve source display aspect ratio including SAR",
+        "complete_timeline": true,
+        "final_delay_policy": "Patch only final GIF GCE to nearest centisecond of MP4 container duration",
+        "palette_command": [
+          "ffmpeg",
+          "-v",
+          "error",
+          "-y",
+          "-threads",
+          "1",
+          "-i",
+          "/home/zfw/codes/unrealzoo.github.io/static/videos/tracking.mp4",
+          "-vf",
+          "fps=12,scale=384:133:flags=lanczos,setsar=1,pad=384:216:(ow-iw)/2:(oh-ih)/2:color=black,palettegen=max_colors=32:stats_mode=diff",
+          "-frames:v",
+          "1",
+          "-threads",
+          "1",
+          "/home/zfw/.hermes/cache/scratch/task-gifs-0udljev0/tracking-palette.png"
+        ],
+        "gif_command": [
+          "ffmpeg",
+          "-v",
+          "error",
+          "-y",
+          "-threads",
+          "1",
+          "-i",
+          "/home/zfw/codes/unrealzoo.github.io/static/videos/tracking.mp4",
+          "-i",
+          "/home/zfw/.hermes/cache/scratch/task-gifs-0udljev0/tracking-palette.png",
+          "-filter_complex_threads",
+          "1",
+          "-filter_complex",
+          "[0:v]fps=12,scale=384:133:flags=lanczos,setsar=1,pad=384:216:(ow-iw)/2:(oh-ih)/2:color=black[v];[v][1:v]paletteuse=dither=none:bayer_scale=5:diff_mode=rectangle",
+          "-an",
+          "-loop",
+          "0",
+          "-gifflags",
+          "+transdiff",
+          "-threads",
+          "1",
+          "/home/zfw/.hermes/cache/scratch/task-gifs-0udljev0/tracking.gif"
+        ],
+        "attempts": [
+          {
+            "width": 384,
+            "height": 216,
+            "colors": 128,
+            "dither": "bayer",
+            "bayer_scale": 3,
+            "bytes": 3113178
+          },
+          {
+            "width": 384,
+            "height": 216,
+            "colors": 96,
+            "dither": "bayer",
+            "bayer_scale": 3,
+            "bytes": 2848570
+          },
+          {
+            "width": 384,
+            "height": 216,
+            "colors": 64,
+            "dither": "bayer",
+            "bayer_scale": 5,
+            "bytes": 2448912
+          },
+          {
+            "width": 384,
+            "height": 216,
+            "colors": 64,
+            "dither": "none",
+            "bayer_scale": 5,
+            "bytes": 2436163
+          },
+          {
+            "width": 384,
+            "height": 216,
+            "colors": 32,
+            "dither": "none",
+            "bayer_scale": 5,
+            "bytes": 1928822
+          }
+        ],
+        "optimizer": null
+      }
+    },
+    {
+      "name": "cooperation",
+      "source": {
+        "path": "static/videos/cooperation.mp4",
+        "bytes": 1380459,
+        "sha256": "106a9100dee9b8dcce294bc515b34c16475b7bc767687a4a5d0fff6698b7a17a",
+        "duration_seconds": 12.587,
+        "video_duration_seconds": 12.546175,
+        "width": 960,
+        "height": 720,
+        "sample_aspect_ratio_metadata": "4:3",
+        "display_aspect_ratio_metadata": "16:9",
+        "frame_rate": "30049/1000",
+        "frames": 377
+      },
+      "output": {
+        "path": "static/previews/tasks/cooperation.gif",
+        "bytes": 2412231,
+        "sha256": "aa058f83ade3b40c780388759316adbc32848f2978d0d284d5c5f4996758c9bd",
+        "width": 384,
+        "height": 216,
+        "frames": 151,
+        "duration_ms": 12590,
+        "final_frame_delay_ms": 90,
+        "minimum_frame_delay_ms": 80,
+        "loop": 0,
+        "all_frames_decoded_with_pillow": true,
+        "duration_error_ms": 3.0
+      },
+      "encoding": {
+        "fps": 12,
+        "palette_max_colors": 32,
+        "dither": "none",
+        "bayer_scale": 5,
+        "canvas": [
+          384,
+          216
+        ],
+        "content_size": [
+          384,
+          216
+        ],
+        "fit": "contain; black letterbox; no cropping",
+        "pixel_aspect_policy": "square pixels; preserve source display aspect ratio including SAR",
+        "complete_timeline": true,
+        "final_delay_policy": "Patch only final GIF GCE to nearest centisecond of MP4 container duration",
+        "palette_command": [
+          "ffmpeg",
+          "-v",
+          "error",
+          "-y",
+          "-threads",
+          "1",
+          "-i",
+          "/home/zfw/codes/unrealzoo.github.io/static/videos/cooperation.mp4",
+          "-vf",
+          "fps=12,scale=384:216:flags=lanczos,setsar=1,pad=384:216:(ow-iw)/2:(oh-ih)/2:color=black,palettegen=max_colors=32:stats_mode=diff",
+          "-frames:v",
+          "1",
+          "-threads",
+          "1",
+          "/home/zfw/.hermes/cache/scratch/task-gifs-0udljev0/cooperation-palette.png"
+        ],
+        "gif_command": [
+          "ffmpeg",
+          "-v",
+          "error",
+          "-y",
+          "-threads",
+          "1",
+          "-i",
+          "/home/zfw/codes/unrealzoo.github.io/static/videos/cooperation.mp4",
+          "-i",
+          "/home/zfw/.hermes/cache/scratch/task-gifs-0udljev0/cooperation-palette.png",
+          "-filter_complex_threads",
+          "1",
+          "-filter_complex",
+          "[0:v]fps=12,scale=384:216:flags=lanczos,setsar=1,pad=384:216:(ow-iw)/2:(oh-ih)/2:color=black[v];[v][1:v]paletteuse=dither=none:bayer_scale=5:diff_mode=rectangle",
+          "-an",
+          "-loop",
+          "0",
+          "-gifflags",
+          "+transdiff",
+          "-threads",
+          "1",
+          "/home/zfw/.hermes/cache/scratch/task-gifs-0udljev0/cooperation.gif"
+        ],
+        "attempts": [
+          {
+            "width": 384,
+            "height": 216,
+            "colors": 128,
+            "dither": "bayer",
+            "bayer_scale": 3,
+            "bytes": 8044068
+          },
+          {
+            "width": 384,
+            "height": 216,
+            "colors": 96,
+            "dither": "bayer",
+            "bayer_scale": 3,
+            "bytes": 7282042
+          },
+          {
+            "width": 384,
+            "height": 216,
+            "colors": 64,
+            "dither": "bayer",
+            "bayer_scale": 5,
+            "bytes": 6206285
+          },
+          {
+            "width": 384,
+            "height": 216,
+            "colors": 64,
+            "dither": "none",
+            "bayer_scale": 5,
+            "bytes": 6137416
+          },
+          {
+            "width": 384,
+            "height": 216,
+            "colors": 32,
+            "dither": "none",
+            "bayer_scale": 5,
+            "bytes": 4818438
+          },
+          {
+            "optimizer": "gifsicle",
+            "lossy": 80,
+            "bytes": 3026927
+          },
+          {
+            "optimizer": "gifsicle",
+            "lossy": 200,
+            "bytes": 2412231
+          }
+        ],
+        "optimizer": {
+          "command": [
+            "/home/zfw/.hermes/cache/scratch/extracted/usr/bin/gifsicle",
+            "-O3",
+            "--lossy=200",
+            "/home/zfw/.hermes/cache/scratch/task-gifs-0udljev0/cooperation.gif",
+            "-o",
+            "/home/zfw/.hermes/cache/scratch/task-gifs-0udljev0/cooperation-optimized.gif"
+          ],
+          "lossy": 200,
+          "version": "LCDF Gifsicle 1.92"
+        }
+      }
+    }
+  ]
+}

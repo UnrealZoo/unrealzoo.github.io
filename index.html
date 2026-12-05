@@ -51,7 +51,8 @@
   <div class="navbar-menu" id="project-navigation">
     <div class="navbar-start" style="flex-grow: 1; justify-content: center;">
       <a class="navbar-item" href="/" aria-label="UnrealZoo project homepage">UnrealZoo</a>
-      <a class="navbar-item" href="#unrealzoo-plus">What's new</a>
+      <a class="navbar-item" href="#overview">Overview</a>
+      <a class="navbar-item" href="#features">Features</a>
       <a class="navbar-item" href="/doc/getting-started/">Get started</a>
       <a class="navbar-item" href="/doc/">Documentation</a>
       <a class="navbar-item" href="/doc/zh/" lang="zh">中文文档</a>
@@ -224,12 +225,27 @@
 
 
 
+<section class="section uz-overview" id="overview" aria-labelledby="overview-title">
+  <span id="paper-overview" aria-hidden="true"></span>
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered" id="overview-title">Overview</h2>
+    <div class="content uz-overview-copy">
+      <p>UnrealZoo is an open platform for embodied AI built on Unreal Engine and UnrealCV. It combines photo-realistic virtual worlds, diverse playable bodies and rich interactions with pre-built environments, Python APIs and Gym interfaces. Researchers can develop and evaluate agents for visual navigation, active visual tracking and heterogeneous multi-agent cooperation across varied scenes.</p>
+      <p>UnrealZoo+ extends this foundation with MuJoCo robot physics, Runtime MCP for tool-using agents, multimodal observations such as LiDAR and occupancy grids, and runtime customization of agents, cameras and environments. Support for compatible cooked PAK assets and external 3D Gaussian Splatting (3DGS) content enables users to bring their own worlds into these workflows.</p>
+    </div>
+  </div>
+</section>
+
+<section class="uz-features" id="features" aria-labelledby="features-title">
+  <div class="container is-max-desktop">
+    <h2 class="title is-2 has-text-centered" id="features-title">Features</h2>
+  </div>
 <!-- Current platform -->
 <section class="section uz-current-platform" id="unrealzoo-plus" aria-labelledby="current-platform-title">
   <div class="container is-max-desktop">
     <div class="uz-section-intro">
       <p class="uz-eyebrow">Current platform · v3.1 / UE5.7</p>
-      <h2 class="title is-2" id="current-platform-title">UnrealZoo+</h2>
+      <h3 class="title is-3" id="current-platform-title">UnrealZoo+</h3>
       <p class="subtitle is-5">More than worlds: robot physics, richer sensing and agent-driven interaction.</p>
       <p>Build on the original UnrealZoo collection with practical workflows for robots, tool-using agents and customizable environments.</p>
     </div>
@@ -241,7 +257,7 @@
             </video>
           </div>
           <div class="uz-feature-copy">
-            <h3>MuJoCo robot physics</h3>
+            <h4>MuJoCo robot physics</h4>
             <p>Run Go1 locomotion and visual Parkour, or explore Micro Duck control with MuJoCo physics and Unreal-rendered observations.</p>
             <a class="uz-feature-link" href="/doc/mujoco/">MuJoCo robot guide →</a>
           </div>
@@ -253,7 +269,7 @@
             </video>
           </div>
           <div class="uz-feature-copy">
-            <h3>Runtime MCP agents</h3>
+            <h4>Runtime MCP agents</h4>
             <p>Connect an MCP-compatible agent to a running world for capability discovery, scene inspection and task control.</p>
             <a class="uz-feature-link" href="/doc/runtime-mcp/">Runtime MCP guide →</a>
           </div>
@@ -265,7 +281,7 @@
             </video>
           </div>
           <div class="uz-feature-copy">
-            <h3>Multimodal perception</h3>
+            <h4>Multimodal perception</h4>
             <p>Combine LiDAR, occupancy grids, panorama and shared-memory observations in embodied sensing and data workflows.</p>
             <a class="uz-feature-link" href="/doc/perception-and-customization/">Perception guide →</a>
           </div>
@@ -277,7 +293,7 @@
             </video>
           </div>
           <div class="uz-feature-copy">
-            <h3>Runtime agent customization</h3>
+            <h4>Runtime agent customization</h4>
             <p>Switch drone appearances, explore social animations, and use 3D navigation in packages that support it.</p>
             <a class="uz-feature-link" href="/doc/perception-and-customization/">Customization guide →</a>
           </div>
@@ -289,7 +305,7 @@
             </video>
           </div>
           <div class="uz-feature-copy">
-            <h3>Bring your own worlds</h3>
+            <h4>Bring your own worlds</h4>
             <p>Load compatible external 3DGS content and cooked PAK assets, then reuse UnrealZoo agents and cameras.</p>
             <a class="uz-feature-link" href="/doc/import-custom-assets/">Asset import guide →</a>
           </div>
@@ -301,13 +317,13 @@
             </video>
           </div>
           <div class="uz-feature-copy">
-            <h3>Camera control and capture</h3>
+            <h4>Camera control and capture</h4>
             <p>Explore cinematic focus, MQRC rendering, capture transports and recording workflows through UnrealCV+.</p>
             <a class="uz-feature-link" href="/doc/perception-and-customization/">Capture and camera guide →</a>
           </div>
         </article>
     </div>
-    <p class="uz-capability-note">Preview clips are excerpts from the original upstream demonstrations; full media and setup instructions are in each guide. Availability depends on the platform, binary package and plugins. 3D drone navigation requires an updated v3.1.4 runtime.</p>
+    <p class="uz-capability-note">Availability depends on the platform, binary package and plugins. 3D drone navigation requires an updated v3.1.4 runtime.</p>
     <div class="uz-start-actions">
       <a class="button is-link is-rounded" href="/doc/getting-started/">Download &amp; get started</a>
       <a class="button is-light is-rounded" href="/doc/">English documentation</a>
@@ -320,106 +336,64 @@
 </section>
 <!-- /Current platform -->
 
-<section class="section" id="paper-overview">
-  <div class="container is-max-desktop">
-    <!-- Abstract. -->
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-four-fifths">
-        <h2 class="title is-3">Paper overview</h2>
-        <p class="uz-paper-context">The overview below describes the original ICCV 2025 paper. For current runtime capabilities and setup, see <a href="#unrealzoo-plus">UnrealZoo+</a>.</p>
-        <div class="content has-text-justified">
-          <p>
-            We introduce UnrealZoo, a rich collection of photo-realistic 3D virtual worlds  built on Unreal Engine, designed to reflect the complexity and variability of the open worlds.
-            Additionally, we offer a variety of playable entities for embodied AI.
-          </p>
-          <ul>
-            <li><strong>Photo-realistic Rendering</strong>: Empowered by Unreal Engine(4.27/5.4). </li>
-            <li><strong>Large-scale Maps</strong>: 100+ Maps, the largest one covers 16km². </li>
-            <li><strong>Diverse Scenes</strong>: Landscape🏜️🏞️🏝️, historic architecture⛩️🛕🏰, settlement🏘️🏙️, industrial zone🏭🏗️, facilities🤽🏻‍♂️🚉🏪... </li>
-            <li><strong>Diverse Bodies</strong>: Human🚶🏻‍♂️️🚶🏻, Robot🤖, Vehicles🚗🏍️🛩️, Animals🐘🐕🐎🐧🐢🐖🐏...</li>
-            <li><strong>Diverse Actions</strong>: Running🏃🏻‍♂️, climbing🧗🏻, sitting🧘🏻, jumping, squatting, picking up...</li>
-            <li><strong>Easy-to-use</strong>: Pre-build binaries with UnrealCV are to be used without any prior knowledge of UE.</li>
-            <li><strong>Flexible Python APIs</strong>: Provide Python APIs and Gym Interfaces for various potential applications.</li>
-            <li><strong>Multi-agent Interactions</strong>: Real-time interaction of 10+ vision-based agents👩‍👩‍👧‍👧 in one scene.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-    <!--/ Abstract. -->
-
-    <!-- Paper video. -->
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-four-fifths">
-        <h2 class="title is-3">Video</h2>
-        <div class="publication-video">
-          <iframe src="https://www.youtube.com/embed/Xe2VmsJYTAU?si=thTrycREIOEd4GJG"
-                  frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-        </div>
-      </div>
-    </div>
-    <!--/ Paper video. -->
-  </div>
-</section>
-
-
 <section class="hero is-light is-small">
   <div class="hero-body">
     <div class="container">
-      <h2 class="title is-3 has-text-centered">Enriching Scenes</h2>
+      <h3 class="title is-3 has-text-centered">Enriching Scenes</h3>
       <p class="subtitle is-5 has-text-centered">
         The scenes are sourced from the <a href="https://www.unrealengine.com/marketplace">Unreal Engine Marketplace</a>
         Please refer to the <a href="https://unrealzoo.site/doc/scene-gallery/">Scene Gallery</a> for more details.</p>
       <div id="scenes" class="carousel results-carousel">
         <div class="item item-island">
-          <video poster="" id="island" autoplay controls muted loop playsinline height="100%">
+          <video poster="" id="island" data-autoplay controls muted loop playsinline preload="none" height="100%">
             <source src="./static/videos/scene/island.mp4"
                     type="video/mp4">
           </video>
         </div>
         <div class="item item-factory">
-          <video poster="" id="factory" autoplay controls muted loop playsinline height="100%">
+          <video poster="" id="factory" data-autoplay controls muted loop playsinline preload="none" height="100%">
             <source src="./static/videos/scene/factory.mp4"
                     type="video/mp4">
           </video>
         </div>
         <div class="item item-forest">
-          <video poster="" id="forest" autoplay controls muted loop playsinline height="100%">
+          <video poster="" id="forest" data-autoplay controls muted loop playsinline preload="none" height="100%">
             <source src="./static/videos/scene/forest.mp4"
                     type="video/mp4">
           </video>
         </div>
         <div class="item item-cave">
-          <video poster="" id="cave" autoplay controls muted loop playsinline height="100%">
+          <video poster="" id="cave" data-autoplay controls muted loop playsinline preload="none" height="100%">
             <source src="./static/videos/scene/cave.mp4"
                     type="video/mp4">
           </video>
         </div>
         <div class="item item-town">
-          <video poster="" id="town" autoplay controls muted loop playsinline height="100%">
+          <video poster="" id="town" data-autoplay controls muted loop playsinline preload="none" height="100%">
             <source src="./static/videos/scene/town.mp4"
                     type="video/mp4">
           </video>
         </div>
         <div class="item item-museum">
-          <video poster="" id="museum" autoplay controls muted loop playsinline height="100%">
+          <video poster="" id="museum" data-autoplay controls muted loop playsinline preload="none" height="100%">
             <source src="./static/videos/scene/museum.mp4"
                     type="video/mp4">
           </video>
         </div>
         <div class="item item-parkinglot">
-          <video poster="" id="parkinglot" autoplay controls muted loop playsinline height="100%">
+          <video poster="" id="parkinglot" data-autoplay controls muted loop playsinline preload="none" height="100%">
             <source src="./static/videos/scene/parkinglot.mp4"
                     type="video/mp4">
           </video>
         </div>
         <div class="item item-classroom">
-          <video poster="" id="classroom" autoplay controls muted loop playsinline height="100%">
+          <video poster="" id="classroom" data-autoplay controls muted loop playsinline preload="none" height="100%">
             <source src="./static/videos/scene/classroom.mp4"
                     type="video/mp4">
           </video>
         </div>
         <div class="item item-city">
-          <video poster="" id="city" autoplay controls muted loop playsinline height="100%">
+          <video poster="" id="city" data-autoplay controls muted loop playsinline preload="none" height="100%">
             <source src="./static/videos/scene/city.mp4"
                     type="video/mp4">
           </video>
@@ -432,48 +406,48 @@
 <section class="hero is-light is-small">
   <div class="hero-body">
     <div class="container">
-      <h2 class="title is-3 has-text-centered">Enriching Bodies</h2>
+      <h3 class="title is-3 has-text-centered">Enriching Bodies</h3>
       <p class="subtitle is-5 has-text-centered">
         Please refer to the <a href="https://unrealzoo.site/doc/playable-entities/">document of playable entities</a> for more details.</p>
       <div id="body" class="carousel results-carousel">
         <div class="item item-human">
-          <video poster="" id="human" autoplay controls muted loop playsinline height="100%">
+          <video poster="" id="human" data-autoplay controls muted loop playsinline preload="none" height="100%">
             <source src="./static/videos/body/human.mp4"
                     type="video/mp4">
           </video>
         </div>
         <div class="item item-machine">
-          <video poster="" id="machine" autoplay controls muted loop playsinline height="100%">
+          <video poster="" id="machine" data-autoplay controls muted loop playsinline preload="none" height="100%">
             <source src="./static/videos/body/machine.mp4"
                     type="video/mp4">
           </video>
         </div>
         <div class="item item-animal">
-          <video poster="" id="animal" autoplay controls muted loop playsinline height="100%">
+          <video poster="" id="animal" data-autoplay controls muted loop playsinline preload="none" height="100%">
             <source src="./static/videos/body/animal.mp4"
                     type="video/mp4">
           </video>
         </div>
         <div class="item item-drone">
-          <video poster="" id="drone" autoplay controls muted loop playsinline height="100%">
+          <video poster="" id="drone" data-autoplay controls muted loop playsinline preload="none" height="100%">
             <source src="./static/videos/body/drone.mp4"
                     type="video/mp4">
           </video>
         </div>
         <div class="item item-motorbike">
-          <video poster="" id="motorbike" autoplay controls muted loop playsinline height="100%">
+          <video poster="" id="motorbike" data-autoplay controls muted loop playsinline preload="none" height="100%">
             <source src="./static/videos/body/motorbike.mp4"
                     type="video/mp4">
           </video>
         </div>
         <div class="item item-robot">
-          <video poster="" id="robot" autoplay controls muted loop playsinline height="100%">
+          <video poster="" id="robot" data-autoplay controls muted loop playsinline preload="none" height="100%">
             <source src="./static/videos/body/mobilerobot.mp4"
                     type="video/mp4">
           </video>
         </div>
         <div class="item item-car">
-          <video poster="" id="car" autoplay controls muted loop playsinline height="100%">
+          <video poster="" id="car" data-autoplay controls muted loop playsinline preload="none" height="100%">
             <source src="./static/videos/body/car.mp4"
                     type="video/mp4">
           </video>
@@ -486,64 +460,64 @@
 <section class="hero is-light is-small">
   <div class="hero-body">
     <div class="container">
-      <h2 class="title is-3 has-text-centered">Enriching Interactions</h2>
+      <h3 class="title is-3 has-text-centered">Enriching Interactions</h3>
       <div id="interactions" class="carousel results-carousel">
         <div class="item item-climb_ladder">
-          <video poster="" id="climb_ladder" autoplay controls muted loop playsinline height="100%">
+          <video poster="" id="climb_ladder" data-autoplay controls muted loop playsinline preload="none" height="100%">
             <source src="./static/videos/interaction/climb_ladder.mp4"
                     type="video/mp4">
           </video>
         </div>
         <div class="item item-kick">
-          <video poster="" id="kick" autoplay controls muted loop playsinline height="100%">
+          <video poster="" id="kick" data-autoplay controls muted loop playsinline preload="none" height="100%">
             <source src="./static/videos/interaction/kick.mp4"
                     type="video/mp4">
           </video>
         </div>
         <div class="item item-climb_woman">
-          <video poster="" id="climb_woman" autoplay controls muted loop playsinline height="100%">
+          <video poster="" id="climb_woman" data-autoplay controls muted loop playsinline preload="none" height="100%">
             <source src="./static/videos/interaction/climb_woman.mp4"
                     type="video/mp4">
           </video>
         </div>
         <div class="item item-climb">
-          <video poster="" id="climb" autoplay controls muted loop playsinline height="100%">
+          <video poster="" id="climb" data-autoplay controls muted loop playsinline preload="none" height="100%">
             <source src="./static/videos/interaction/climb.mp4"
                     type="video/mp4">
           </video>
         </div>
         <div class="item item-squat">
-          <video poster="" id="squat" autoplay controls muted loop playsinline height="100%">
+          <video poster="" id="squat" data-autoplay controls muted loop playsinline preload="none" height="100%">
             <source src="./static/videos/interaction/squat.mp4"
                     type="video/mp4">
           </video>
         </div>
         <div class="item item-jump">
-          <video poster="" id="jump" autoplay controls muted loop playsinline height="100%">
+          <video poster="" id="jump" data-autoplay controls muted loop playsinline preload="none" height="100%">
             <source src="./static/videos/interaction/jump.mp4"
                     type="video/mp4">
           </video>
         </div>
         <div class="item item-opendoor">
-          <video poster="" id="opendoor" autoplay controls muted loop playsinline height="100%">
+          <video poster="" id="opendoor" data-autoplay controls muted loop playsinline preload="none" height="100%">
             <source src="./static/videos/interaction/open_door.mp4"
                     type="video/mp4">
           </video>
         </div>
         <div class="item item-sit">
-          <video poster="" id="sit" autoplay controls muted loop playsinline height="100%">
+          <video poster="" id="sit" data-autoplay controls muted loop playsinline preload="none" height="100%">
             <source src="./static/videos/interaction/sit.mp4"
                     type="video/mp4">
           </video>
         </div>
         <div class="item item-enter_exit_car">
-          <video poster="" id="enter_exit_car" autoplay controls muted loop playsinline height="100%">
+          <video poster="" id="enter_exit_car" data-autoplay controls muted loop playsinline preload="none" height="100%">
             <source src="./static/videos/interaction/enter_exit_car.mp4"
                     type="video/mp4">
           </video>
         </div>
         <div class="item item-destroy_car">
-          <video poster="" id="destroy_car" autoplay controls muted loop playsinline height="100%">
+          <video poster="" id="destroy_car" data-autoplay controls muted loop playsinline preload="none" height="100%">
             <source src="./static/videos/interaction/destroy_car.mp4"
                     type="video/mp4">
           </video>
@@ -553,35 +527,48 @@
   </div>
 </section>
 
-<section class="hero teaser">
+<section class="section uz-gym-feature" id="gym-interface" aria-labelledby="gym-interface-title">
   <div class="container is-max-desktop">
-    <h2 class="title is-3 has-text-centered">Gym Interface for Agents</h2>
-    <div class="hero-body">
-      <video id="task-nav" autoplay muted loop playsinline height="100%">
-        <source src="./static/videos/navigation.mp4"
-                type="video/mp4">
-      </video>
-      <h2 class="subtitle has-text-centered">
-        <span class="dnerf">Embodied Visual Navigation</span>
-      </h2>
-      <video id="task-track" autoplay muted loop playsinline height="100%">
-        <source src="./static/videos/tracking.mp4"
-                type="video/mp4">
-      </video>
-      <h2 class="subtitle has-text-centered">
-        <span class="dnerf">Embodied Visual Tracking</span>
-      </h2>
-      <video id="task-cooperation" autoplay muted loop playsinline height="100%">
-        <source src="./static/videos/cooperation.mp4"
-                type="video/mp4">
-      </video>
-      <h2 class="subtitle has-text-centered">
-        <span class="dnerf">Heterogeneous Multi-agent Cooperation</span>
-      </h2>
+    <h3 class="title is-3 has-text-centered" id="gym-interface-title">Gym Interface for Agents</h3>
+    <div class="uz-task-grid">
+      <figure class="uz-task-card">
+        <a class="uz-task-media" href="./static/videos/navigation.mp4" aria-label="Open Embodied Visual Navigation demonstration">
+          <img id="task-nav" src="static/previews/tasks/navigation.gif" width="384" height="216" loading="lazy" decoding="async" alt="Embodied Visual Navigation">
+        </a>
+        <figcaption><a href="/doc/navigation-system/">Embodied Visual Navigation</a></figcaption>
+      </figure>
+      <figure class="uz-task-card">
+        <a class="uz-task-media" href="./static/videos/tracking.mp4" aria-label="Open Embodied Visual Tracking demonstration">
+          <img id="task-track" src="static/previews/tasks/tracking.gif" width="384" height="216" loading="lazy" decoding="async" alt="Embodied Visual Tracking">
+        </a>
+        <figcaption><a href="/doc/active-visual-tracking/">Embodied Visual Tracking</a></figcaption>
+      </figure>
+      <figure class="uz-task-card">
+        <a class="uz-task-media" href="./static/videos/cooperation.mp4" aria-label="Open Heterogeneous Multi-agent Cooperation demonstration">
+          <img id="task-cooperation" src="static/previews/tasks/cooperation.gif" width="384" height="216" loading="lazy" decoding="async" alt="Heterogeneous Multi-agent Cooperation">
+        </a>
+        <figcaption>Heterogeneous Multi-agent Cooperation</figcaption>
+      </figure>
     </div>
   </div>
 </section>
+</section>
+<!-- /Features -->
 
+<section class="section" id="paper-video">
+  <div class="container is-max-desktop">
+    <!-- Paper video. -->
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Paper Video</h2>
+        <div class="publication-video">
+          <iframe loading="lazy" title="UnrealZoo paper video" src="https://www.youtube.com/embed/Xe2VmsJYTAU?si=thTrycREIOEd4GJG"
+                  frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section class="section" id="BibTeX">
   <div class="container is-max-desktop content">
