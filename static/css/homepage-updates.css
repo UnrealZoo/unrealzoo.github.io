@@ -88,6 +88,37 @@ a:focus-visible, button:focus-visible, video:focus-visible {
   outline: 3px solid #157aa6;
   outline-offset: 3px;
 }
+.uz-icon { width: 1em; height: 1em; fill: currentColor; vertical-align: -.125em; }
+#teaser { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #101820; }
+.image-container picture, .image-container img { display: block; width: 100%; }
+.image-container img { height: auto; aspect-ratio: 2578 / 1557; object-fit: contain; }
+.uz-preview-play, .uz-embed-play {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  padding: 0;
+  border: 1px solid #ffffffb0;
+  border-radius: 50%;
+  background: #fffffff0;
+  box-shadow: 0 2px 12px #0005;
+  cursor: pointer;
+}
+.uz-preview-play::after, .uz-embed-play::after {
+  content: '';
+  display: block;
+  margin-left: .2rem;
+  border-left: .85rem solid #223b50;
+  border-top: .55rem solid transparent;
+  border-bottom: .55rem solid transparent;
+}
+.uz-preview-play[hidden], .uz-embed-play[hidden] { display: none; }
+.uz-video-facade img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
 .uz-overview-copy { max-width: 860px; margin: 0 auto; line-height: 1.8; }
 .uz-features { padding-top: 1rem; background: #f5f8fb; }
 .uz-features > .container > .title { margin-bottom: 2rem; }
@@ -103,6 +134,7 @@ a:focus-visible, button:focus-visible, video:focus-visible {
 }
 .uz-feature-carousel::-webkit-scrollbar { display: none; }
 .uz-feature-carousel .item {
+  position: relative;
   flex: 0 0 100%;
   width: 100%;
   height: 100%;

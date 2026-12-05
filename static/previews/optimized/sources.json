@@ -1,0 +1,2189 @@
+{
+  "schema_version": 1,
+  "policy": "Derived lossy homepage previews; original files remain unchanged and accessible. No claim of full-frame or mathematical lossless preservation.",
+  "tools": {
+    "ffmpeg": "ffmpeg version 4.2.7-0ubuntu0.1 Copyright (c) 2000-2022 the FFmpeg developers"
+  },
+  "assets": {
+    "teaser": {
+      "source": {
+        "path": "static/videos/teaser.mp4",
+        "sha256": "8dfa7a8a9d80bac62778d1e1e4bf3a5fc5680721efe8db1a7e10715bb0e59863",
+        "metadata": {
+          "streams": [
+            {
+              "index": 0,
+              "codec_name": "h264",
+              "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+              "profile": "Constrained Baseline",
+              "codec_type": "video",
+              "codec_time_base": "500/30023",
+              "codec_tag_string": "avc1",
+              "codec_tag": "0x31637661",
+              "width": 1440,
+              "height": 1080,
+              "coded_width": 1440,
+              "coded_height": 1088,
+              "has_b_frames": 0,
+              "sample_aspect_ratio": "4:3",
+              "display_aspect_ratio": "16:9",
+              "pix_fmt": "yuv420p",
+              "level": 40,
+              "chroma_location": "left",
+              "refs": 1,
+              "is_avc": "true",
+              "nal_length_size": "4",
+              "r_frame_rate": "30023/1000",
+              "avg_frame_rate": "30023/1000",
+              "time_base": "1/30023",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 563000,
+              "duration": "18.752290",
+              "bit_rate": "7557169",
+              "bits_per_raw_sample": "8",
+              "nb_frames": "563",
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0
+              },
+              "tags": {
+                "language": "eng",
+                "handler_name": "\u001fMainconcept Video Media Handler"
+              }
+            },
+            {
+              "index": 1,
+              "codec_name": "aac",
+              "codec_long_name": "AAC (Advanced Audio Coding)",
+              "profile": "LC",
+              "codec_type": "audio",
+              "codec_time_base": "1/48000",
+              "codec_tag_string": "mp4a",
+              "codec_tag": "0x6134706d",
+              "sample_fmt": "fltp",
+              "sample_rate": "48000",
+              "channels": 2,
+              "channel_layout": "stereo",
+              "bits_per_sample": 0,
+              "r_frame_rate": "0/0",
+              "avg_frame_rate": "0/0",
+              "time_base": "1/48000",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 901104,
+              "duration": "18.773000",
+              "bit_rate": "139635",
+              "max_bit_rate": "139636",
+              "nb_frames": "882",
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0
+              },
+              "tags": {
+                "language": "eng",
+                "handler_name": "#Mainconcept MP4 Sound Media Handler"
+              }
+            }
+          ],
+          "format": {
+            "filename": "static/videos/teaser.mp4",
+            "nb_streams": 2,
+            "nb_programs": 0,
+            "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+            "format_long_name": "QuickTime / MOV",
+            "start_time": "0.000000",
+            "duration": "18.816000",
+            "size": "18060307",
+            "bit_rate": "7678701",
+            "probe_score": 100,
+            "tags": {
+              "major_brand": "isom",
+              "minor_version": "512",
+              "compatible_brands": "isomiso2avc1mp41",
+              "encoder": "Lavf58.46.101"
+            }
+          }
+        },
+        "top_level_atoms": [
+          {
+            "type": "ftyp",
+            "offset": 0,
+            "size": 32
+          },
+          {
+            "type": "free",
+            "offset": 32,
+            "size": 8
+          },
+          {
+            "type": "mdat",
+            "offset": 40,
+            "size": 18042710
+          },
+          {
+            "type": "moov",
+            "offset": 18042750,
+            "size": 17557
+          }
+        ]
+      },
+      "output": {
+        "path": "static/previews/optimized/teaser.mp4",
+        "sha256": "db6d1526842f1fffc23e72b30b4015d909c396240cb128f956cbac30be2cec0a",
+        "metadata": {
+          "streams": [
+            {
+              "index": 0,
+              "codec_name": "h264",
+              "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+              "profile": "High",
+              "codec_type": "video",
+              "codec_time_base": "1/60",
+              "codec_tag_string": "avc1",
+              "codec_tag": "0x31637661",
+              "width": 1440,
+              "height": 1080,
+              "coded_width": 1440,
+              "coded_height": 1088,
+              "has_b_frames": 2,
+              "sample_aspect_ratio": "4:3",
+              "display_aspect_ratio": "16:9",
+              "pix_fmt": "yuv420p",
+              "level": 40,
+              "chroma_location": "left",
+              "refs": 1,
+              "is_avc": "true",
+              "nal_length_size": "4",
+              "r_frame_rate": "30/1",
+              "avg_frame_rate": "30/1",
+              "time_base": "1/15360",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 288256,
+              "duration": "18.766667",
+              "bit_rate": "1042635",
+              "bits_per_raw_sample": "8",
+              "nb_frames": "563",
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "VideoHandler"
+              }
+            },
+            {
+              "index": 1,
+              "codec_name": "aac",
+              "codec_long_name": "AAC (Advanced Audio Coding)",
+              "profile": "LC",
+              "codec_type": "audio",
+              "codec_time_base": "1/48000",
+              "codec_tag_string": "mp4a",
+              "codec_tag": "0x6134706d",
+              "sample_fmt": "fltp",
+              "sample_rate": "48000",
+              "channels": 2,
+              "channel_layout": "stereo",
+              "bits_per_sample": 0,
+              "r_frame_rate": "0/0",
+              "avg_frame_rate": "0/0",
+              "time_base": "1/48000",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 901104,
+              "duration": "18.773000",
+              "bit_rate": "139638",
+              "max_bit_rate": "139638",
+              "nb_frames": "882",
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "SoundHandler"
+              }
+            }
+          ],
+          "format": {
+            "filename": "static/previews/optimized/teaser.mp4",
+            "nb_streams": 2,
+            "nb_programs": 0,
+            "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+            "format_long_name": "QuickTime / MOV",
+            "start_time": "0.000000",
+            "duration": "18.816000",
+            "size": "2792098",
+            "bit_rate": "1187116",
+            "probe_score": 100,
+            "tags": {
+              "major_brand": "isom",
+              "minor_version": "512",
+              "compatible_brands": "isomiso2avc1mp41",
+              "encoder": "Lavf58.29.100"
+            }
+          }
+        },
+        "top_level_atoms": [
+          {
+            "type": "ftyp",
+            "offset": 0,
+            "size": 32
+          },
+          {
+            "type": "moov",
+            "offset": 32,
+            "size": 17778
+          },
+          {
+            "type": "free",
+            "offset": 17810,
+            "size": 8
+          },
+          {
+            "type": "mdat",
+            "offset": 17818,
+            "size": 2774280
+          }
+        ]
+      },
+      "encoding_command": [
+        "ffmpeg",
+        "-hide_banner",
+        "-v",
+        "error",
+        "-y",
+        "-threads",
+        "2",
+        "-i",
+        "static/videos/teaser.mp4",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a?",
+        "-vf",
+        "fps=30:round=near",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "slow",
+        "-crf",
+        "26",
+        "-maxrate",
+        "1000k",
+        "-bufsize",
+        "2000k",
+        "-threads",
+        "2",
+        "-pix_fmt",
+        "yuv420p",
+        "-g",
+        "60",
+        "-keyint_min",
+        "30",
+        "-c:a",
+        "copy",
+        "-map_metadata",
+        "-1",
+        "-movflags",
+        "+faststart",
+        "static/previews/optimized/teaser.mp4"
+      ],
+      "sampling": {
+        "policy": "Normal full decode; nearest-timestamp fps filter at 30 fps.",
+        "source_keyframe_cadence": null
+      },
+      "verification": {
+        "full_output_audio_video_decode": "passed",
+        "source_sha256_unchanged": true,
+        "audio_packet_payload_hashes_identical": true,
+        "audio_packet_count": 882,
+        "audio_max_timestamp_delta_seconds": 0.0,
+        "video_duration_delta_seconds": 0.014377000000003193,
+        "container_duration_delta_seconds": 0.0,
+        "relative_display_aspect_error": 0.0,
+        "native_encoded_dimensions_preserved": true,
+        "moov_before_mdat": true,
+        "visual_reference_timestamps_seconds": [
+          1.8666666666666667,
+          6.566666666666666,
+          12.2,
+          16.866666666666667
+        ],
+        "visual_inspection": {
+          "status": "passed with lossy-preview tradeoffs",
+          "method": "Four normal-decoded source versus output frame pairs at 10%, 35%, 65%, 90% of source video duration (rounded to output frame grid).",
+          "observations": "Title and montage content preserved; slight texture softness and temporal sampling differences."
+        }
+      }
+    },
+    "town": {
+      "source": {
+        "path": "static/videos/scene/town.mp4",
+        "sha256": "ae77f59f1e0b96dd3d77dc6c71f612719cefa175fff1bdbdc4bdaeaf0640bf85",
+        "metadata": {
+          "streams": [
+            {
+              "index": 0,
+              "codec_name": "h264",
+              "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+              "profile": "Constrained Baseline",
+              "codec_type": "video",
+              "codec_time_base": "1/60000",
+              "codec_tag_string": "avc1",
+              "codec_tag": "0x31637661",
+              "width": 1282,
+              "height": 720,
+              "coded_width": 1296,
+              "coded_height": 720,
+              "has_b_frames": 0,
+              "sample_aspect_ratio": "24211:24196",
+              "display_aspect_ratio": "408:229",
+              "pix_fmt": "yuv420p",
+              "level": 30,
+              "chroma_location": "left",
+              "refs": 1,
+              "is_avc": "true",
+              "nal_length_size": "4",
+              "r_frame_rate": "30000/1",
+              "avg_frame_rate": "30000/1",
+              "time_base": "1/30000",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 512963,
+              "duration": "17.098767",
+              "bit_rate": "34868809",
+              "bits_per_raw_sample": "8",
+              "nb_frames": "512963",
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "VideoHandler"
+              }
+            },
+            {
+              "index": 1,
+              "codec_name": "aac",
+              "codec_long_name": "AAC (Advanced Audio Coding)",
+              "profile": "LC",
+              "codec_type": "audio",
+              "codec_time_base": "1/44100",
+              "codec_tag_string": "mp4a",
+              "codec_tag": "0x6134706d",
+              "sample_fmt": "fltp",
+              "sample_rate": "44100",
+              "channels": 2,
+              "channel_layout": "stereo",
+              "bits_per_sample": 0,
+              "r_frame_rate": "0/0",
+              "avg_frame_rate": "0/0",
+              "time_base": "1/44100",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 754683,
+              "duration": "17.112993",
+              "bit_rate": "32372",
+              "max_bit_rate": "32372",
+              "nb_frames": "738",
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "SoundHandler"
+              }
+            }
+          ],
+          "format": {
+            "filename": "static/videos/scene/town.mp4",
+            "nb_streams": 2,
+            "nb_programs": 0,
+            "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+            "format_long_name": "QuickTime / MOV",
+            "start_time": "0.000000",
+            "duration": "17.137000",
+            "size": "76673592",
+            "bit_rate": "35793238",
+            "probe_score": 100,
+            "tags": {
+              "major_brand": "isom",
+              "minor_version": "512",
+              "compatible_brands": "isomiso2avc1mp41",
+              "title": "Collection - 虚幻编辑器",
+              "artist": "Microsoft Game DVR",
+              "encoder": "Lavf58.29.100"
+            }
+          }
+        },
+        "top_level_atoms": [
+          {
+            "type": "ftyp",
+            "offset": 0,
+            "size": 32
+          },
+          {
+            "type": "moov",
+            "offset": 32,
+            "size": 2077496
+          },
+          {
+            "type": "free",
+            "offset": 2077528,
+            "size": 8
+          },
+          {
+            "type": "mdat",
+            "offset": 2077536,
+            "size": 74596056
+          }
+        ]
+      },
+      "output": {
+        "path": "static/previews/optimized/town.mp4",
+        "sha256": "5522c1c65333061b9797bf8047f37396b9b285248cc6116ef99a5cea512eb8f3",
+        "metadata": {
+          "streams": [
+            {
+              "index": 0,
+              "codec_name": "h264",
+              "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+              "profile": "High",
+              "codec_type": "video",
+              "codec_time_base": "1/60",
+              "codec_tag_string": "avc1",
+              "codec_tag": "0x31637661",
+              "width": 1282,
+              "height": 720,
+              "coded_width": 1296,
+              "coded_height": 720,
+              "has_b_frames": 2,
+              "sample_aspect_ratio": "24211:24196",
+              "display_aspect_ratio": "408:229",
+              "pix_fmt": "yuv420p",
+              "level": 32,
+              "chroma_location": "left",
+              "refs": 1,
+              "is_avc": "true",
+              "nal_length_size": "4",
+              "r_frame_rate": "30/1",
+              "avg_frame_rate": "30/1",
+              "time_base": "1/15360",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 262656,
+              "duration": "17.100000",
+              "bit_rate": "1046318",
+              "bits_per_raw_sample": "8",
+              "nb_frames": "513",
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "VideoHandler"
+              }
+            },
+            {
+              "index": 1,
+              "codec_name": "aac",
+              "codec_long_name": "AAC (Advanced Audio Coding)",
+              "profile": "LC",
+              "codec_type": "audio",
+              "codec_time_base": "1/44100",
+              "codec_tag_string": "mp4a",
+              "codec_tag": "0x6134706d",
+              "sample_fmt": "fltp",
+              "sample_rate": "44100",
+              "channels": 2,
+              "channel_layout": "stereo",
+              "bits_per_sample": 0,
+              "r_frame_rate": "0/0",
+              "avg_frame_rate": "0/0",
+              "time_base": "1/44100",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 754683,
+              "duration": "17.112993",
+              "bit_rate": "32373",
+              "max_bit_rate": "32373",
+              "nb_frames": "738",
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "SoundHandler"
+              }
+            }
+          ],
+          "format": {
+            "filename": "static/previews/optimized/town.mp4",
+            "nb_streams": 2,
+            "nb_programs": 0,
+            "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+            "format_long_name": "QuickTime / MOV",
+            "start_time": "0.000000",
+            "duration": "17.137000",
+            "size": "2325695",
+            "bit_rate": "1085695",
+            "probe_score": 100,
+            "tags": {
+              "major_brand": "isom",
+              "minor_version": "512",
+              "compatible_brands": "isomiso2avc1mp41",
+              "encoder": "Lavf58.29.100"
+            }
+          }
+        },
+        "top_level_atoms": [
+          {
+            "type": "ftyp",
+            "offset": 0,
+            "size": 32
+          },
+          {
+            "type": "moov",
+            "offset": 32,
+            "size": 19797
+          },
+          {
+            "type": "free",
+            "offset": 19829,
+            "size": 8
+          },
+          {
+            "type": "mdat",
+            "offset": 19837,
+            "size": 2305858
+          }
+        ]
+      },
+      "encoding_command": [
+        "ffmpeg",
+        "-hide_banner",
+        "-v",
+        "error",
+        "-y",
+        "-threads",
+        "2",
+        "-skip_frame",
+        "nokey",
+        "-i",
+        "static/videos/scene/town.mp4",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a?",
+        "-vf",
+        "fps=30:round=near",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "slow",
+        "-crf",
+        "26",
+        "-maxrate",
+        "1000k",
+        "-bufsize",
+        "2000k",
+        "-threads",
+        "2",
+        "-pix_fmt",
+        "yuv420p",
+        "-g",
+        "60",
+        "-keyint_min",
+        "30",
+        "-c:a",
+        "copy",
+        "-map_metadata",
+        "-1",
+        "-movflags",
+        "+faststart",
+        "static/previews/optimized/town.mp4"
+      ],
+      "sampling": {
+        "policy": "Decode independent keyframes only, retaining original PTS; nearest-timestamp fps filter at 30 fps.",
+        "source_keyframe_cadence": {
+          "keyframes": 2068,
+          "first_timestamp": 0.0,
+          "last_timestamp": 17.0966,
+          "max_gap_seconds": 0.008334000000001396,
+          "mean_gap_seconds": 0.008271214320270923
+        }
+      },
+      "verification": {
+        "full_output_audio_video_decode": "passed",
+        "source_sha256_unchanged": true,
+        "audio_packet_payload_hashes_identical": true,
+        "audio_packet_count": 738,
+        "audio_max_timestamp_delta_seconds": 0.0,
+        "video_duration_delta_seconds": 0.0012330000000027042,
+        "container_duration_delta_seconds": 0.0,
+        "relative_display_aspect_error": 0.0,
+        "native_encoded_dimensions_preserved": true,
+        "moov_before_mdat": true,
+        "visual_reference_timestamps_seconds": [
+          1.7,
+          6.0,
+          11.1,
+          15.4
+        ],
+        "visual_inspection": {
+          "status": "passed with lossy-preview tradeoffs",
+          "method": "Four normal-decoded source versus output frame pairs at 10%, 35%, 65%, 90% of source video duration (rounded to output frame grid).",
+          "observations": "Same camera path/content at all four samples; some additional fine-texture softness and blockiness."
+        }
+      }
+    },
+    "cave": {
+      "source": {
+        "path": "static/videos/scene/cave.mp4",
+        "sha256": "16adba033b29206801c31497800929a376b2319b9801b4ecaafb7908b1c26012",
+        "metadata": {
+          "streams": [
+            {
+              "index": 0,
+              "codec_name": "h264",
+              "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+              "profile": "Constrained Baseline",
+              "codec_type": "video",
+              "codec_time_base": "1/60000",
+              "codec_tag_string": "avc1",
+              "codec_tag": "0x31637661",
+              "width": 1282,
+              "height": 720,
+              "coded_width": 1296,
+              "coded_height": 720,
+              "has_b_frames": 0,
+              "sample_aspect_ratio": "1:1",
+              "display_aspect_ratio": "641:360",
+              "pix_fmt": "yuv420p",
+              "level": 30,
+              "chroma_location": "left",
+              "refs": 1,
+              "is_avc": "true",
+              "nal_length_size": "4",
+              "r_frame_rate": "30000/1",
+              "avg_frame_rate": "30000/1",
+              "time_base": "1/30000",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 534149,
+              "duration": "17.804967",
+              "bit_rate": "31991995",
+              "bits_per_raw_sample": "8",
+              "nb_frames": "534149",
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "VideoHandler"
+              }
+            },
+            {
+              "index": 1,
+              "codec_name": "aac",
+              "codec_long_name": "AAC (Advanced Audio Coding)",
+              "profile": "LC",
+              "codec_type": "audio",
+              "codec_time_base": "1/44100",
+              "codec_tag_string": "mp4a",
+              "codec_tag": "0x6134706d",
+              "sample_fmt": "fltp",
+              "sample_rate": "44100",
+              "channels": 2,
+              "channel_layout": "stereo",
+              "bits_per_sample": 0,
+              "r_frame_rate": "0/0",
+              "avg_frame_rate": "0/0",
+              "time_base": "1/44100",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 785377,
+              "duration": "17.809002",
+              "bit_rate": "2090",
+              "max_bit_rate": "32000",
+              "nb_frames": "768",
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "SoundHandler"
+              }
+            }
+          ],
+          "format": {
+            "filename": "static/videos/scene/cave.mp4",
+            "nb_streams": 2,
+            "nb_programs": 0,
+            "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+            "format_long_name": "QuickTime / MOV",
+            "start_time": "0.000000",
+            "duration": "17.833000",
+            "size": "73369943",
+            "bit_rate": "32914234",
+            "probe_score": 100,
+            "tags": {
+              "major_brand": "isom",
+              "minor_version": "512",
+              "compatible_brands": "isomiso2avc1mp41",
+              "title": "Collection - 虚幻编辑器",
+              "artist": "Microsoft Game DVR",
+              "encoder": "Lavf58.29.100"
+            }
+          }
+        },
+        "top_level_atoms": [
+          {
+            "type": "ftyp",
+            "offset": 0,
+            "size": 32
+          },
+          {
+            "type": "moov",
+            "offset": 32,
+            "size": 2163184
+          },
+          {
+            "type": "free",
+            "offset": 2163216,
+            "size": 8
+          },
+          {
+            "type": "mdat",
+            "offset": 2163224,
+            "size": 71206719
+          }
+        ]
+      },
+      "output": {
+        "path": "static/previews/optimized/cave.mp4",
+        "sha256": "5c7e20f5f87e8b444b972d34b8d98f57435594070432ad0d7a51863d96874e77",
+        "metadata": {
+          "streams": [
+            {
+              "index": 0,
+              "codec_name": "h264",
+              "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+              "profile": "High",
+              "codec_type": "video",
+              "codec_time_base": "1/60",
+              "codec_tag_string": "avc1",
+              "codec_tag": "0x31637661",
+              "width": 1282,
+              "height": 720,
+              "coded_width": 1296,
+              "coded_height": 720,
+              "has_b_frames": 2,
+              "sample_aspect_ratio": "1:1",
+              "display_aspect_ratio": "641:360",
+              "pix_fmt": "yuv420p",
+              "level": 32,
+              "chroma_location": "left",
+              "refs": 1,
+              "is_avc": "true",
+              "nal_length_size": "4",
+              "r_frame_rate": "30/1",
+              "avg_frame_rate": "30/1",
+              "time_base": "1/15360",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 273408,
+              "duration": "17.800000",
+              "bit_rate": "1042938",
+              "bits_per_raw_sample": "8",
+              "nb_frames": "534",
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "VideoHandler"
+              }
+            },
+            {
+              "index": 1,
+              "codec_name": "aac",
+              "codec_long_name": "AAC (Advanced Audio Coding)",
+              "profile": "LC",
+              "codec_type": "audio",
+              "codec_time_base": "1/44100",
+              "codec_tag_string": "mp4a",
+              "codec_tag": "0x6134706d",
+              "sample_fmt": "fltp",
+              "sample_rate": "44100",
+              "channels": 2,
+              "channel_layout": "stereo",
+              "bits_per_sample": 0,
+              "r_frame_rate": "0/0",
+              "avg_frame_rate": "0/0",
+              "time_base": "1/44100",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 785377,
+              "duration": "17.809002",
+              "bit_rate": "2090",
+              "max_bit_rate": "2090",
+              "nb_frames": "768",
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "SoundHandler"
+              }
+            }
+          ],
+          "format": {
+            "filename": "static/previews/optimized/cave.mp4",
+            "nb_streams": 2,
+            "nb_programs": 0,
+            "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+            "format_long_name": "QuickTime / MOV",
+            "start_time": "0.000000",
+            "duration": "17.833000",
+            "size": "2345451",
+            "bit_rate": "1052184",
+            "probe_score": 100,
+            "tags": {
+              "major_brand": "isom",
+              "minor_version": "512",
+              "compatible_brands": "isomiso2avc1mp41",
+              "encoder": "Lavf58.29.100"
+            }
+          }
+        },
+        "top_level_atoms": [
+          {
+            "type": "ftyp",
+            "offset": 0,
+            "size": 32
+          },
+          {
+            "type": "moov",
+            "offset": 32,
+            "size": 20205
+          },
+          {
+            "type": "free",
+            "offset": 20237,
+            "size": 8
+          },
+          {
+            "type": "mdat",
+            "offset": 20245,
+            "size": 2325206
+          }
+        ]
+      },
+      "encoding_command": [
+        "ffmpeg",
+        "-hide_banner",
+        "-v",
+        "error",
+        "-y",
+        "-threads",
+        "2",
+        "-skip_frame",
+        "nokey",
+        "-i",
+        "static/videos/scene/cave.mp4",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a?",
+        "-vf",
+        "fps=30:round=near",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "slow",
+        "-crf",
+        "26",
+        "-maxrate",
+        "1000k",
+        "-bufsize",
+        "2000k",
+        "-threads",
+        "2",
+        "-pix_fmt",
+        "yuv420p",
+        "-g",
+        "60",
+        "-keyint_min",
+        "30",
+        "-c:a",
+        "copy",
+        "-map_metadata",
+        "-1",
+        "-movflags",
+        "+faststart",
+        "static/previews/optimized/cave.mp4"
+      ],
+      "sampling": {
+        "policy": "Decode independent keyframes only, retaining original PTS; nearest-timestamp fps filter at 30 fps.",
+        "source_keyframe_cadence": {
+          "keyframes": 2140,
+          "first_timestamp": 0.0,
+          "last_timestamp": 17.7992,
+          "max_gap_seconds": 0.008334000000001396,
+          "mean_gap_seconds": 0.00832127162225339
+        }
+      },
+      "verification": {
+        "full_output_audio_video_decode": "passed",
+        "source_sha256_unchanged": true,
+        "audio_packet_payload_hashes_identical": true,
+        "audio_packet_count": 768,
+        "audio_max_timestamp_delta_seconds": 0.0,
+        "video_duration_delta_seconds": 0.00496700000000061,
+        "container_duration_delta_seconds": 0.0,
+        "relative_display_aspect_error": 0.0,
+        "native_encoded_dimensions_preserved": true,
+        "moov_before_mdat": true,
+        "visual_reference_timestamps_seconds": [
+          1.7666666666666666,
+          6.233333333333333,
+          11.566666666666666,
+          16.033333333333335
+        ],
+        "visual_inspection": {
+          "status": "passed with lossy-preview tradeoffs",
+          "method": "Four normal-decoded source versus output frame pairs at 10%, 35%, 65%, 90% of source video duration (rounded to output frame grid).",
+          "observations": "Same forest fly-through content at four samples; fine foliage softened under bitrate budget."
+        }
+      }
+    },
+    "factory": {
+      "source": {
+        "path": "static/videos/scene/factory.mp4",
+        "sha256": "0029c7e4da89e65e5366ac649ff8d59cfa6953da0b2db978322fd230776897a4",
+        "metadata": {
+          "streams": [
+            {
+              "index": 0,
+              "codec_name": "h264",
+              "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+              "profile": "Constrained Baseline",
+              "codec_type": "video",
+              "codec_time_base": "1/60000",
+              "codec_tag_string": "avc1",
+              "codec_tag": "0x31637661",
+              "width": 1280,
+              "height": 720,
+              "coded_width": 1280,
+              "coded_height": 720,
+              "has_b_frames": 0,
+              "sample_aspect_ratio": "7227:7232",
+              "display_aspect_ratio": "803:452",
+              "pix_fmt": "yuv420p",
+              "level": 30,
+              "chroma_location": "left",
+              "refs": 1,
+              "is_avc": "true",
+              "nal_length_size": "4",
+              "r_frame_rate": "30000/1",
+              "avg_frame_rate": "30000/1",
+              "time_base": "1/30000",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 489908,
+              "duration": "16.330267",
+              "bit_rate": "33138913",
+              "bits_per_raw_sample": "8",
+              "nb_frames": "489908",
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "VideoHandler"
+              }
+            },
+            {
+              "index": 1,
+              "codec_name": "aac",
+              "codec_long_name": "AAC (Advanced Audio Coding)",
+              "profile": "LC",
+              "codec_type": "audio",
+              "codec_time_base": "1/44100",
+              "codec_tag_string": "mp4a",
+              "codec_tag": "0x6134706d",
+              "sample_fmt": "fltp",
+              "sample_rate": "44100",
+              "channels": 2,
+              "channel_layout": "stereo",
+              "bits_per_sample": 0,
+              "r_frame_rate": "0/0",
+              "avg_frame_rate": "0/0",
+              "time_base": "1/44100",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 719844,
+              "duration": "16.322993",
+              "bit_rate": "2092",
+              "max_bit_rate": "32000",
+              "nb_frames": "704",
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "SoundHandler"
+              }
+            }
+          ],
+          "format": {
+            "filename": "static/videos/scene/factory.mp4",
+            "nb_streams": 2,
+            "nb_programs": 0,
+            "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+            "format_long_name": "QuickTime / MOV",
+            "start_time": "0.000000",
+            "duration": "16.347000",
+            "size": "69634407",
+            "bit_rate": "34078133",
+            "probe_score": 100,
+            "tags": {
+              "major_brand": "isom",
+              "minor_version": "512",
+              "compatible_brands": "isomiso2avc1mp41",
+              "title": "Compile_unrealcv5_4 - 虚幻编辑器",
+              "artist": "Microsoft Game DVR",
+              "encoder": "Lavf58.29.100"
+            }
+          }
+        },
+        "top_level_atoms": [
+          {
+            "type": "ftyp",
+            "offset": 0,
+            "size": 32
+          },
+          {
+            "type": "moov",
+            "offset": 32,
+            "size": 1984172
+          },
+          {
+            "type": "free",
+            "offset": 1984204,
+            "size": 8
+          },
+          {
+            "type": "mdat",
+            "offset": 1984212,
+            "size": 67650195
+          }
+        ]
+      },
+      "output": {
+        "path": "static/previews/optimized/factory.mp4",
+        "sha256": "6964a7b04955df0fc20c865ac1ecb0512e00424a1b4a2b124df98e7017c59e31",
+        "metadata": {
+          "streams": [
+            {
+              "index": 0,
+              "codec_name": "h264",
+              "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+              "profile": "High",
+              "codec_type": "video",
+              "codec_time_base": "1/60",
+              "codec_tag_string": "avc1",
+              "codec_tag": "0x31637661",
+              "width": 1280,
+              "height": 720,
+              "coded_width": 1280,
+              "coded_height": 720,
+              "has_b_frames": 2,
+              "sample_aspect_ratio": "7227:7232",
+              "display_aspect_ratio": "803:452",
+              "pix_fmt": "yuv420p",
+              "level": 31,
+              "chroma_location": "left",
+              "refs": 1,
+              "is_avc": "true",
+              "nal_length_size": "4",
+              "r_frame_rate": "30/1",
+              "avg_frame_rate": "30/1",
+              "time_base": "1/15360",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 250880,
+              "duration": "16.333333",
+              "bit_rate": "1048727",
+              "bits_per_raw_sample": "8",
+              "nb_frames": "490",
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "VideoHandler"
+              }
+            },
+            {
+              "index": 1,
+              "codec_name": "aac",
+              "codec_long_name": "AAC (Advanced Audio Coding)",
+              "profile": "LC",
+              "codec_type": "audio",
+              "codec_time_base": "1/44100",
+              "codec_tag_string": "mp4a",
+              "codec_tag": "0x6134706d",
+              "sample_fmt": "fltp",
+              "sample_rate": "44100",
+              "channels": 2,
+              "channel_layout": "stereo",
+              "bits_per_sample": 0,
+              "r_frame_rate": "0/0",
+              "avg_frame_rate": "0/0",
+              "time_base": "1/44100",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 719844,
+              "duration": "16.322993",
+              "bit_rate": "2092",
+              "max_bit_rate": "2092",
+              "nb_frames": "704",
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "SoundHandler"
+              }
+            }
+          ],
+          "format": {
+            "filename": "static/previews/optimized/factory.mp4",
+            "nb_streams": 2,
+            "nb_programs": 0,
+            "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+            "format_long_name": "QuickTime / MOV",
+            "start_time": "0.000000",
+            "duration": "16.347000",
+            "size": "2164219",
+            "bit_rate": "1059139",
+            "probe_score": 100,
+            "tags": {
+              "major_brand": "isom",
+              "minor_version": "512",
+              "compatible_brands": "isomiso2avc1mp41",
+              "encoder": "Lavf58.29.100"
+            }
+          }
+        },
+        "top_level_atoms": [
+          {
+            "type": "ftyp",
+            "offset": 0,
+            "size": 32
+          },
+          {
+            "type": "moov",
+            "offset": 32,
+            "size": 18744
+          },
+          {
+            "type": "free",
+            "offset": 18776,
+            "size": 8
+          },
+          {
+            "type": "mdat",
+            "offset": 18784,
+            "size": 2145435
+          }
+        ]
+      },
+      "encoding_command": [
+        "ffmpeg",
+        "-hide_banner",
+        "-v",
+        "error",
+        "-y",
+        "-threads",
+        "2",
+        "-skip_frame",
+        "nokey",
+        "-i",
+        "static/videos/scene/factory.mp4",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a?",
+        "-vf",
+        "fps=30:round=near",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "slow",
+        "-crf",
+        "26",
+        "-maxrate",
+        "1000k",
+        "-bufsize",
+        "2000k",
+        "-threads",
+        "2",
+        "-pix_fmt",
+        "yuv420p",
+        "-g",
+        "60",
+        "-keyint_min",
+        "30",
+        "-c:a",
+        "copy",
+        "-map_metadata",
+        "-1",
+        "-movflags",
+        "+faststart",
+        "static/previews/optimized/factory.mp4"
+      ],
+      "sampling": {
+        "policy": "Decode independent keyframes only, retaining original PTS; nearest-timestamp fps filter at 30 fps.",
+        "source_keyframe_cadence": {
+          "keyframes": 1973,
+          "first_timestamp": 0.0,
+          "last_timestamp": 16.322367,
+          "max_gap_seconds": 0.008334000000001396,
+          "mean_gap_seconds": 0.008277062373225152
+        }
+      },
+      "verification": {
+        "full_output_audio_video_decode": "passed",
+        "source_sha256_unchanged": true,
+        "audio_packet_payload_hashes_identical": true,
+        "audio_packet_count": 704,
+        "audio_max_timestamp_delta_seconds": 0.0,
+        "video_duration_delta_seconds": 0.0030660000000004572,
+        "container_duration_delta_seconds": 0.0,
+        "relative_display_aspect_error": 0.0,
+        "native_encoded_dimensions_preserved": true,
+        "moov_before_mdat": true,
+        "visual_reference_timestamps_seconds": [
+          1.6333333333333333,
+          5.7,
+          10.6,
+          14.7
+        ],
+        "visual_inspection": {
+          "status": "passed with lossy-preview tradeoffs",
+          "method": "Four normal-decoded source versus output frame pairs at 10%, 35%, 65%, 90% of source video duration (rounded to output frame grid).",
+          "observations": "Same industrial fly-through content; mild ground/texture softness and blockiness."
+        }
+      }
+    },
+    "forest": {
+      "source": {
+        "path": "static/videos/scene/forest.mp4",
+        "sha256": "ad50ca05c10e964bfbaf6e97c97c66a9a84d676f6d99ea562761b114bb13b108",
+        "metadata": {
+          "streams": [
+            {
+              "index": 0,
+              "codec_name": "h264",
+              "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+              "profile": "Constrained Baseline",
+              "codec_type": "video",
+              "codec_time_base": "1/60000",
+              "codec_tag_string": "avc1",
+              "codec_tag": "0x31637661",
+              "width": 1280,
+              "height": 720,
+              "coded_width": 1280,
+              "coded_height": 720,
+              "has_b_frames": 0,
+              "sample_aspect_ratio": "3447:3448",
+              "display_aspect_ratio": "766:431",
+              "pix_fmt": "yuv420p",
+              "level": 30,
+              "chroma_location": "left",
+              "refs": 1,
+              "is_avc": "true",
+              "nal_length_size": "4",
+              "r_frame_rate": "30000/1",
+              "avg_frame_rate": "30000/1",
+              "time_base": "1/30000",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 413879,
+              "duration": "13.795967",
+              "bit_rate": "26927748",
+              "bits_per_raw_sample": "8",
+              "nb_frames": "413879",
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "VideoHandler"
+              }
+            },
+            {
+              "index": 1,
+              "codec_name": "aac",
+              "codec_long_name": "AAC (Advanced Audio Coding)",
+              "profile": "LC",
+              "codec_type": "audio",
+              "codec_time_base": "1/44100",
+              "codec_tag_string": "mp4a",
+              "codec_tag": "0x6134706d",
+              "sample_fmt": "fltp",
+              "sample_rate": "44100",
+              "channels": 2,
+              "channel_layout": "stereo",
+              "bits_per_sample": 0,
+              "r_frame_rate": "0/0",
+              "avg_frame_rate": "0/0",
+              "time_base": "1/44100",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 609286,
+              "duration": "13.816009",
+              "bit_rate": "32416",
+              "max_bit_rate": "32416",
+              "nb_frames": "596",
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "SoundHandler"
+              }
+            }
+          ],
+          "format": {
+            "filename": "static/videos/scene/forest.mp4",
+            "nb_streams": 2,
+            "nb_programs": 0,
+            "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+            "format_long_name": "QuickTime / MOV",
+            "start_time": "0.000000",
+            "duration": "13.840000",
+            "size": "48169366",
+            "bit_rate": "27843564",
+            "probe_score": 100,
+            "tags": {
+              "major_brand": "isom",
+              "minor_version": "512",
+              "compatible_brands": "isomiso2avc1mp41",
+              "title": "Collection - 虚幻编辑器",
+              "artist": "Microsoft Game DVR",
+              "encoder": "Lavf58.29.100"
+            }
+          }
+        },
+        "top_level_atoms": [
+          {
+            "type": "ftyp",
+            "offset": 0,
+            "size": 32
+          },
+          {
+            "type": "moov",
+            "offset": 32,
+            "size": 1676451
+          },
+          {
+            "type": "free",
+            "offset": 1676483,
+            "size": 8
+          },
+          {
+            "type": "mdat",
+            "offset": 1676491,
+            "size": 46492875
+          }
+        ]
+      },
+      "output": {
+        "path": "static/previews/optimized/forest.mp4",
+        "sha256": "3a56d3978e24ccd079d84e0e73788d1cc2bba030b237fe8bbf56548c4a72f6cb",
+        "metadata": {
+          "streams": [
+            {
+              "index": 0,
+              "codec_name": "h264",
+              "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+              "profile": "High",
+              "codec_type": "video",
+              "codec_time_base": "1/60",
+              "codec_tag_string": "avc1",
+              "codec_tag": "0x31637661",
+              "width": 1280,
+              "height": 720,
+              "coded_width": 1280,
+              "coded_height": 720,
+              "has_b_frames": 2,
+              "sample_aspect_ratio": "3447:3448",
+              "display_aspect_ratio": "766:431",
+              "pix_fmt": "yuv420p",
+              "level": 31,
+              "chroma_location": "left",
+              "refs": 1,
+              "is_avc": "true",
+              "nal_length_size": "4",
+              "r_frame_rate": "30/1",
+              "avg_frame_rate": "30/1",
+              "time_base": "1/15360",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 211968,
+              "duration": "13.800000",
+              "bit_rate": "1054180",
+              "bits_per_raw_sample": "8",
+              "nb_frames": "414",
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "VideoHandler"
+              }
+            },
+            {
+              "index": 1,
+              "codec_name": "aac",
+              "codec_long_name": "AAC (Advanced Audio Coding)",
+              "profile": "LC",
+              "codec_type": "audio",
+              "codec_time_base": "1/44100",
+              "codec_tag_string": "mp4a",
+              "codec_tag": "0x6134706d",
+              "sample_fmt": "fltp",
+              "sample_rate": "44100",
+              "channels": 2,
+              "channel_layout": "stereo",
+              "bits_per_sample": 0,
+              "r_frame_rate": "0/0",
+              "avg_frame_rate": "0/0",
+              "time_base": "1/44100",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 609286,
+              "duration": "13.816009",
+              "bit_rate": "32416",
+              "max_bit_rate": "32416",
+              "nb_frames": "596",
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "SoundHandler"
+              }
+            }
+          ],
+          "format": {
+            "filename": "static/previews/optimized/forest.mp4",
+            "nb_streams": 2,
+            "nb_programs": 0,
+            "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+            "format_long_name": "QuickTime / MOV",
+            "start_time": "0.000000",
+            "duration": "13.840000",
+            "size": "1890906",
+            "bit_rate": "1093009",
+            "probe_score": 100,
+            "tags": {
+              "major_brand": "isom",
+              "minor_version": "512",
+              "compatible_brands": "isomiso2avc1mp41",
+              "encoder": "Lavf58.29.100"
+            }
+          }
+        },
+        "top_level_atoms": [
+          {
+            "type": "ftyp",
+            "offset": 0,
+            "size": 32
+          },
+          {
+            "type": "moov",
+            "offset": 32,
+            "size": 16320
+          },
+          {
+            "type": "free",
+            "offset": 16352,
+            "size": 8
+          },
+          {
+            "type": "mdat",
+            "offset": 16360,
+            "size": 1874546
+          }
+        ]
+      },
+      "encoding_command": [
+        "ffmpeg",
+        "-hide_banner",
+        "-v",
+        "error",
+        "-y",
+        "-threads",
+        "2",
+        "-skip_frame",
+        "nokey",
+        "-i",
+        "static/videos/scene/forest.mp4",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a?",
+        "-vf",
+        "fps=30:round=near",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "slow",
+        "-crf",
+        "26",
+        "-maxrate",
+        "1000k",
+        "-bufsize",
+        "2000k",
+        "-threads",
+        "2",
+        "-pix_fmt",
+        "yuv420p",
+        "-g",
+        "60",
+        "-keyint_min",
+        "30",
+        "-c:a",
+        "copy",
+        "-map_metadata",
+        "-1",
+        "-movflags",
+        "+faststart",
+        "static/previews/optimized/forest.mp4"
+      ],
+      "sampling": {
+        "policy": "Decode independent keyframes only, retaining original PTS; nearest-timestamp fps filter at 30 fps.",
+        "source_keyframe_cadence": {
+          "keyframes": 1656,
+          "first_timestamp": 0.0,
+          "last_timestamp": 13.789267,
+          "max_gap_seconds": 0.008334000000001396,
+          "mean_gap_seconds": 0.0083318833836858
+        }
+      },
+      "verification": {
+        "full_output_audio_video_decode": "passed",
+        "source_sha256_unchanged": true,
+        "audio_packet_payload_hashes_identical": true,
+        "audio_packet_count": 596,
+        "audio_max_timestamp_delta_seconds": 0.0,
+        "video_duration_delta_seconds": 0.004033000000001508,
+        "container_duration_delta_seconds": 0.0,
+        "relative_display_aspect_error": 0.0,
+        "native_encoded_dimensions_preserved": true,
+        "moov_before_mdat": true,
+        "visual_reference_timestamps_seconds": [
+          1.3666666666666667,
+          4.833333333333333,
+          8.966666666666667,
+          12.4
+        ],
+        "visual_inspection": {
+          "status": "passed with lossy-preview tradeoffs",
+          "method": "Four normal-decoded source versus output frame pairs at 10%, 35%, 65%, 90% of source video duration (rounded to output frame grid).",
+          "observations": "Same rocky cavern fly-through content; minor texture softening."
+        }
+      }
+    },
+    "parkinglot": {
+      "source": {
+        "path": "static/videos/scene/parkinglot.mp4",
+        "sha256": "b1f411eb6aeeb75fc5bb8173d8305914945bef4ff75912edbaf2269975ba1834",
+        "metadata": {
+          "streams": [
+            {
+              "index": 0,
+              "codec_name": "h264",
+              "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+              "profile": "Constrained Baseline",
+              "codec_type": "video",
+              "codec_time_base": "1/60000",
+              "codec_tag_string": "avc1",
+              "codec_tag": "0x31637661",
+              "width": 1280,
+              "height": 720,
+              "coded_width": 1280,
+              "coded_height": 720,
+              "has_b_frames": 0,
+              "sample_aspect_ratio": "3447:3448",
+              "display_aspect_ratio": "766:431",
+              "pix_fmt": "yuv420p",
+              "level": 30,
+              "chroma_location": "left",
+              "refs": 1,
+              "is_avc": "true",
+              "nal_length_size": "4",
+              "r_frame_rate": "30000/1",
+              "avg_frame_rate": "30000/1",
+              "time_base": "1/30000",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 270304,
+              "duration": "9.010133",
+              "bit_rate": "19969204",
+              "bits_per_raw_sample": "8",
+              "nb_frames": "270304",
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "VideoHandler"
+              }
+            },
+            {
+              "index": 1,
+              "codec_name": "aac",
+              "codec_long_name": "AAC (Advanced Audio Coding)",
+              "profile": "LC",
+              "codec_type": "audio",
+              "codec_time_base": "1/44100",
+              "codec_tag_string": "mp4a",
+              "codec_tag": "0x6134706d",
+              "sample_fmt": "fltp",
+              "sample_rate": "44100",
+              "channels": 2,
+              "channel_layout": "stereo",
+              "bits_per_sample": 0,
+              "r_frame_rate": "0/0",
+              "avg_frame_rate": "0/0",
+              "time_base": "1/44100",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 396283,
+              "duration": "8.986009",
+              "bit_rate": "37794",
+              "max_bit_rate": "37794",
+              "nb_frames": "388",
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "SoundHandler"
+              }
+            }
+          ],
+          "format": {
+            "filename": "static/videos/scene/parkinglot.mp4",
+            "nb_streams": 2,
+            "nb_programs": 0,
+            "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+            "format_long_name": "QuickTime / MOV",
+            "start_time": "0.000000",
+            "duration": "9.011000",
+            "size": "23628611",
+            "bit_rate": "20977570",
+            "probe_score": 100,
+            "tags": {
+              "major_brand": "isom",
+              "minor_version": "512",
+              "compatible_brands": "isomiso2avc1mp41",
+              "title": "Collection - 虚幻编辑器",
+              "artist": "Microsoft Game DVR",
+              "encoder": "Lavf58.29.100"
+            }
+          }
+        },
+        "top_level_atoms": [
+          {
+            "type": "ftyp",
+            "offset": 0,
+            "size": 32
+          },
+          {
+            "type": "moov",
+            "offset": 32,
+            "size": 1095351
+          },
+          {
+            "type": "free",
+            "offset": 1095383,
+            "size": 8
+          },
+          {
+            "type": "mdat",
+            "offset": 1095391,
+            "size": 22533220
+          }
+        ]
+      },
+      "output": {
+        "path": "static/previews/optimized/parkinglot.mp4",
+        "sha256": "9e7752de5f57587e409babf9ba551e3a5c78b3010b1d773578003beb0933e094",
+        "metadata": {
+          "streams": [
+            {
+              "index": 0,
+              "codec_name": "h264",
+              "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+              "profile": "High",
+              "codec_type": "video",
+              "codec_time_base": "1/60",
+              "codec_tag_string": "avc1",
+              "codec_tag": "0x31637661",
+              "width": 1280,
+              "height": 720,
+              "coded_width": 1280,
+              "coded_height": 720,
+              "has_b_frames": 2,
+              "sample_aspect_ratio": "3447:3448",
+              "display_aspect_ratio": "766:431",
+              "pix_fmt": "yuv420p",
+              "level": 31,
+              "chroma_location": "left",
+              "refs": 1,
+              "is_avc": "true",
+              "nal_length_size": "4",
+              "r_frame_rate": "30/1",
+              "avg_frame_rate": "30/1",
+              "time_base": "1/15360",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 138240,
+              "duration": "9.000000",
+              "bit_rate": "1084565",
+              "bits_per_raw_sample": "8",
+              "nb_frames": "270",
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "VideoHandler"
+              }
+            },
+            {
+              "index": 1,
+              "codec_name": "aac",
+              "codec_long_name": "AAC (Advanced Audio Coding)",
+              "profile": "LC",
+              "codec_type": "audio",
+              "codec_time_base": "1/44100",
+              "codec_tag_string": "mp4a",
+              "codec_tag": "0x6134706d",
+              "sample_fmt": "fltp",
+              "sample_rate": "44100",
+              "channels": 2,
+              "channel_layout": "stereo",
+              "bits_per_sample": 0,
+              "r_frame_rate": "0/0",
+              "avg_frame_rate": "0/0",
+              "time_base": "1/44100",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 396283,
+              "duration": "8.986009",
+              "bit_rate": "37795",
+              "max_bit_rate": "37795",
+              "nb_frames": "388",
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "SoundHandler"
+              }
+            }
+          ],
+          "format": {
+            "filename": "static/previews/optimized/parkinglot.mp4",
+            "nb_streams": 2,
+            "nb_programs": 0,
+            "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+            "format_long_name": "QuickTime / MOV",
+            "start_time": "0.000000",
+            "duration": "9.010000",
+            "size": "1273679",
+            "bit_rate": "1130902",
+            "probe_score": 100,
+            "tags": {
+              "major_brand": "isom",
+              "minor_version": "512",
+              "compatible_brands": "isomiso2avc1mp41",
+              "encoder": "Lavf58.29.100"
+            }
+          }
+        },
+        "top_level_atoms": [
+          {
+            "type": "ftyp",
+            "offset": 0,
+            "size": 32
+          },
+          {
+            "type": "moov",
+            "offset": 32,
+            "size": 10932
+          },
+          {
+            "type": "free",
+            "offset": 10964,
+            "size": 8
+          },
+          {
+            "type": "mdat",
+            "offset": 10972,
+            "size": 1262707
+          }
+        ]
+      },
+      "encoding_command": [
+        "ffmpeg",
+        "-hide_banner",
+        "-v",
+        "error",
+        "-y",
+        "-threads",
+        "2",
+        "-skip_frame",
+        "nokey",
+        "-i",
+        "static/videos/scene/parkinglot.mp4",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a?",
+        "-vf",
+        "fps=30:round=near",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "slow",
+        "-crf",
+        "26",
+        "-maxrate",
+        "1000k",
+        "-bufsize",
+        "2000k",
+        "-threads",
+        "2",
+        "-pix_fmt",
+        "yuv420p",
+        "-g",
+        "60",
+        "-keyint_min",
+        "30",
+        "-c:a",
+        "copy",
+        "-map_metadata",
+        "-1",
+        "-movflags",
+        "+faststart",
+        "static/previews/optimized/parkinglot.mp4"
+      ],
+      "sampling": {
+        "policy": "Decode independent keyframes only, retaining original PTS; nearest-timestamp fps filter at 30 fps.",
+        "source_keyframe_cadence": {
+          "keyframes": 1084,
+          "first_timestamp": 0.0,
+          "last_timestamp": 9.0021,
+          "max_gap_seconds": 0.008334000000001396,
+          "mean_gap_seconds": 0.00831218836565097
+        }
+      },
+      "verification": {
+        "full_output_audio_video_decode": "passed",
+        "source_sha256_unchanged": true,
+        "audio_packet_payload_hashes_identical": true,
+        "audio_packet_count": 388,
+        "audio_max_timestamp_delta_seconds": 0.0,
+        "video_duration_delta_seconds": 0.010132999999999726,
+        "container_duration_delta_seconds": 0.0009999999999994458,
+        "relative_display_aspect_error": 0.0,
+        "native_encoded_dimensions_preserved": true,
+        "moov_before_mdat": true,
+        "visual_reference_timestamps_seconds": [
+          0.9,
+          3.1666666666666665,
+          5.866666666666666,
+          8.1
+        ],
+        "visual_inspection": {
+          "status": "passed with lossy-preview tradeoffs",
+          "method": "Four normal-decoded source versus output frame pairs at 10%, 35%, 65%, 90% of source video duration (rounded to output frame grid).",
+          "observations": "Same garage fly-through content; fine wall/floor texture softened."
+        }
+      }
+    }
+  }
+}

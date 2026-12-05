@@ -30,6 +30,7 @@ jobs:
             scripts
             tests
             static/css
+            static/images
             static/js
             static/previews
       - name: Test publication assembly and homepage

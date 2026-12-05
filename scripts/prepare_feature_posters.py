@@ -18,10 +18,10 @@ class Sources(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         data = dict(attrs)
-        if tag == 'video' and 'data-autoplay' in data:
+        if tag == 'video' and 'data-autoplay' in data and data.get('id') != 'teaser':
             self.current = {'id': data['id']}
         elif tag == 'source' and self.current is not None:
-            self.current['source'] = data['src']
+            self.current['source'] = data.get('data-original-src') or data.get('data-src') or data['src']
 
     def handle_endtag(self, tag):
         if tag == 'video' and self.current is not None:
