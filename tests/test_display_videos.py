@@ -17,7 +17,7 @@ class Media(HTMLParser):
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         source = attrs.get('data-src')
-        if tag in ('video', 'source') and source and 'data-buffered-loop' not in attrs:
+        if tag in ('video', 'source') and source and attrs.get('class') != 'uz-task-video':
             self.sources.append(str(Path(source)))
         if tag == 'a':
             self.links.append(attrs.get('href'))

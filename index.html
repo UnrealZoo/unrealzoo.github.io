@@ -31,7 +31,7 @@
 
   <link rel="stylesheet" href="./static/css/bulma.min.css">
   <link rel="stylesheet" href="./static/css/index.css?v=a6c66cfeee03">
-  <link rel="stylesheet" href="./static/css/homepage-updates.css?v=765fbee8ee77">
+  <link rel="stylesheet" href="./static/css/homepage-updates.css?v=4d492e6dba2b">
   <link rel="icon" type="image/png" sizes="32x32" href="./static/images/favicon-32.png">
 
   <script defer src="./static/js/index.js?v=e5d6e10209e3"></script>
@@ -215,10 +215,10 @@
 <section class="hero teaser">
   <div class="container is-max-desktop">
     <div class="hero-body">
-      <video id="teaser" data-autoplay controls muted loop playsinline preload="none" width="960" height="540" data-poster="static/previews/teaser.webp" aria-label="UnrealZoo overview video">
+      <div class="uz-hero-media uz-loop-media"><video id="teaser" data-autoplay muted loop playsinline preload="none" width="960" height="540" data-poster="static/previews/teaser.webp" aria-label="UnrealZoo overview video" data-buffered-loop>
         <source data-src="static/previews/display/teaser.mp4" data-original-src="./static/videos/teaser.mp4"
                 type="video/mp4">
-      </video><noscript><a class="uz-teaser-fallback" href="static/previews/display/teaser.mp4" aria-label="teaser"><img src="static/previews/teaser.webp" width="960" height="540" alt="teaser" loading="lazy"></a></noscript>
+      </video><button class="uz-task-toggle" type="button" hidden aria-label="Play UnrealZoo overview video" data-state="paused"></button><a class="uz-task-original" href="./static/videos/teaser.mp4" target="_blank" rel="noopener" aria-label="Open original UnrealZoo overview video" title="Open original video">↗</a><noscript><a class="uz-teaser-fallback" href="static/previews/display/teaser.mp4" aria-label="teaser"><img src="static/previews/teaser.webp" width="960" height="540" alt="teaser" loading="lazy"></a></noscript></div>
       <h2 class="subtitle has-text-centered">
           Towards a Harmonious Human-AI Society
       </h2>
@@ -254,11 +254,10 @@
   <div class="container is-max-desktop">
     <div class="uz-feature-grid">
         <article class="uz-feature-card" data-feature="mujoco">
-          <div class="uz-update-media">
-            <video class="uz-feature-video" controls muted loop playsinline preload="none" width="640" height="360" data-poster="static/previews/mujoco.webp" data-src="static/previews/mujoco.mp4" aria-label="MuJoCo robot physics preview">
+          <div class="uz-update-media uz-loop-media">
+            <video class="uz-feature-video" muted loop playsinline preload="none" width="640" height="360" data-poster="static/previews/mujoco.webp" data-src="static/previews/mujoco.mp4" aria-label="MuJoCo robot physics preview" data-autoplay data-buffered-loop>
               <a href="/doc/mujoco/">Watch the original demonstration in the guide</a>.
-            </video><noscript><a class="uz-noscript-media" href="static/previews/mujoco.mp4" aria-label="MuJoCo robot physics preview"><img src="static/previews/mujoco.webp" width="960" height="540" alt="MuJoCo robot physics preview" loading="lazy"></a></noscript>
-            <button class="uz-preview-play" type="button" aria-label="Play MuJoCo robot physics preview"></button>
+            </video><button class="uz-task-toggle" type="button" hidden aria-label="Play MuJoCo robot physics preview" data-state="paused"></button><a class="uz-task-original" href="static/previews/mujoco.mp4" target="_blank" rel="noopener" aria-label="Open original MuJoCo robot physics preview" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/mujoco.mp4" aria-label="MuJoCo robot physics preview"><img src="static/previews/mujoco.webp" width="960" height="540" alt="MuJoCo robot physics preview" loading="lazy"></a></noscript>
           </div>
           <div class="uz-feature-copy">
             <h4>MuJoCo robot physics</h4>
@@ -267,11 +266,10 @@
           </div>
         </article>
         <article class="uz-feature-card" data-feature="mcp">
-          <div class="uz-update-media">
-            <video data-original-src="static/previews/mcp.mp4" class="uz-feature-video" controls muted loop playsinline preload="none" width="960" height="540" data-poster="static/previews/mcp.webp" data-src="static/previews/display/feature-mcp.mp4" aria-label="Runtime MCP agents preview">
+          <div class="uz-update-media uz-loop-media">
+            <video data-original-src="static/previews/mcp.mp4" class="uz-feature-video" muted loop playsinline preload="none" width="960" height="540" data-poster="static/previews/mcp.webp" data-src="static/previews/display/feature-mcp.mp4" aria-label="Runtime MCP agents preview" data-autoplay data-buffered-loop>
               <a href="/doc/runtime-mcp/">Watch the original demonstration in the guide</a>.
-            </video><noscript><a class="uz-noscript-media" href="static/previews/display/feature-mcp.mp4" aria-label="Runtime MCP agents preview"><img src="static/previews/mcp.webp" width="960" height="540" alt="Runtime MCP agents preview" loading="lazy"></a></noscript>
-            <button class="uz-preview-play" type="button" aria-label="Play Runtime MCP agents preview"></button>
+            </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Runtime MCP agents preview" data-state="paused"></button><a class="uz-task-original" href="static/previews/mcp.mp4" target="_blank" rel="noopener" aria-label="Open original Runtime MCP agents preview" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/feature-mcp.mp4" aria-label="Runtime MCP agents preview"><img src="static/previews/mcp.webp" width="960" height="540" alt="Runtime MCP agents preview" loading="lazy"></a></noscript>
           </div>
           <div class="uz-feature-copy">
             <h4>Runtime MCP agents</h4>
@@ -280,11 +278,10 @@
           </div>
         </article>
         <article class="uz-feature-card" data-feature="lidar">
-          <div class="uz-update-media">
-            <video data-original-src="static/previews/lidar.mp4" class="uz-feature-video" controls muted loop playsinline preload="none" width="960" height="366" data-poster="static/previews/lidar.webp" data-src="static/previews/display/feature-lidar.mp4" aria-label="Multimodal perception preview">
+          <div class="uz-update-media uz-loop-media">
+            <video data-original-src="static/previews/lidar.mp4" class="uz-feature-video" muted loop playsinline preload="none" width="960" height="366" data-poster="static/previews/lidar.webp" data-src="static/previews/display/feature-lidar.mp4" aria-label="Multimodal perception preview" data-autoplay data-buffered-loop>
               <a href="/doc/perception-and-customization/">Watch the original demonstration in the guide</a>.
-            </video><noscript><a class="uz-noscript-media" href="static/previews/display/feature-lidar.mp4" aria-label="Multimodal perception preview"><img src="static/previews/lidar.webp" width="960" height="540" alt="Multimodal perception preview" loading="lazy"></a></noscript>
-            <button class="uz-preview-play" type="button" aria-label="Play Multimodal perception preview"></button>
+            </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Multimodal perception preview" data-state="paused"></button><a class="uz-task-original" href="static/previews/lidar.mp4" target="_blank" rel="noopener" aria-label="Open original Multimodal perception preview" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/feature-lidar.mp4" aria-label="Multimodal perception preview"><img src="static/previews/lidar.webp" width="960" height="540" alt="Multimodal perception preview" loading="lazy"></a></noscript>
           </div>
           <div class="uz-feature-copy">
             <h4>Multimodal perception</h4>
@@ -293,11 +290,10 @@
           </div>
         </article>
         <article class="uz-feature-card" data-feature="drone">
-          <div class="uz-update-media">
-            <video data-original-src="static/previews/drone.mp4" class="uz-feature-video" controls muted loop playsinline preload="none" width="640" height="360" data-poster="static/previews/drone.webp" data-src="static/previews/display/feature-drone.mp4" aria-label="Runtime agent customization preview">
+          <div class="uz-update-media uz-loop-media">
+            <video data-original-src="static/previews/drone.mp4" class="uz-feature-video" muted loop playsinline preload="none" width="640" height="360" data-poster="static/previews/drone.webp" data-src="static/previews/display/feature-drone.mp4" aria-label="Runtime agent customization preview" data-autoplay data-buffered-loop>
               <a href="/doc/perception-and-customization/">Watch the original demonstration in the guide</a>.
-            </video><noscript><a class="uz-noscript-media" href="static/previews/display/feature-drone.mp4" aria-label="Runtime agent customization preview"><img src="static/previews/drone.webp" width="960" height="540" alt="Runtime agent customization preview" loading="lazy"></a></noscript>
-            <button class="uz-preview-play" type="button" aria-label="Play Runtime agent customization preview"></button>
+            </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Runtime agent customization preview" data-state="paused"></button><a class="uz-task-original" href="static/previews/drone.mp4" target="_blank" rel="noopener" aria-label="Open original Runtime agent customization preview" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/feature-drone.mp4" aria-label="Runtime agent customization preview"><img src="static/previews/drone.webp" width="960" height="540" alt="Runtime agent customization preview" loading="lazy"></a></noscript>
           </div>
           <div class="uz-feature-copy">
             <h4>Runtime agent customization</h4>
@@ -306,11 +302,10 @@
           </div>
         </article>
         <article class="uz-feature-card" data-feature="3dgs">
-          <div class="uz-update-media">
-            <video data-original-src="static/previews/3dgs.mp4" class="uz-feature-video" controls muted loop playsinline preload="none" width="480" height="270" data-poster="static/previews/3dgs.webp" data-src="static/previews/display/feature-3dgs.mp4" aria-label="Bring your own worlds preview">
+          <div class="uz-update-media uz-loop-media">
+            <video data-original-src="static/previews/3dgs.mp4" class="uz-feature-video" muted loop playsinline preload="none" width="480" height="270" data-poster="static/previews/3dgs.webp" data-src="static/previews/display/feature-3dgs.mp4" aria-label="Bring your own worlds preview" data-autoplay data-buffered-loop>
               <a href="/doc/import-custom-assets/">Watch the original demonstration in the guide</a>.
-            </video><noscript><a class="uz-noscript-media" href="static/previews/display/feature-3dgs.mp4" aria-label="Bring your own worlds preview"><img src="static/previews/3dgs.webp" width="960" height="540" alt="Bring your own worlds preview" loading="lazy"></a></noscript>
-            <button class="uz-preview-play" type="button" aria-label="Play Bring your own worlds preview"></button>
+            </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Bring your own worlds preview" data-state="paused"></button><a class="uz-task-original" href="static/previews/3dgs.mp4" target="_blank" rel="noopener" aria-label="Open original Bring your own worlds preview" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/feature-3dgs.mp4" aria-label="Bring your own worlds preview"><img src="static/previews/3dgs.webp" width="960" height="540" alt="Bring your own worlds preview" loading="lazy"></a></noscript>
           </div>
           <div class="uz-feature-copy">
             <h4>Bring your own worlds</h4>
@@ -319,11 +314,10 @@
           </div>
         </article>
         <article class="uz-feature-card" data-feature="camera">
-          <div class="uz-update-media">
-            <video data-original-src="static/previews/camera.mp4" class="uz-feature-video" controls muted loop playsinline preload="none" width="512" height="288" data-poster="static/previews/camera.webp" data-src="static/previews/display/feature-camera.mp4" aria-label="Camera control and capture preview">
+          <div class="uz-update-media uz-loop-media">
+            <video data-original-src="static/previews/camera.mp4" class="uz-feature-video" muted loop playsinline preload="none" width="512" height="288" data-poster="static/previews/camera.webp" data-src="static/previews/display/feature-camera.mp4" aria-label="Camera control and capture preview" data-autoplay data-buffered-loop>
               <a href="/doc/perception-and-customization/">Watch the original demonstration in the guide</a>.
-            </video><noscript><a class="uz-noscript-media" href="static/previews/display/feature-camera.mp4" aria-label="Camera control and capture preview"><img src="static/previews/camera.webp" width="960" height="540" alt="Camera control and capture preview" loading="lazy"></a></noscript>
-            <button class="uz-preview-play" type="button" aria-label="Play Camera control and capture preview"></button>
+            </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Camera control and capture preview" data-state="paused"></button><a class="uz-task-original" href="static/previews/camera.mp4" target="_blank" rel="noopener" aria-label="Open original Camera control and capture preview" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/feature-camera.mp4" aria-label="Camera control and capture preview"><img src="static/previews/camera.webp" width="960" height="540" alt="Camera control and capture preview" loading="lazy"></a></noscript>
           </div>
           <div class="uz-feature-copy">
             <h4>Camera control and capture</h4>
@@ -332,61 +326,61 @@
           </div>
         </article>
         <article class="uz-feature-card" data-feature="scenes">
-          <div class="uz-update-media">
+          <div class="uz-update-media uz-loop-media">
             <div id="scenes" class="uz-feature-carousel" aria-label="Scenes demonstrations" tabindex="0">
-        <div class="item item-island">
-          <video data-poster="static/previews/features/island.webp" id="island" data-autoplay controls muted loop playsinline preload="none" height="100%">
+        <div class="item item-island uz-loop-media">
+          <video data-poster="static/previews/features/island.webp" id="island" data-autoplay muted loop playsinline preload="none" height="100%" data-buffered-loop aria-label="Island demonstration">
             <source data-original-src="static/videos/scene/island.mp4" data-src="static/previews/display/island.mp4"
                     type="video/mp4">
-          </video><noscript><a class="uz-noscript-media" href="static/previews/display/island.mp4" aria-label="island"><img src="static/previews/features/island.webp" width="960" height="540" alt="island" loading="lazy"></a></noscript>
+          </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Island demonstration" data-state="paused"></button><a class="uz-task-original" href="static/videos/scene/island.mp4" target="_blank" rel="noopener" aria-label="Open original Island demonstration" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/island.mp4" aria-label="island"><img src="static/previews/features/island.webp" width="960" height="540" alt="island" loading="lazy"></a></noscript>
         </div>
-        <div class="item item-factory">
-          <video data-poster="static/previews/features/factory.webp" id="factory" data-autoplay controls muted loop playsinline preload="none" height="100%">
+        <div class="item item-factory uz-loop-media">
+          <video data-poster="static/previews/features/factory.webp" id="factory" data-autoplay muted loop playsinline preload="none" height="100%" data-buffered-loop aria-label="Factory demonstration">
             <source data-src="static/previews/display/factory.mp4" data-original-src="./static/videos/scene/factory.mp4"
                     type="video/mp4">
-          </video><noscript><a class="uz-noscript-media" href="static/previews/display/factory.mp4" aria-label="factory"><img src="static/previews/features/factory.webp" width="960" height="540" alt="factory" loading="lazy"></a></noscript>
+          </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Factory demonstration" data-state="paused"></button><a class="uz-task-original" href="./static/videos/scene/factory.mp4" target="_blank" rel="noopener" aria-label="Open original Factory demonstration" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/factory.mp4" aria-label="factory"><img src="static/previews/features/factory.webp" width="960" height="540" alt="factory" loading="lazy"></a></noscript>
         </div>
-        <div class="item item-forest">
-          <video data-poster="static/previews/features/forest.webp" id="forest" data-autoplay controls muted loop playsinline preload="none" height="100%">
+        <div class="item item-forest uz-loop-media">
+          <video data-poster="static/previews/features/forest.webp" id="forest" data-autoplay muted loop playsinline preload="none" height="100%" data-buffered-loop aria-label="Forest demonstration">
             <source data-src="static/previews/display/forest.mp4" data-original-src="./static/videos/scene/forest.mp4"
                     type="video/mp4">
-          </video><noscript><a class="uz-noscript-media" href="static/previews/display/forest.mp4" aria-label="forest"><img src="static/previews/features/forest.webp" width="960" height="540" alt="forest" loading="lazy"></a></noscript>
+          </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Forest demonstration" data-state="paused"></button><a class="uz-task-original" href="./static/videos/scene/forest.mp4" target="_blank" rel="noopener" aria-label="Open original Forest demonstration" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/forest.mp4" aria-label="forest"><img src="static/previews/features/forest.webp" width="960" height="540" alt="forest" loading="lazy"></a></noscript>
         </div>
-        <div class="item item-cave">
-          <video data-poster="static/previews/features/cave.webp" id="cave" data-autoplay controls muted loop playsinline preload="none" height="100%">
+        <div class="item item-cave uz-loop-media">
+          <video data-poster="static/previews/features/cave.webp" id="cave" data-autoplay muted loop playsinline preload="none" height="100%" data-buffered-loop aria-label="Cave demonstration">
             <source data-src="static/previews/display/cave.mp4" data-original-src="./static/videos/scene/cave.mp4"
                     type="video/mp4">
-          </video><noscript><a class="uz-noscript-media" href="static/previews/display/cave.mp4" aria-label="cave"><img src="static/previews/features/cave.webp" width="960" height="540" alt="cave" loading="lazy"></a></noscript>
+          </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Cave demonstration" data-state="paused"></button><a class="uz-task-original" href="./static/videos/scene/cave.mp4" target="_blank" rel="noopener" aria-label="Open original Cave demonstration" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/cave.mp4" aria-label="cave"><img src="static/previews/features/cave.webp" width="960" height="540" alt="cave" loading="lazy"></a></noscript>
         </div>
-        <div class="item item-town">
-          <video data-poster="static/previews/features/town.webp" id="town" data-autoplay controls muted loop playsinline preload="none" height="100%">
+        <div class="item item-town uz-loop-media">
+          <video data-poster="static/previews/features/town.webp" id="town" data-autoplay muted loop playsinline preload="none" height="100%" data-buffered-loop aria-label="Town demonstration">
             <source data-src="static/previews/display/town.mp4" data-original-src="./static/videos/scene/town.mp4"
                     type="video/mp4">
-          </video><noscript><a class="uz-noscript-media" href="static/previews/display/town.mp4" aria-label="town"><img src="static/previews/features/town.webp" width="960" height="540" alt="town" loading="lazy"></a></noscript>
+          </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Town demonstration" data-state="paused"></button><a class="uz-task-original" href="./static/videos/scene/town.mp4" target="_blank" rel="noopener" aria-label="Open original Town demonstration" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/town.mp4" aria-label="town"><img src="static/previews/features/town.webp" width="960" height="540" alt="town" loading="lazy"></a></noscript>
         </div>
-        <div class="item item-museum">
-          <video data-poster="static/previews/features/museum.webp" id="museum" data-autoplay controls muted loop playsinline preload="none" height="100%">
+        <div class="item item-museum uz-loop-media">
+          <video data-poster="static/previews/features/museum.webp" id="museum" data-autoplay muted loop playsinline preload="none" height="100%" data-buffered-loop aria-label="Museum demonstration">
             <source data-original-src="static/videos/scene/museum.mp4" data-src="static/previews/display/museum.mp4"
                     type="video/mp4">
-          </video><noscript><a class="uz-noscript-media" href="static/previews/display/museum.mp4" aria-label="museum"><img src="static/previews/features/museum.webp" width="960" height="540" alt="museum" loading="lazy"></a></noscript>
+          </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Museum demonstration" data-state="paused"></button><a class="uz-task-original" href="static/videos/scene/museum.mp4" target="_blank" rel="noopener" aria-label="Open original Museum demonstration" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/museum.mp4" aria-label="museum"><img src="static/previews/features/museum.webp" width="960" height="540" alt="museum" loading="lazy"></a></noscript>
         </div>
-        <div class="item item-parkinglot">
-          <video data-poster="static/previews/features/parkinglot.webp" id="parkinglot" data-autoplay controls muted loop playsinline preload="none" height="100%">
+        <div class="item item-parkinglot uz-loop-media">
+          <video data-poster="static/previews/features/parkinglot.webp" id="parkinglot" data-autoplay muted loop playsinline preload="none" height="100%" data-buffered-loop aria-label="Parkinglot demonstration">
             <source data-src="static/previews/display/parkinglot.mp4" data-original-src="./static/videos/scene/parkinglot.mp4"
                     type="video/mp4">
-          </video><noscript><a class="uz-noscript-media" href="static/previews/display/parkinglot.mp4" aria-label="parkinglot"><img src="static/previews/features/parkinglot.webp" width="960" height="540" alt="parkinglot" loading="lazy"></a></noscript>
+          </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Parkinglot demonstration" data-state="paused"></button><a class="uz-task-original" href="./static/videos/scene/parkinglot.mp4" target="_blank" rel="noopener" aria-label="Open original Parkinglot demonstration" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/parkinglot.mp4" aria-label="parkinglot"><img src="static/previews/features/parkinglot.webp" width="960" height="540" alt="parkinglot" loading="lazy"></a></noscript>
         </div>
-        <div class="item item-classroom">
-          <video data-poster="static/previews/features/classroom.webp" id="classroom" data-autoplay controls muted loop playsinline preload="none" height="100%">
+        <div class="item item-classroom uz-loop-media">
+          <video data-poster="static/previews/features/classroom.webp" id="classroom" data-autoplay muted loop playsinline preload="none" height="100%" data-buffered-loop aria-label="Classroom demonstration">
             <source data-original-src="static/videos/scene/classroom.mp4" data-src="static/previews/display/classroom.mp4"
                     type="video/mp4">
-          </video><noscript><a class="uz-noscript-media" href="static/previews/display/classroom.mp4" aria-label="classroom"><img src="static/previews/features/classroom.webp" width="960" height="540" alt="classroom" loading="lazy"></a></noscript>
+          </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Classroom demonstration" data-state="paused"></button><a class="uz-task-original" href="static/videos/scene/classroom.mp4" target="_blank" rel="noopener" aria-label="Open original Classroom demonstration" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/classroom.mp4" aria-label="classroom"><img src="static/previews/features/classroom.webp" width="960" height="540" alt="classroom" loading="lazy"></a></noscript>
         </div>
-        <div class="item item-city">
-          <video data-poster="static/previews/features/city.webp" id="city" data-autoplay controls muted loop playsinline preload="none" height="100%">
+        <div class="item item-city uz-loop-media">
+          <video data-poster="static/previews/features/city.webp" id="city" data-autoplay muted loop playsinline preload="none" height="100%" data-buffered-loop aria-label="City demonstration">
             <source data-original-src="static/videos/scene/city.mp4" data-src="static/previews/display/city.mp4"
                     type="video/mp4">
-          </video><noscript><a class="uz-noscript-media" href="static/previews/display/city.mp4" aria-label="city"><img src="static/previews/features/city.webp" width="960" height="540" alt="city" loading="lazy"></a></noscript>
+          </video><button class="uz-task-toggle" type="button" hidden aria-label="Play City demonstration" data-state="paused"></button><a class="uz-task-original" href="static/videos/scene/city.mp4" target="_blank" rel="noopener" aria-label="Open original City demonstration" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/city.mp4" aria-label="city"><img src="static/previews/features/city.webp" width="960" height="540" alt="city" loading="lazy"></a></noscript>
         </div>
             </div>
             <button class="uz-carousel-arrow uz-carousel-prev" type="button" data-carousel="scenes" data-step="-1" aria-label="Previous scenes demonstration">&#8249;</button>
@@ -399,49 +393,49 @@
           </div>
         </article>
         <article class="uz-feature-card" data-feature="body">
-          <div class="uz-update-media">
+          <div class="uz-update-media uz-loop-media">
             <div id="body" class="uz-feature-carousel" aria-label="Bodies demonstrations" tabindex="0">
-        <div class="item item-human">
-          <video data-poster="static/previews/features/human.webp" id="human" data-autoplay controls muted loop playsinline preload="none" height="100%">
+        <div class="item item-human uz-loop-media">
+          <video data-poster="static/previews/features/human.webp" id="human" data-autoplay muted loop playsinline preload="none" height="100%" data-buffered-loop aria-label="Human demonstration">
             <source data-original-src="static/videos/body/human.mp4" data-src="static/previews/display/human.mp4"
                     type="video/mp4">
-          </video><noscript><a class="uz-noscript-media" href="static/previews/display/human.mp4" aria-label="human"><img src="static/previews/features/human.webp" width="960" height="540" alt="human" loading="lazy"></a></noscript>
+          </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Human demonstration" data-state="paused"></button><a class="uz-task-original" href="static/videos/body/human.mp4" target="_blank" rel="noopener" aria-label="Open original Human demonstration" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/human.mp4" aria-label="human"><img src="static/previews/features/human.webp" width="960" height="540" alt="human" loading="lazy"></a></noscript>
         </div>
-        <div class="item item-machine">
-          <video data-poster="static/previews/features/machine.webp" id="machine" data-autoplay controls muted loop playsinline preload="none" height="100%">
+        <div class="item item-machine uz-loop-media">
+          <video data-poster="static/previews/features/machine.webp" id="machine" data-autoplay muted loop playsinline preload="none" height="100%" data-buffered-loop aria-label="Machine demonstration">
             <source data-original-src="static/videos/body/machine.mp4" data-src="static/previews/display/machine.mp4"
                     type="video/mp4">
-          </video><noscript><a class="uz-noscript-media" href="static/previews/display/machine.mp4" aria-label="machine"><img src="static/previews/features/machine.webp" width="960" height="540" alt="machine" loading="lazy"></a></noscript>
+          </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Machine demonstration" data-state="paused"></button><a class="uz-task-original" href="static/videos/body/machine.mp4" target="_blank" rel="noopener" aria-label="Open original Machine demonstration" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/machine.mp4" aria-label="machine"><img src="static/previews/features/machine.webp" width="960" height="540" alt="machine" loading="lazy"></a></noscript>
         </div>
-        <div class="item item-animal">
-          <video data-poster="static/previews/features/animal.webp" id="animal" data-autoplay controls muted loop playsinline preload="none" height="100%">
+        <div class="item item-animal uz-loop-media">
+          <video data-poster="static/previews/features/animal.webp" id="animal" data-autoplay muted loop playsinline preload="none" height="100%" data-buffered-loop aria-label="Animal demonstration">
             <source data-original-src="static/videos/body/animal.mp4" data-src="static/previews/display/animal.mp4"
                     type="video/mp4">
-          </video><noscript><a class="uz-noscript-media" href="static/previews/display/animal.mp4" aria-label="animal"><img src="static/previews/features/animal.webp" width="960" height="540" alt="animal" loading="lazy"></a></noscript>
+          </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Animal demonstration" data-state="paused"></button><a class="uz-task-original" href="static/videos/body/animal.mp4" target="_blank" rel="noopener" aria-label="Open original Animal demonstration" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/animal.mp4" aria-label="animal"><img src="static/previews/features/animal.webp" width="960" height="540" alt="animal" loading="lazy"></a></noscript>
         </div>
-        <div class="item item-drone">
-          <video data-poster="static/previews/features/drone.webp" id="drone" data-autoplay controls muted loop playsinline preload="none" height="100%">
+        <div class="item item-drone uz-loop-media">
+          <video data-poster="static/previews/features/drone.webp" id="drone" data-autoplay muted loop playsinline preload="none" height="100%" data-buffered-loop aria-label="Drone demonstration">
             <source data-original-src="static/videos/body/drone.mp4" data-src="static/previews/display/drone.mp4"
                     type="video/mp4">
-          </video><noscript><a class="uz-noscript-media" href="static/previews/display/drone.mp4" aria-label="drone"><img src="static/previews/features/drone.webp" width="960" height="540" alt="drone" loading="lazy"></a></noscript>
+          </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Drone demonstration" data-state="paused"></button><a class="uz-task-original" href="static/videos/body/drone.mp4" target="_blank" rel="noopener" aria-label="Open original Drone demonstration" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/drone.mp4" aria-label="drone"><img src="static/previews/features/drone.webp" width="960" height="540" alt="drone" loading="lazy"></a></noscript>
         </div>
-        <div class="item item-motorbike">
-          <video data-poster="static/previews/features/motorbike.webp" id="motorbike" data-autoplay controls muted loop playsinline preload="none" height="100%">
+        <div class="item item-motorbike uz-loop-media">
+          <video data-poster="static/previews/features/motorbike.webp" id="motorbike" data-autoplay muted loop playsinline preload="none" height="100%" data-buffered-loop aria-label="Motorbike demonstration">
             <source data-original-src="static/videos/body/motorbike.mp4" data-src="static/previews/display/motorbike.mp4"
                     type="video/mp4">
-          </video><noscript><a class="uz-noscript-media" href="static/previews/display/motorbike.mp4" aria-label="motorbike"><img src="static/previews/features/motorbike.webp" width="960" height="540" alt="motorbike" loading="lazy"></a></noscript>
+          </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Motorbike demonstration" data-state="paused"></button><a class="uz-task-original" href="static/videos/body/motorbike.mp4" target="_blank" rel="noopener" aria-label="Open original Motorbike demonstration" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/motorbike.mp4" aria-label="motorbike"><img src="static/previews/features/motorbike.webp" width="960" height="540" alt="motorbike" loading="lazy"></a></noscript>
         </div>
-        <div class="item item-robot">
-          <video data-poster="static/previews/features/robot.webp" id="robot" data-autoplay controls muted loop playsinline preload="none" height="100%">
+        <div class="item item-robot uz-loop-media">
+          <video data-poster="static/previews/features/robot.webp" id="robot" data-autoplay muted loop playsinline preload="none" height="100%" data-buffered-loop aria-label="Robot demonstration">
             <source data-original-src="static/videos/body/mobilerobot.mp4" data-src="static/previews/display/robot.mp4"
                     type="video/mp4">
-          </video><noscript><a class="uz-noscript-media" href="static/previews/display/robot.mp4" aria-label="robot"><img src="static/previews/features/robot.webp" width="960" height="540" alt="robot" loading="lazy"></a></noscript>
+          </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Robot demonstration" data-state="paused"></button><a class="uz-task-original" href="static/videos/body/mobilerobot.mp4" target="_blank" rel="noopener" aria-label="Open original Robot demonstration" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/robot.mp4" aria-label="robot"><img src="static/previews/features/robot.webp" width="960" height="540" alt="robot" loading="lazy"></a></noscript>
         </div>
-        <div class="item item-car">
-          <video data-poster="static/previews/features/car.webp" id="car" data-autoplay controls muted loop playsinline preload="none" height="100%">
+        <div class="item item-car uz-loop-media">
+          <video data-poster="static/previews/features/car.webp" id="car" data-autoplay muted loop playsinline preload="none" height="100%" data-buffered-loop aria-label="Car demonstration">
             <source data-original-src="static/videos/body/car.mp4" data-src="static/previews/display/car.mp4"
                     type="video/mp4">
-          </video><noscript><a class="uz-noscript-media" href="static/previews/display/car.mp4" aria-label="car"><img src="static/previews/features/car.webp" width="960" height="540" alt="car" loading="lazy"></a></noscript>
+          </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Car demonstration" data-state="paused"></button><a class="uz-task-original" href="static/videos/body/car.mp4" target="_blank" rel="noopener" aria-label="Open original Car demonstration" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/car.mp4" aria-label="car"><img src="static/previews/features/car.webp" width="960" height="540" alt="car" loading="lazy"></a></noscript>
         </div>
             </div>
             <button class="uz-carousel-arrow uz-carousel-prev" type="button" data-carousel="body" data-step="-1" aria-label="Previous bodies demonstration">&#8249;</button>
@@ -454,67 +448,67 @@
           </div>
         </article>
         <article class="uz-feature-card" data-feature="interactions">
-          <div class="uz-update-media">
+          <div class="uz-update-media uz-loop-media">
             <div id="interactions" class="uz-feature-carousel" aria-label="Interactions demonstrations" tabindex="0">
-        <div class="item item-climb_ladder">
-          <video data-poster="static/previews/features/climb_ladder.webp" id="climb_ladder" data-autoplay controls muted loop playsinline preload="none" height="100%">
+        <div class="item item-climb_ladder uz-loop-media">
+          <video data-poster="static/previews/features/climb_ladder.webp" id="climb_ladder" data-autoplay muted loop playsinline preload="none" height="100%" data-buffered-loop aria-label="Climb ladder demonstration">
             <source data-original-src="static/videos/interaction/climb_ladder.mp4" data-src="static/previews/display/climb_ladder.mp4"
                     type="video/mp4">
-          </video><noscript><a class="uz-noscript-media" href="static/previews/display/climb_ladder.mp4" aria-label="climb_ladder"><img src="static/previews/features/climb_ladder.webp" width="960" height="540" alt="climb_ladder" loading="lazy"></a></noscript>
+          </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Climb ladder demonstration" data-state="paused"></button><a class="uz-task-original" href="static/videos/interaction/climb_ladder.mp4" target="_blank" rel="noopener" aria-label="Open original Climb ladder demonstration" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/climb_ladder.mp4" aria-label="climb_ladder"><img src="static/previews/features/climb_ladder.webp" width="960" height="540" alt="climb_ladder" loading="lazy"></a></noscript>
         </div>
-        <div class="item item-kick">
-          <video data-poster="static/previews/features/kick.webp" id="kick" data-autoplay controls muted loop playsinline preload="none" height="100%">
+        <div class="item item-kick uz-loop-media">
+          <video data-poster="static/previews/features/kick.webp" id="kick" data-autoplay muted loop playsinline preload="none" height="100%" data-buffered-loop aria-label="Kick demonstration">
             <source data-original-src="static/videos/interaction/kick.mp4" data-src="static/previews/display/kick.mp4"
                     type="video/mp4">
-          </video><noscript><a class="uz-noscript-media" href="static/previews/display/kick.mp4" aria-label="kick"><img src="static/previews/features/kick.webp" width="960" height="540" alt="kick" loading="lazy"></a></noscript>
+          </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Kick demonstration" data-state="paused"></button><a class="uz-task-original" href="static/videos/interaction/kick.mp4" target="_blank" rel="noopener" aria-label="Open original Kick demonstration" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/kick.mp4" aria-label="kick"><img src="static/previews/features/kick.webp" width="960" height="540" alt="kick" loading="lazy"></a></noscript>
         </div>
-        <div class="item item-climb_woman">
-          <video data-poster="static/previews/features/climb_woman.webp" id="climb_woman" data-autoplay controls muted loop playsinline preload="none" height="100%">
+        <div class="item item-climb_woman uz-loop-media">
+          <video data-poster="static/previews/features/climb_woman.webp" id="climb_woman" data-autoplay muted loop playsinline preload="none" height="100%" data-buffered-loop aria-label="Climb woman demonstration">
             <source data-original-src="static/videos/interaction/climb_woman.mp4" data-src="static/previews/display/climb_woman.mp4"
                     type="video/mp4">
-          </video><noscript><a class="uz-noscript-media" href="static/previews/display/climb_woman.mp4" aria-label="climb_woman"><img src="static/previews/features/climb_woman.webp" width="960" height="540" alt="climb_woman" loading="lazy"></a></noscript>
+          </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Climb woman demonstration" data-state="paused"></button><a class="uz-task-original" href="static/videos/interaction/climb_woman.mp4" target="_blank" rel="noopener" aria-label="Open original Climb woman demonstration" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/climb_woman.mp4" aria-label="climb_woman"><img src="static/previews/features/climb_woman.webp" width="960" height="540" alt="climb_woman" loading="lazy"></a></noscript>
         </div>
-        <div class="item item-climb">
-          <video data-poster="static/previews/features/climb.webp" id="climb" data-autoplay controls muted loop playsinline preload="none" height="100%">
+        <div class="item item-climb uz-loop-media">
+          <video data-poster="static/previews/features/climb.webp" id="climb" data-autoplay muted loop playsinline preload="none" height="100%" data-buffered-loop aria-label="Climb demonstration">
             <source data-original-src="static/videos/interaction/climb.mp4" data-src="static/previews/display/climb.mp4"
                     type="video/mp4">
-          </video><noscript><a class="uz-noscript-media" href="static/previews/display/climb.mp4" aria-label="climb"><img src="static/previews/features/climb.webp" width="960" height="540" alt="climb" loading="lazy"></a></noscript>
+          </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Climb demonstration" data-state="paused"></button><a class="uz-task-original" href="static/videos/interaction/climb.mp4" target="_blank" rel="noopener" aria-label="Open original Climb demonstration" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/climb.mp4" aria-label="climb"><img src="static/previews/features/climb.webp" width="960" height="540" alt="climb" loading="lazy"></a></noscript>
         </div>
-        <div class="item item-squat">
-          <video data-poster="static/previews/features/squat.webp" id="squat" data-autoplay controls muted loop playsinline preload="none" height="100%">
+        <div class="item item-squat uz-loop-media">
+          <video data-poster="static/previews/features/squat.webp" id="squat" data-autoplay muted loop playsinline preload="none" height="100%" data-buffered-loop aria-label="Squat demonstration">
             <source data-original-src="static/videos/interaction/squat.mp4" data-src="static/previews/display/squat.mp4"
                     type="video/mp4">
-          </video><noscript><a class="uz-noscript-media" href="static/previews/display/squat.mp4" aria-label="squat"><img src="static/previews/features/squat.webp" width="960" height="540" alt="squat" loading="lazy"></a></noscript>
+          </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Squat demonstration" data-state="paused"></button><a class="uz-task-original" href="static/videos/interaction/squat.mp4" target="_blank" rel="noopener" aria-label="Open original Squat demonstration" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/squat.mp4" aria-label="squat"><img src="static/previews/features/squat.webp" width="960" height="540" alt="squat" loading="lazy"></a></noscript>
         </div>
-        <div class="item item-jump">
-          <video data-poster="static/previews/features/jump.webp" id="jump" data-autoplay controls muted loop playsinline preload="none" height="100%">
+        <div class="item item-jump uz-loop-media">
+          <video data-poster="static/previews/features/jump.webp" id="jump" data-autoplay muted loop playsinline preload="none" height="100%" data-buffered-loop aria-label="Jump demonstration">
             <source data-original-src="static/videos/interaction/jump.mp4" data-src="static/previews/display/jump.mp4"
                     type="video/mp4">
-          </video><noscript><a class="uz-noscript-media" href="static/previews/display/jump.mp4" aria-label="jump"><img src="static/previews/features/jump.webp" width="960" height="540" alt="jump" loading="lazy"></a></noscript>
+          </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Jump demonstration" data-state="paused"></button><a class="uz-task-original" href="static/videos/interaction/jump.mp4" target="_blank" rel="noopener" aria-label="Open original Jump demonstration" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/jump.mp4" aria-label="jump"><img src="static/previews/features/jump.webp" width="960" height="540" alt="jump" loading="lazy"></a></noscript>
         </div>
-        <div class="item item-opendoor">
-          <video data-poster="static/previews/features/opendoor.webp" id="opendoor" data-autoplay controls muted loop playsinline preload="none" height="100%">
+        <div class="item item-opendoor uz-loop-media">
+          <video data-poster="static/previews/features/opendoor.webp" id="opendoor" data-autoplay muted loop playsinline preload="none" height="100%" data-buffered-loop aria-label="Opendoor demonstration">
             <source data-original-src="static/videos/interaction/open_door.mp4" data-src="static/previews/display/opendoor.mp4"
                     type="video/mp4">
-          </video><noscript><a class="uz-noscript-media" href="static/previews/display/opendoor.mp4" aria-label="opendoor"><img src="static/previews/features/opendoor.webp" width="960" height="540" alt="opendoor" loading="lazy"></a></noscript>
+          </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Opendoor demonstration" data-state="paused"></button><a class="uz-task-original" href="static/videos/interaction/open_door.mp4" target="_blank" rel="noopener" aria-label="Open original Opendoor demonstration" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/opendoor.mp4" aria-label="opendoor"><img src="static/previews/features/opendoor.webp" width="960" height="540" alt="opendoor" loading="lazy"></a></noscript>
         </div>
-        <div class="item item-sit">
-          <video data-poster="static/previews/features/sit.webp" id="sit" data-autoplay controls muted loop playsinline preload="none" height="100%">
+        <div class="item item-sit uz-loop-media">
+          <video data-poster="static/previews/features/sit.webp" id="sit" data-autoplay muted loop playsinline preload="none" height="100%" data-buffered-loop aria-label="Sit demonstration">
             <source data-original-src="static/videos/interaction/sit.mp4" data-src="static/previews/display/sit.mp4"
                     type="video/mp4">
-          </video><noscript><a class="uz-noscript-media" href="static/previews/display/sit.mp4" aria-label="sit"><img src="static/previews/features/sit.webp" width="960" height="540" alt="sit" loading="lazy"></a></noscript>
+          </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Sit demonstration" data-state="paused"></button><a class="uz-task-original" href="static/videos/interaction/sit.mp4" target="_blank" rel="noopener" aria-label="Open original Sit demonstration" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/sit.mp4" aria-label="sit"><img src="static/previews/features/sit.webp" width="960" height="540" alt="sit" loading="lazy"></a></noscript>
         </div>
-        <div class="item item-enter_exit_car">
-          <video data-poster="static/previews/features/enter_exit_car.webp" id="enter_exit_car" data-autoplay controls muted loop playsinline preload="none" height="100%">
+        <div class="item item-enter_exit_car uz-loop-media">
+          <video data-poster="static/previews/features/enter_exit_car.webp" id="enter_exit_car" data-autoplay muted loop playsinline preload="none" height="100%" data-buffered-loop aria-label="Enter exit car demonstration">
             <source data-original-src="static/videos/interaction/enter_exit_car.mp4" data-src="static/previews/display/enter_exit_car.mp4"
                     type="video/mp4">
-          </video><noscript><a class="uz-noscript-media" href="static/previews/display/enter_exit_car.mp4" aria-label="enter_exit_car"><img src="static/previews/features/enter_exit_car.webp" width="960" height="540" alt="enter_exit_car" loading="lazy"></a></noscript>
+          </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Enter exit car demonstration" data-state="paused"></button><a class="uz-task-original" href="static/videos/interaction/enter_exit_car.mp4" target="_blank" rel="noopener" aria-label="Open original Enter exit car demonstration" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/enter_exit_car.mp4" aria-label="enter_exit_car"><img src="static/previews/features/enter_exit_car.webp" width="960" height="540" alt="enter_exit_car" loading="lazy"></a></noscript>
         </div>
-        <div class="item item-destroy_car">
-          <video data-poster="static/previews/features/destroy_car.webp" id="destroy_car" data-autoplay controls muted loop playsinline preload="none" height="100%">
+        <div class="item item-destroy_car uz-loop-media">
+          <video data-poster="static/previews/features/destroy_car.webp" id="destroy_car" data-autoplay muted loop playsinline preload="none" height="100%" data-buffered-loop aria-label="Destroy car demonstration">
             <source data-original-src="static/videos/interaction/destroy_car.mp4" data-src="static/previews/display/destroy_car.mp4"
                     type="video/mp4">
-          </video><noscript><a class="uz-noscript-media" href="static/previews/display/destroy_car.mp4" aria-label="destroy_car"><img src="static/previews/features/destroy_car.webp" width="960" height="540" alt="destroy_car" loading="lazy"></a></noscript>
+          </video><button class="uz-task-toggle" type="button" hidden aria-label="Play Destroy car demonstration" data-state="paused"></button><a class="uz-task-original" href="static/videos/interaction/destroy_car.mp4" target="_blank" rel="noopener" aria-label="Open original Destroy car demonstration" title="Open original video">↗</a><noscript><a class="uz-noscript-media" href="static/previews/display/destroy_car.mp4" aria-label="destroy_car"><img src="static/previews/features/destroy_car.webp" width="960" height="540" alt="destroy_car" loading="lazy"></a></noscript>
         </div>
             </div>
             <button class="uz-carousel-arrow uz-carousel-prev" type="button" data-carousel="interactions" data-step="-1" aria-label="Previous interactions demonstration">&#8249;</button>

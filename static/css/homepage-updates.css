@@ -166,6 +166,8 @@ a:focus-visible, button:focus-visible, video:focus-visible {
 .uz-carousel-prev { left: .4rem; }
 .uz-carousel-next { right: .4rem; }
 .uz-task-grid { margin-top: 1.5rem; }
+.uz-loop-media { position: relative; }
+.uz-hero-media { width: 100%; aspect-ratio: 16 / 9; }
 .uz-task-media {
   position: relative;
   display: block;
@@ -192,7 +194,9 @@ a:focus-visible, button:focus-visible, video:focus-visible {
 .uz-task-toggle[data-state="playing"]::after { content: 'Ⅱ'; font-weight: bold; }
 .uz-task-toggle[hidden] { display: none; }
 .uz-task-media:hover .uz-task-toggle, .uz-task-media:focus-within .uz-task-toggle,
+.uz-loop-media:hover .uz-task-toggle, .uz-loop-media:focus-within .uz-task-toggle,
 .uz-task-media:hover .uz-task-original, .uz-task-media:focus-within .uz-task-original,
+.uz-loop-media:hover .uz-task-original, .uz-loop-media:focus-within .uz-task-original,
 .uz-task-toggle:not([data-state="playing"]) { opacity: 1; }
 @media (hover: none) { .uz-task-toggle, .uz-task-original { opacity: .85; } }
 @media (max-width: 1023px) {

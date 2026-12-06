@@ -134,7 +134,7 @@ class HomepageUpdatesTests(unittest.TestCase):
         self.assertNotIn('class="hero is-light is-small"', self.source)
         self.assertEqual(self.source.count('class="uz-feature-carousel"'), 3)
         self.assertEqual(self.source.count('class="uz-carousel-arrow '), 6)
-        legacy = [v for v in self.page.videos if 'data-autoplay' in v and v.get('id') != 'teaser' and 'data-buffered-loop' not in v]
+        legacy = [v for v in self.page.videos if v.get('id') and v.get('id') != 'teaser' and v.get('class') != 'uz-task-video']
         self.assertEqual(len(legacy), 26)
         for video in legacy:
             poster = ROOT / video['poster']
@@ -156,13 +156,15 @@ class HomepageUpdatesTests(unittest.TestCase):
         self.assertIn('id="unrealzoo-plus"', self.source)
         self.assertIn('id="features-title"', self.source)
 
-    def test_six_consistent_opt_in_feature_previews(self):
+    def test_six_consistent_automatic_feature_previews(self):
         videos = [v for v in self.page.videos if v.get('class') == 'uz-feature-video']
         self.assertEqual(len(videos), 6)
         for v in videos:
             self.assertEqual(v.get('preload'), 'none')
             self.assertNotIn('autoplay', v)
-            self.assertIn('controls', v)
+            self.assertNotIn('controls', v)
+            self.assertIn('data-autoplay', v)
+            self.assertIn('data-buffered-loop', v)
             for key in ['src', 'poster']:
                 self.assertTrue((ROOT / v[key]).is_file(), v[key])
         m = json.loads((ROOT / 'static/previews/sources.json').read_text())
@@ -176,6 +178,20 @@ class HomepageUpdatesTests(unittest.TestCase):
         self.assertIn('.hero.teaser > .container { width: 100%; }', css)
         teaser = next(v for v in self.page.videos if v.get('id') == 'teaser')
         self.assertEqual((teaser['width'], teaser['height']), ('960', '540'))
+
+    def test_every_inline_video_uses_the_same_buffered_loop_policy(self):
+        for video in self.page.videos:
+            self.assertIn('data-autoplay', video)
+            self.assertIn('data-buffered-loop', video)
+            self.assertIn('muted', video)
+            self.assertIn('loop', video)
+            self.assertIn('playsinline', video)
+            self.assertNotIn('controls', video)
+            self.assertIn('aria-label', video)
+        self.assertEqual(len(self.page.videos), 36)
+        self.assertEqual(self.source.count('class="uz-task-toggle"'), 36)
+        self.assertEqual(self.source.count('class="uz-task-original"'), 36)
+        self.assertNotIn('class="uz-preview-play"', self.source)
 
     def test_runtime_cache_keys_match_content(self):
         import hashlib
@@ -240,7 +256,7 @@ class HomepageUpdatesTests(unittest.TestCase):
                 self.assertIn('data-src', attrs)
         self.assertFalse(any(tag == 'iframe' for tag, _ in self.page.tags))
         self.assertIn('data-youtube=', self.source)
-        self.assertEqual(self.source.count('class="uz-preview-play"'), 6)
+        self.assertEqual(self.source.count('class="uz-preview-play"'), 0)
         self.assertIn('srcset=', self.source)
         favicon = ROOT / 'static/images/favicon-32.png'
         self.assertTrue(favicon.is_file())
