@@ -1,0 +1,597 @@
+{
+  "scope": "Same buffered silent automatic-loop behavior for all 36 inline MP4s; 33 preceding videos updated, three task loops unchanged. Existing MP4 files and later YouTube click facade unchanged.",
+  "playback_verified_without_click_count": 36,
+  "inactive_gallery_slides_verified_paused": true,
+  "initial_feature_sources_remain_deferred": true,
+  "feature_concurrent_throttled_test": {
+    "elapsed": 45113.60000038147,
+    "probe": {
+      "MuJoCo robot physics preview": {
+        "frames": 587,
+        "loops": 3,
+        "maxGap": 133.39999999999782,
+        "waits": [
+          {
+            "time": 0,
+            "started": 19533,
+            "bufferEnd": 12,
+            "ms": 4.199999809265137
+          },
+          {
+            "time": 0,
+            "started": 31544.5,
+            "bufferEnd": 12,
+            "ms": 3.799999713897705
+          },
+          {
+            "time": 0,
+            "started": 43554.89999961853,
+            "bufferEnd": 12,
+            "ms": 5.5
+          }
+        ],
+        "errors": 0,
+        "baseTotal": 0,
+        "baseDropped": 0,
+        "firstBuffer": {
+          "start": 0,
+          "end": 12,
+          "duration": 12
+        }
+      },
+      "Runtime MCP agents preview": {
+        "frames": 174,
+        "loops": 2,
+        "maxGap": 233.29999999999927,
+        "waits": [
+          {
+            "time": 0,
+            "started": 30976.099999904633,
+            "bufferEnd": 12,
+            "ms": 3.299999713897705
+          },
+          {
+            "time": 0,
+            "started": 42986.5,
+            "bufferEnd": 12,
+            "ms": 4.399999618530273
+          }
+        ],
+        "errors": 0,
+        "baseTotal": 0,
+        "baseDropped": 0,
+        "firstBuffer": {
+          "start": 0,
+          "end": 12,
+          "duration": 12
+        }
+      },
+      "Multimodal perception preview": {
+        "frames": 276,
+        "loops": 2,
+        "maxGap": 166.79999999999927,
+        "waits": [
+          {
+            "time": 0,
+            "started": 24381.39999961853,
+            "bufferEnd": 12,
+            "ms": 2.200000286102295
+          },
+          {
+            "time": 0,
+            "started": 36391,
+            "bufferEnd": 12,
+            "ms": 2.5999999046325684
+          }
+        ],
+        "errors": 0,
+        "baseTotal": 0,
+        "baseDropped": 0,
+        "firstBuffer": {
+          "start": 0,
+          "end": 12,
+          "duration": 12
+        }
+      },
+      "Runtime agent customization preview": {
+        "frames": 272,
+        "loops": 2,
+        "maxGap": 150.09999999999854,
+        "waits": [
+          {
+            "time": 0,
+            "started": 31696.099999904633,
+            "bufferEnd": 12,
+            "ms": 6.799999713897705
+          },
+          {
+            "time": 0,
+            "started": 43702.7999997139,
+            "bufferEnd": 12,
+            "ms": 10.599999904632568
+          }
+        ],
+        "errors": 0,
+        "baseTotal": 0,
+        "baseDropped": 0,
+        "firstBuffer": {
+          "start": 0,
+          "end": 12,
+          "duration": 12
+        }
+      },
+      "Bring your own worlds preview": {
+        "frames": 455,
+        "loops": 2,
+        "maxGap": 116.79999999999927,
+        "waits": [
+          {
+            "time": 0,
+            "started": 28455.699999809265,
+            "bufferEnd": 12,
+            "ms": 4.400000095367432
+          },
+          {
+            "time": 0,
+            "started": 40459.59999990463,
+            "bufferEnd": 12,
+            "ms": 2.799999713897705
+          }
+        ],
+        "errors": 0,
+        "baseTotal": 0,
+        "baseDropped": 0,
+        "firstBuffer": {
+          "start": 0,
+          "end": 12,
+          "duration": 12
+        }
+      },
+      "Camera control and capture preview": {
+        "frames": 242,
+        "loops": 3,
+        "maxGap": 199.89999999999782,
+        "waits": [
+          {
+            "time": 0,
+            "started": 22318.299999713898,
+            "bufferEnd": 10,
+            "ms": 1.9000000953674316
+          },
+          {
+            "time": 0,
+            "started": 32324.89999961853,
+            "bufferEnd": 10,
+            "ms": 3.200000286102295
+          },
+          {
+            "time": 0,
+            "started": 42335.2999997139,
+            "bufferEnd": 10,
+            "ms": 3.4000000953674316
+          }
+        ],
+        "errors": 0,
+        "baseTotal": 0,
+        "baseDropped": 0,
+        "firstBuffer": {
+          "start": 0,
+          "end": 10,
+          "duration": 10
+        }
+      }
+    },
+    "videos": [
+      {
+        "label": "MuJoCo robot physics preview",
+        "paused": false,
+        "total": 598,
+        "dropped": 3,
+        "error": null
+      },
+      {
+        "label": "Runtime MCP agents preview",
+        "paused": false,
+        "total": 182,
+        "dropped": 0,
+        "error": null
+      },
+      {
+        "label": "Multimodal perception preview",
+        "paused": false,
+        "total": 283,
+        "dropped": 0,
+        "error": null
+      },
+      {
+        "label": "Runtime agent customization preview",
+        "paused": false,
+        "total": 280,
+        "dropped": 0,
+        "error": null
+      },
+      {
+        "label": "Bring your own worlds preview",
+        "paused": false,
+        "total": 464,
+        "dropped": 1,
+        "error": null
+      },
+      {
+        "label": "Camera control and capture preview",
+        "paused": false,
+        "total": 249,
+        "dropped": 0,
+        "error": null
+      }
+    ],
+    "playingAll": 9,
+    "ready_ms": 18112.400000095367,
+    "network_mbps": 1.6,
+    "latency_ms": 150,
+    "cpu_throttle": 4
+  },
+  "layouts": [
+    {
+      "viewport": 1440,
+      "overflow": false,
+      "hero": {
+        "width": 912,
+        "height": 513
+      },
+      "frames": [
+        {
+          "width": 305.203125,
+          "height": 171.671875
+        },
+        {
+          "width": 305.203125,
+          "height": 171.671875
+        },
+        {
+          "width": 305.21875,
+          "height": 171.671875
+        },
+        {
+          "width": 305.203125,
+          "height": 171.671875
+        },
+        {
+          "width": 305.203125,
+          "height": 171.671875
+        },
+        {
+          "width": 305.21875,
+          "height": 171.671875
+        },
+        {
+          "width": 305.203125,
+          "height": 171.671875
+        },
+        {
+          "width": 305.203125,
+          "height": 171.671875
+        },
+        {
+          "width": 305.21875,
+          "height": 171.671875
+        },
+        {
+          "width": 305.203125,
+          "height": 171.671875
+        },
+        {
+          "width": 305.203125,
+          "height": 171.671875
+        },
+        {
+          "width": 305.21875,
+          "height": 171.671875
+        }
+      ]
+    },
+    {
+      "viewport": 1024,
+      "overflow": false,
+      "hero": {
+        "width": 912,
+        "height": 513
+      },
+      "frames": [
+        {
+          "width": 305.203125,
+          "height": 171.671875
+        },
+        {
+          "width": 305.203125,
+          "height": 171.671875
+        },
+        {
+          "width": 305.21875,
+          "height": 171.671875
+        },
+        {
+          "width": 305.203125,
+          "height": 171.671875
+        },
+        {
+          "width": 305.203125,
+          "height": 171.671875
+        },
+        {
+          "width": 305.21875,
+          "height": 171.671875
+        },
+        {
+          "width": 305.203125,
+          "height": 171.671875
+        },
+        {
+          "width": 305.203125,
+          "height": 171.671875
+        },
+        {
+          "width": 305.21875,
+          "height": 171.671875
+        },
+        {
+          "width": 305.203125,
+          "height": 171.671875
+        },
+        {
+          "width": 305.203125,
+          "height": 171.671875
+        },
+        {
+          "width": 305.21875,
+          "height": 171.671875
+        }
+      ]
+    },
+    {
+      "viewport": 768,
+      "overflow": false,
+      "hero": {
+        "width": 705,
+        "height": 396.5625
+      },
+      "frames": [
+        {
+          "width": 340.90625,
+          "height": 191.75
+        },
+        {
+          "width": 340.90625,
+          "height": 191.75
+        },
+        {
+          "width": 340.90625,
+          "height": 191.75
+        },
+        {
+          "width": 340.90625,
+          "height": 191.75
+        },
+        {
+          "width": 340.90625,
+          "height": 191.75
+        },
+        {
+          "width": 340.90625,
+          "height": 191.75
+        },
+        {
+          "width": 340.90625,
+          "height": 191.75
+        },
+        {
+          "width": 340.90625,
+          "height": 191.75
+        },
+        {
+          "width": 340.90625,
+          "height": 191.75
+        },
+        {
+          "width": 340.90625,
+          "height": 191.75
+        },
+        {
+          "width": 340.90625,
+          "height": 191.75
+        },
+        {
+          "width": 340.90625,
+          "height": 191.75
+        }
+      ]
+    },
+    {
+      "viewport": 640,
+      "overflow": false,
+      "hero": {
+        "width": 577,
+        "height": 324.5625
+      },
+      "frames": [
+        {
+          "width": 575,
+          "height": 323.4375
+        },
+        {
+          "width": 575,
+          "height": 323.4375
+        },
+        {
+          "width": 575,
+          "height": 323.4375
+        },
+        {
+          "width": 575,
+          "height": 323.4375
+        },
+        {
+          "width": 575,
+          "height": 323.4375
+        },
+        {
+          "width": 575,
+          "height": 323.4375
+        },
+        {
+          "width": 575,
+          "height": 323.4375
+        },
+        {
+          "width": 575,
+          "height": 323.4375
+        },
+        {
+          "width": 575,
+          "height": 323.4375
+        },
+        {
+          "width": 575,
+          "height": 323.4375
+        },
+        {
+          "width": 575,
+          "height": 323.4375
+        },
+        {
+          "width": 575,
+          "height": 323.4375
+        }
+      ]
+    },
+    {
+      "viewport": 390,
+      "overflow": false,
+      "hero": {
+        "width": 342,
+        "height": 192.375
+      },
+      "frames": [
+        {
+          "width": 340,
+          "height": 191.25
+        },
+        {
+          "width": 340,
+          "height": 191.25
+        },
+        {
+          "width": 340,
+          "height": 191.25
+        },
+        {
+          "width": 340,
+          "height": 191.25
+        },
+        {
+          "width": 340,
+          "height": 191.25
+        },
+        {
+          "width": 340,
+          "height": 191.25
+        },
+        {
+          "width": 340,
+          "height": 191.25
+        },
+        {
+          "width": 340,
+          "height": 191.25
+        },
+        {
+          "width": 340,
+          "height": 191.25
+        },
+        {
+          "width": 340,
+          "height": 191.25
+        },
+        {
+          "width": 340,
+          "height": 191.25
+        },
+        {
+          "width": 340,
+          "height": 191.25
+        }
+      ]
+    },
+    {
+      "viewport": 320,
+      "overflow": false,
+      "hero": {
+        "width": 272,
+        "height": 153
+      },
+      "frames": [
+        {
+          "width": 270,
+          "height": 151.875
+        },
+        {
+          "width": 270,
+          "height": 151.875
+        },
+        {
+          "width": 270,
+          "height": 151.875
+        },
+        {
+          "width": 270,
+          "height": 151.875
+        },
+        {
+          "width": 270,
+          "height": 151.875
+        },
+        {
+          "width": 270,
+          "height": 151.875
+        },
+        {
+          "width": 270,
+          "height": 151.875
+        },
+        {
+          "width": 270,
+          "height": 151.875
+        },
+        {
+          "width": 270,
+          "height": 151.875
+        },
+        {
+          "width": 270,
+          "height": 151.875
+        },
+        {
+          "width": 270,
+          "height": 151.875
+        },
+        {
+          "width": 270,
+          "height": 151.875
+        }
+      ]
+    }
+  ],
+  "feature_pause_persists_and_click_resumes": true,
+  "noscript_viewports": [
+    1440,
+    390
+  ],
+  "noscript_hero_no_double_height": true,
+  "python_tests_passed": 29,
+  "node_harnesses_passed": [
+    "media_loader.cjs",
+    "task_buffer.cjs"
+  ],
+  "publication_preflight_bytes": 949619872,
+  "limitations": "Chromium emulation and local throttling are not physical-device/all-network guarantees. Full buffering may delay first start on slow connections."
+}

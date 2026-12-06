@@ -18,7 +18,7 @@ class Page(HTMLParser):
         attrs = dict(attrs)
         if tag == 'video':
             self.videos.append(attrs)
-            if 'data-buffered-loop' in attrs: self.tasks.append(attrs)
+            if attrs.get('class') == 'uz-task-video': self.tasks.append(attrs)
         if tag == 'img': self.images.append(attrs)
 
 
@@ -60,8 +60,8 @@ class TaskLoopsTests(unittest.TestCase):
             self.assertEqual(video['preload'], 'none')
             self.assertNotIn('controls', video)
             self.assertNotIn('src', video)
-        self.assertEqual(source.count('class="uz-task-toggle"'), 3)
-        self.assertEqual(source.count('class="uz-task-original"'), 3)
+        self.assertEqual(source.count('class="uz-task-toggle"'), 36)
+        self.assertEqual(source.count('class="uz-task-original"'), 36)
 
 
 if __name__ == '__main__':
